@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Repertuar kin: Sieradz, Zduńska Wola, Wieluń, Kalisz</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 1.25rem 1rem 3rem; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-size: 1rem; line-height: 1.45; color: #111; background: #fff; }
+    main { max-width: 52rem; margin: 0 auto; }
+    h1 { margin: 0 0 0.35rem; font-size: 1.6rem; font-weight: 600; }
+    .meta { margin: 0 0 1.1rem; color: #444; }
+    .tablist { display: flex; flex-wrap: wrap; gap: 0.15rem 0; border-bottom: 1px solid #ddd; margin: 0 0 0.75rem; }
+    .tablist button { cursor: pointer; padding: 0.45rem 0.7rem 0.5rem; color: #444; background: transparent; border: 0; border-bottom: 2px solid transparent; margin-bottom: -1px; font: inherit; }
+    .tablist button[aria-selected="true"] { color: #111; border-bottom-color: #111; font-weight: 600; }
+    .n { color: #666; font-weight: 400; }
+    .filters { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0 0 0.8rem; align-items: center; }
+    .filters button { cursor: pointer; font: inherit; font-size: 0.92rem; padding: 0.25rem 0.65rem; border: 1px solid #bbb; border-radius: 999px; background: #fff; color: #333; }
+    .filters button[aria-pressed="true"] { background: #111; border-color: #111; color: #fff; }
+    .filters button:disabled { opacity: 0.45; cursor: default; }
+    .filters .lbl { color: #555; font-size: 0.9rem; margin-right: 0.15rem; }
+    h2 { margin: 1.4rem 0 0.6rem; font-size: 1.15rem; font-weight: 600; }
+    .film { padding: 0.7rem 0; border-bottom: 1px solid #ddd; }
+    .film h3 { margin: 0 0 0.25rem; font-size: 1.05rem; font-weight: 600; }
+    .row { margin: 0.2rem 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.3rem 0.5rem; }
+    .cin { color: #444; font-size: 0.9rem; min-width: 9.5rem; }
+    .times { display: flex; flex-wrap: wrap; gap: 0.3rem; }
+    .t { display: inline-block; padding: 0.1rem 0.5rem; border: 1px solid #bbb; border-radius: 4px; text-decoration: none; color: #0645ad; font-variant-numeric: tabular-nums; }
+    .t:visited { color: #5a2d7a; }
+    .t small { color: #666; font-size: 0.75rem; margin-left: 0.25rem; }
+    .past { opacity: 0.45; }
+    .empty, .note, .warn { margin: 0.75rem 0; color: #444; }
+    .warn { color: #7a3b00; background: #fff6ea; border: 1px solid #e0a86a; border-radius: 4px; padding: 0.4rem 0.6rem; font-size: 0.9rem; }
+    ul.cinemas { padding-left: 1.1rem; margin: 0.4rem 0; }
+    a { color: #0645ad; }
+    a:visited { color: #5a2d7a; }
+    footer { margin-top: 2.5rem; color: #444; font-size: 0.9rem; }
+    footer p { margin: 0.4rem 0 0; }
+    .promo { margin-top: 1.1rem; font-size: 0.82rem; color: #666; }
+    .promo + .promo { margin-top: 0.25rem; }
+    @media (max-width: 640px) { .cin { min-width: 100%; } }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Repertuar kin: Sieradz, Zduńska Wola, Wieluń, Kalisz</h1>
+    <p class="meta" id="meta">Wczytuję repertuar…</p>
+    <div id="app"></div>
+    <footer>
+      <p>Dane pochodzą z systemów biletowych kin (Sieradzkie Centrum Kultury, MDK Zduńska Wola, Wieluński Dom Kultury, CKiS Kalisz), ze strony Helios oraz – dla Multikina w Kaliszu i zapasowo, gdy źródło główne nie odpowiada – z <a href="https://repertuarkinowy.pl/">repertuarkinowy.pl</a>. Repertuar odświeża się automatycznie codziennie.</p>
+      <p>Repertuar potrafi się zmienić w ostatniej chwili – przed wyjściem sprawdź go na stronie kina. Godziny prowadzą do kupna biletu.</p>
+      <p class="promo">Strona stworzona przez <a href="https://linktr.ee/czas" target="_blank" rel="noopener">WolandIT</a> • <a href="https://po1.pl" target="_blank" rel="noopener">po1.pl</a> • strony internetowe i branding</p>
+      <p class="promo">Aplikacja Sagitta – oficjalna aplikacja klubu KMF Sagitta: kalendarz fantasy, książka dnia i spotkania → <a href="https://play.google.com/store/apps/details?id=pl.kmfsagitta.sagitta_fandom_new" target="_blank" rel="noopener">Google Play</a></p>
+    </footer>
+  </main>
+  <script>
+    const MONTH_PL = ["stycznia","lutego","marca","kwietnia","maja","czerwca","lipca","sierpnia","września","października","listopada","grudnia"];
+    const DAY_PL = ["niedziela","poniedziałek","wtorek","środa","czwartek","piątek","sobota"];
+    const DAY_SHORT = ["nd","pn","wt","śr","cz","pt","sob"];
+    let DATA = null;
+    const state = { city: null, day: null, cinema: "all" };
+
+    function esc(v) {
+      return String(v ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+    }
+    function nowWarsaw() {
+      const p = new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Warsaw", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hour12: false }).format(new Date());
+      return { date: p.slice(0, 10), time: p.slice(11, 16) };
+    }
+    function addDays(iso, n) {
+      const d = new Date(iso + "T12:00:00Z");
+      d.setUTCDate(d.getUTCDate() + n);
+      return d.toISOString().slice(0, 10);
+    }
+    function dayLabel(iso, today) {
+      const d = new Date(iso + "T12:00:00Z");
+      if (iso === today) return "Dziś";
+      if (iso === addDays(today, 1)) return "Jutro";
+      return DAY_SHORT[d.getUTCDay()] + " " + d.getUTCDate() + "." + String(d.getUTCMonth() + 1).padStart(2, "0");
+    }
+    function dayLong(iso) {
+      const d = new Date(iso + "T12:00:00Z");
+      return DAY_PL[d.getUTCDay()] + ", " + d.getUTCDate() + " " + MONTH_PL[d.getUTCMonth()];
+    }
+    function filmKey(t) {
+      return t.toLowerCase().replace(/[^a-z0-9ąćęłńóśźż]+/g, "");
+    }
+
+    function parseHash() {
+      const h = decodeURIComponent(location.hash.replace(/^#/, ""));
+      const [c, d] = h.split("/");
+      return { city: c || null, day: d || null };
+    }
+    function setHash() {
+      const h = "#" + state.city + (state.day ? "/" + state.day : "");
+      if (location.hash !== h) history.replaceState(null, "", h);
+    }
+
+    function screeningsFor(city) {
+      return DATA.screenings.filter((s) => s.city === city);
+    }
+
+    function render() {
+      const app = document.getElementById("app");
+      const now = nowWarsaw();
+      const cities = DATA.cities;
+      if (!cities.some((c) => c.id === state.city)) state.city = cities[0].id;
+      const city = cities.find((c) => c.id === state.city);
+      const cinemas = DATA.cinemas.filter((c) => c.city === state.city);
+      if (state.cinema !== "all" && !cinemas.some((c) => c.id === state.cinema)) state.cinema = "all";
+
+      // dzisiejsze seanse, które już się zaczęły, pokazujemy wyszarzone w widoku dnia
+      const allToday = screeningsFor(state.city).filter((s) => s.date >= now.date);
+      const cinemaFiltered = (s) => state.cinema === "all" || s.cinema === state.cinema;
+      const daysWith = [...new Set(allToday.filter(cinemaFiltered).filter((s) => s.date > now.date || s.time >= now.time).map((s) => s.date))].sort();
+
+      let html = '<div class="tablist" role="tablist">';
+      for (const c of cities) {
+        const n = screeningsFor(c.id).filter((s) => s.date > now.date || s.time >= now.time).length;
+        html += `<button role="tab" data-city="${esc(c.id)}" aria-selected="${c.id === state.city}">${esc(c.name)} <span class="n">${n}</span></button>`;
+      }
+      html += "</div>";
+
+      const warns = cinemas.filter((c) => c.status !== "ok");
+      for (const c of warns) {
+        const txt = c.status === "stale"
+          ? `${esc(c.name)}: nie udało się odświeżyć repertuaru – to dane z poprzedniej aktualizacji.`
+          : `${esc(c.name)}: źródło główne chwilowo nie odpowiada – dane z repertuarkinowy.pl.`;
+        html += `<p class="warn">${txt}</p>`;
+      }
+
+      if (cinemas.length > 1) {
+        html += '<div class="filters"><span class="lbl">Kino:</span>';
+        html += `<button data-cinema="all" aria-pressed="${state.cinema === "all"}">Wszystkie</button>`;
+        for (const c of cinemas) html += `<button data-cinema="${esc(c.id)}" aria-pressed="${state.cinema === c.id}">${esc(c.name)}</button>`;
+        html += "</div>";
+      }
+
+      if (!daysWith.length) {
+        html += '<p class="empty">Brak seansów w nadchodzących dniach.</p>';
+      } else {
+        if (!state.day || !daysWith.includes(state.day)) state.day = daysWith.includes(now.date) ? now.date : daysWith[0];
+        html += '<div class="filters"><span class="lbl">Dzień:</span>';
+        for (const d of daysWith) html += `<button data-day="${d}" aria-pressed="${d === state.day}">${esc(dayLabel(d, now.date))}</button>`;
+        html += "</div>";
+
+        const rows = allToday.filter(cinemaFiltered).filter((s) => s.date === state.day);
+        const films = new Map();
+        for (const s of rows) {
+          const k = filmKey(s.title);
+          if (!films.has(k)) films.set(k, { title: s.title, byCinema: new Map() });
+          const f = films.get(k);
+          if (s.title.length < f.title.length) f.title = s.title;
+          if (!f.byCinema.has(s.cinema)) f.byCinema.set(s.cinema, []);
+          f.byCinema.get(s.cinema).push(s);
+        }
+        const list = [...films.values()].sort((a, b) => {
+          const fa = Math.min(...[...a.byCinema.values()].flat().map((s) => s.time));
+          const fb = Math.min(...[...b.byCinema.values()].flat().map((s) => s.time));
+          return String(fa).localeCompare(String(fb)) || a.title.localeCompare(b.title, "pl");
+        });
+        html += `<h2>${esc(dayLong(state.day))} <span class="n">${list.length} ${list.length === 1 ? "film" : "filmów"}</span></h2>`;
+        const cinName = Object.fromEntries(DATA.cinemas.map((c) => [c.id, c.name]));
+        for (const f of list) {
+          html += `<div class="film"><h3>${esc(f.title)}</h3>`;
+          const order = cinemas.map((c) => c.id).filter((id) => f.byCinema.has(id));
+          for (const id of order) {
+            const ss = f.byCinema.get(id).sort((a, b) => a.time.localeCompare(b.time));
+            html += `<div class="row"><span class="cin">${esc(cinName[id])}</span><span class="times">`;
+            for (const s of ss) {
+              const past = s.date === now.date && s.time < now.time;
+              const v = s.version ? `<small>${esc(s.version)}</small>` : "";
+              const url = /^https?:\/\//.test(s.url) ? s.url : "#";
+              html += `<a class="t${past ? " past" : ""}" href="${esc(url)}" target="_blank" rel="noopener">${esc(s.time)}${v}</a>`;
+            }
+            html += "</span></div>";
+          }
+          html += "</div>";
+        }
+      }
+
+      html += `<h2>Kina w mieście: ${esc(city.name)}</h2><ul class="cinemas">`;
+      for (const c of cinemas) {
+        html += `<li><a href="${esc(c.website)}" target="_blank" rel="noopener">${esc(c.name)}</a>, ${esc(c.address)}</li>`;
+      }
+      html += "</ul>";
+      app.innerHTML = html;
+      setHash();
+    }
+
+    document.addEventListener("click", (e) => {
+      const b = e.target.closest("button");
+      if (!b) return;
+      if (b.dataset.city) { state.city = b.dataset.city; state.day = null; state.cinema = "all"; render(); }
+      else if (b.dataset.cinema) { state.cinema = b.dataset.cinema; render(); }
+      else if (b.dataset.day) { state.day = b.dataset.day; render(); }
+    });
+    window.addEventListener("hashchange", () => {
+      const h = parseHash();
+      if (h.city && DATA && h.city !== state.city) { state.city = h.city; state.day = h.day; state.cinema = "all"; }
+      else if (h.day) state.day = h.day;
+      if (DATA) render();
+    });
+
+    fetch("data/screenings.json", { cache: "no-cache" })
+      .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then((d) => {
+        DATA = d;
+        const h = parseHash();
+        state.city = h.city; state.day = h.day;
+        const total = d.screenings.length;
+        document.getElementById("meta").textContent = `${total} seansów w ${d.cinemas.length} kinach (${d.cities.map((c) => c.name).join(", ")}). Ostatnia zmiana w danych: ${d.generated} (czas polski).`;
+        render();
+      })
+      .catch((e) => {
+        document.getElementById("meta").textContent = "Nie udało się wczytać repertuaru (" + e.message + "). Odśwież stronę za chwilę.";
+      });
+  </script>
+</body>
+</html>
