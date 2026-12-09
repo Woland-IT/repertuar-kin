@@ -1,72 +1,4 @@
 miasto,kino,tytul,data,godzina,wersja,link
-Kalisz,Multikino (Galeria Tęcza),Mój pies Barry,2026-12-08,08:30,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003028/68579
-Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna,2026-12-08,09:30,"2D, dubbing",https://bilety.helios.pl/screen/485f55f7-8524-4316-8373-2b61db93a113?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Helios (Galeria Amber),Elf. Świąteczne życzenie ,2026-12-08,09:30,"2D, dubbing",https://bilety.helios.pl/screen/937fe9d3-1dbf-4afa-91aa-9c817087530e?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Helios (Galeria Amber),Mój pies Barry,2026-12-08,09:30,"2D, dubbing",https://bilety.helios.pl/screen/70a71f62-4873-456e-a9f7-95174ab85a80?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Pikkuli i świąteczny renifer,2026-12-08,09:30,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003001/68705
-Kalisz,Kino Centrum 3D (CKiS),Trefliki ratują święta,2026-12-08,09:30,,https://kck.systembiletowy.pl/index.php/kup-bilet/trefliki-ratuja-swieta-2026-12-08-09-30
-Kalisz,Helios (Galeria Amber),Warsztat świętego Mikołaja  ,2026-12-08,09:30,"2D, dubbing",https://bilety.helios.pl/screen/05f00218-56e9-46ba-b98d-b54b7ccf397f?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Helios (Galeria Amber),Chmurka i Burza,2026-12-08,09:40,"2D, dubbing",https://bilety.helios.pl/screen/97157c46-9c4c-45ab-8d18-22baf5797e7e?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna,2026-12-08,10:00,"2D, dubbing",https://bilety.helios.pl/screen/97c8c7f7-9f83-427a-894b-e3d39e5b1e32?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Helios (Galeria Amber),Elf. Świąteczne życzenie ,2026-12-08,10:00,"2D, dubbing",https://bilety.helios.pl/screen/dd0aaf48-8c60-43dd-b2b4-0fc48af21288?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Ebenezer Scrooge. Opowieść wigilijna,2026-12-08,10:30,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002885/68709
-Kalisz,Multikino (Galeria Tęcza),Narodzenie Króla. Zero A.D.,2026-12-08,11:00,lektor,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002319/68582
-Kalisz,Helios (Galeria Amber),Pikkuli i świąteczny Renifer,2026-12-08,11:00,"2D, dubbing",https://bilety.helios.pl/screen/b3623a65-68ef-4afd-b364-86d29a6140a7?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Helios (Galeria Amber),Przepis na Święta,2026-12-08,11:00,2D,https://bilety.helios.pl/screen/660ce0a0-6c7b-4472-beeb-01273ba4c4ba?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Helios (Galeria Amber),Chmurka i Burza,2026-12-08,11:30,"2D, dubbing",https://bilety.helios.pl/screen/66380ce4-1fb3-4e39-9e39-e6ed9718f453?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Helios (Galeria Amber),Vinski i skarb wikingów - KNT,2026-12-08,11:30,"2D, dubbing",https://bilety.helios.pl/screen/d200cc27-739c-4217-8b64-cf6c92008a38?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Helios (Galeria Amber),Asteriks i Obeliks: Królestwo Nubii,2026-12-08,11:40,"2D, dubbing",https://bilety.helios.pl/screen/a65e68d2-a831-4a88-9312-b9142934a4d7?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna,2026-12-08,12:00,"2D, dubbing",https://bilety.helios.pl/screen/22d56cf7-e7c0-43da-8d3c-0b48f893c309?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Pan Tadeusz,2026-12-08,12:00,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002569/68649
-Kalisz,Multikino (Galeria Tęcza),Hokus: Królestwo magii,2026-12-08,12:25,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002827/68611
-Kalisz,Multikino (Galeria Tęcza),Chmurka i burza,2026-12-08,12:50,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002869/68546
-Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna,2026-12-08,13:00,"2D, dubbing",https://bilety.helios.pl/screen/ba467d15-164d-4e17-a9b0-0150d8d78f21?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Helios (Galeria Amber),Elf. Świąteczne życzenie ,2026-12-08,13:00,"2D, dubbing",https://bilety.helios.pl/screen/985787c5-cf8f-4fae-b42f-7df41b04d8b2?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Helios (Galeria Amber),Warsztat świętego Mikołaja  ,2026-12-08,13:00,"2D, dubbing",https://bilety.helios.pl/screen/d21c03ad-9e39-4012-b730-f1901d6c6257?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Helios (Galeria Amber),Igrzyska śmierci: Wschód słońca w dniu dożynek,2026-12-08,13:10,"2D, dubbing",https://bilety.helios.pl/screen/961e2ced-e4c0-4696-96d7-eb575dc3af71?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Helios (Galeria Amber),Hokus: Królestwo magii,2026-12-08,13:20,"2D, dubbing",https://bilety.helios.pl/screen/8c378315-907c-4649-9373-21e2b872b0d0?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Asteriks i Obeliks: Królestwo Nubii,2026-12-08,13:30,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002853/68677
-Kalisz,Helios (Galeria Amber),Poznaj swojego teścia,2026-12-08,13:50,"2D, dubbing",https://bilety.helios.pl/screen/37b7e54a-a8c3-4675-ad3a-04e4286cbb52?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Igrzyska śmierci. Wschód słońca w dniu dożynek,2026-12-08,13:55,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002525/68581
-Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna,2026-12-08,14:00,"2D, dubbing",https://bilety.helios.pl/screen/b38fda60-698c-4f1e-8e0f-12eb3baef90e?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Chmurka i burza,2026-12-08,14:25,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002869/68545
-Kalisz,Helios (Galeria Amber),Narodzenie Króla. Zero A.D,2026-12-08,14:30,"2D, lektor",https://bilety.helios.pl/screen/8bc11ecd-8f4d-4833-8c29-83575e1834a2?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Helios (Galeria Amber),Spider-Man. (Całkiem nowy) Całkiem nowy dzień,2026-12-08,14:40,"2D, napisy",https://bilety.helios.pl/screen/9e556c40-98f3-4e41-a254-9ca77ffb6fab?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Hokus: Królestwo magii,2026-12-08,14:50,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002827/68615
-Kalisz,Helios (Galeria Amber),Asteriks i Obeliks: Królestwo Nubii,2026-12-08,15:10,"2D, dubbing",https://bilety.helios.pl/screen/42b06bd4-b7fe-4ca4-94dc-778c8211fca9?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Ebenezer Scrooge. Opowieść wigilijna,2026-12-08,15:20,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002885/68650
-Kalisz,Multikino (Galeria Tęcza),Asteriks i Obeliks: Królestwo Nubii,2026-12-08,15:45,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002853/68681
-Kalisz,Helios (Galeria Amber),Hokus: Królestwo magii,2026-12-08,15:50,"2D, dubbing",https://bilety.helios.pl/screen/64447f87-0573-4f5a-ae74-67c62e1bcd44?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Kino Centrum 3D (CKiS),Tajemnica śpiewających ptaków,2026-12-08,16:00,,https://kck.systembiletowy.pl/index.php/kup-bilet/tajemnica-spiewajacych-ptakow-2026-12-08-16-00
-Kalisz,Multikino (Galeria Tęcza),Violetta Villas,2026-12-08,16:00,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002735/68547
-Kalisz,Helios (Galeria Amber),Chmurka i Burza,2026-12-08,16:10,"2D, dubbing",https://bilety.helios.pl/screen/2adef62e-093b-495d-b4d1-448ab2b2dfbe?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Helios (Galeria Amber),Dzika noc 2,2026-12-08,16:15,"2D, napisy",https://bilety.helios.pl/screen/d7c93fb6-da8b-4c15-aa7b-3f70de11ea3a?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Helios (Galeria Amber),Asteriks i Obeliks: Królestwo Nubii,2026-12-08,16:50,"2D, dubbing",https://bilety.helios.pl/screen/5c525581-500b-4be9-9e41-e1e2981c684d?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Helios (Galeria Amber),Violetta Villas,2026-12-08,17:10,2D,https://bilety.helios.pl/screen/20d76071-a895-457c-a2a5-c49338f1b355?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Hokus: Królestwo magii,2026-12-08,17:15,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002827/68612
-Kalisz,Multikino (Galeria Tęcza),Narodzenie Króla. Zero A.D.,2026-12-08,17:15,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002319/68580
-Kalisz,Helios (Galeria Amber),Igrzyska śmierci: Wschód słońca w dniu dożynek,2026-12-08,17:20,"2D, dubbing",https://bilety.helios.pl/screen/ae28aef9-5524-4e50-ba9a-cdaad9f17059?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Kino Centrum 3D (CKiS),Violetta Villas,2026-12-08,17:30,,https://kck.systembiletowy.pl/index.php/kup-bilet/violetta-villas-2026-12-08-17-30
-Kalisz,Helios (Galeria Amber),Narodzenie Króla. Zero A.D,2026-12-08,17:40,"2D, napisy",https://bilety.helios.pl/screen/9ac300d5-4df9-40af-923d-329b568397e0?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Asteriks i Obeliks: Królestwo Nubii,2026-12-08,18:00,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002853/68678
-Kalisz,Multikino (Galeria Tęcza),Kwiat ośmiu gór,2026-12-08,18:00,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002305/68648
-Kalisz,Helios (Galeria Amber),Zobaczysz wszystko - Kino Konesera,2026-12-08,18:00,"2D, napisy",https://bilety.helios.pl/screen/da6c7c87-78a7-475d-9ecf-f99ba02a5458?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Helios (Galeria Amber),Dzika noc 2,2026-12-08,18:30,"2D, napisy",https://bilety.helios.pl/screen/584cae34-91c2-4e7d-baa0-b9c5a28a1bb4?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Helios (Galeria Amber),Buddy,2026-12-08,18:40,"2D, napisy",https://bilety.helios.pl/screen/014694ff-38cd-4bf4-8cf7-4f8f7b39204b?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Buddy,2026-12-08,19:00,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003038/68543
-Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna,2026-12-08,19:00,"2D, napisy",https://bilety.helios.pl/screen/df0cf268-2aa2-441b-b527-7326874a7b20?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Violetta Villas,2026-12-08,19:40,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002735/68613
-Kalisz,Multikino (Galeria Tęcza),Dzika noc 2,2026-12-08,19:50,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003070/68583
-Kalisz,Kino Centrum 3D (CKiS),Hot Spot,2026-12-08,20:00,,https://kck.systembiletowy.pl/index.php/kup-bilet/hot-spot-2026-12-08-20-00
-Kalisz,Multikino (Galeria Tęcza),Spider-Man: (Całkiem nowy) Całkiem nowy dzień,2026-12-08,20:00,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003066/68646
-Kalisz,Helios (Galeria Amber),Violetta Villas,2026-12-08,20:00,2D,https://bilety.helios.pl/screen/47feae89-2d53-4afb-adee-f3873251e984?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Helios (Galeria Amber),Poznaj swojego teścia,2026-12-08,20:10,"2D, napisy",https://bilety.helios.pl/screen/55a23958-456b-4d7b-9151-69e158535ff5?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Poznaj swojego teścia,2026-12-08,20:15,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002739/68680
-Kalisz,Helios (Galeria Amber),Igrzyska śmierci: Wschód słońca w dniu dożynek,2026-12-08,20:40,"2D, napisy",https://bilety.helios.pl/screen/c8c6a6f7-26d2-4047-a718-79a5da8f70ed?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Helios (Galeria Amber),Przepis na Święta,2026-12-08,20:50,2D,https://bilety.helios.pl/screen/43363bda-9aef-4524-836b-d1cdb97d75db?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna,2026-12-08,21:00,"2D, napisy",https://bilety.helios.pl/screen/6ccd916d-b55f-4f5c-a036-998336f4c9bc?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Helios (Galeria Amber),Buddy,2026-12-08,21:20,"2D, napisy",https://bilety.helios.pl/screen/4ce13341-4cf5-4f9d-8145-ac38125631c4?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Helios (Galeria Amber),Dzika noc 2,2026-12-08,21:30,"2D, napisy",https://bilety.helios.pl/screen/a6d13e0c-e003-4a79-a0a9-f5805548d650?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Elf. Świąteczne życzenie ,2026-12-09,09:00,"2D, dubbing",https://bilety.helios.pl/screen/2debb669-ac69-4094-946f-87ca0b856d3b?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Hokus: Królestwo magii,2026-12-09,09:00,"2D, dubbing",https://bilety.helios.pl/screen/9a78d2a4-2278-48e6-bec4-cb34d88ae6fb?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Elf. Świąteczne życzenie - KNTJ,2026-12-09,09:15,"2D, dubbing",https://bilety.helios.pl/screen/5dd5fbc4-3ff7-49ca-a7ad-8bf0487b8cf5?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
@@ -80,7 +12,7 @@ Kalisz,Helios (Galeria Amber),Przepis na Święta,2026-12-09,10:00,2D,https://bi
 Kalisz,Multikino (Galeria Tęcza),Mistyczka,2026-12-09,11:00,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002843/68675
 Kalisz,Helios (Galeria Amber),Pikkuli i świąteczny Renifer,2026-12-09,11:00,"2D, dubbing",https://bilety.helios.pl/screen/83893eec-d5c2-4271-aa63-1560cb137e54?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Przepis na Święta,2026-12-09,11:00,2D,https://bilety.helios.pl/screen/19586307-db6b-4139-b00b-38f8a0a4bfcc?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Spider-Man: (Całkiem nowy) Całkiem nowy dzień,2026-12-09,11:35,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003066/68642
+Kalisz,Multikino (Galeria Tęcza),Spider-Man: (Całkiem nowy) Całkiem nowy dzień,2026-12-09,11:35,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003066/68642
 Kalisz,Helios (Galeria Amber),Igrzyska śmierci: Wschód słońca w dniu dożynek,2026-12-09,11:45,"2D, dubbing",https://bilety.helios.pl/screen/901de35f-d973-41ec-aa3d-86f20946646c?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Multikino (Galeria Tęcza),Asteriks i Obeliks: Królestwo Nubii,2026-12-09,12:00,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002853/68539
 Kalisz,Helios (Galeria Amber),Hokus: Królestwo magii,2026-12-09,12:00,"2D, dubbing",https://bilety.helios.pl/screen/d3486e20-bbb2-4276-ac9d-4ab94ad3c0cc?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
@@ -90,7 +22,7 @@ Kalisz,Helios (Galeria Amber),Poznaj swojego teścia,2026-12-09,12:20,"2D, dubbi
 Kalisz,Multikino (Galeria Tęcza),Hokus: Królestwo magii,2026-12-09,12:25,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002827/68606
 Kalisz,Helios (Galeria Amber),Chmurka i Burza,2026-12-09,12:30,"2D, dubbing",https://bilety.helios.pl/screen/e1d9f231-cb55-4222-b3e5-50beebe61272?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Nasza rewolucja,2026-12-09,13:00,2D,https://bilety.helios.pl/screen/a9971ee4-5e8a-4d4d-b49b-bb8a95485f37?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Igrzyska śmierci. Wschód słońca w dniu dożynek,2026-12-09,13:35,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002525/68578
+Kalisz,Multikino (Galeria Tęcza),Igrzyska śmierci. Wschód słońca w dniu dożynek,2026-12-09,13:35,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002525/68578
 Kalisz,Helios (Galeria Amber),Dzika noc 2,2026-12-09,13:50,"2D, napisy",https://bilety.helios.pl/screen/f7938b35-b1e1-4547-890d-7d7039642ead?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Igrzyska śmierci: Wschód słońca w dniu dożynek,2026-12-09,14:00,"2D, dubbing",https://bilety.helios.pl/screen/c7f1f335-dd3f-4cd0-a2e4-870c3a4ac5cb?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Multikino (Galeria Tęcza),Chmurka i burza,2026-12-09,14:10,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002869/68538
@@ -102,16 +34,15 @@ Kalisz,Multikino (Galeria Tęcza),Ebenezer Scrooge. Opowieść wigilijna,2026-12
 Kalisz,Helios (Galeria Amber),Chmurka i Burza,2026-12-09,15:00,"2D, dubbing",https://bilety.helios.pl/screen/b359f8a1-6d19-466d-829c-7794118e99b4?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Multikino (Galeria Tęcza),Hokus: Królestwo magii,2026-12-09,15:00,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002827/68607
 Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna,2026-12-09,15:40,"2D, dubbing",https://bilety.helios.pl/screen/2f2ce11b-18f9-49b6-b90d-2aa43736a970?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Buddy,2026-12-09,15:45,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003038/68541
+Kalisz,Multikino (Galeria Tęcza),Buddy,2026-12-09,15:45,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003038/68541
 Kalisz,Helios (Galeria Amber),Hokus: Królestwo magii,2026-12-09,16:20,"2D, dubbing",https://bilety.helios.pl/screen/1f389bfd-a687-4924-b81c-d6277765b61e?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Multikino (Galeria Tęcza),Asteriks i Obeliks: Królestwo Nubii,2026-12-09,16:30,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002853/68676
 Kalisz,Helios (Galeria Amber),Chmurka i Burza,2026-12-09,16:30,"2D, dubbing",https://bilety.helios.pl/screen/5a203647-b26e-4825-829c-1adddaa7ae3f?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Kino Centrum 3D (CKiS),Tajemnica śpiewających ptaków,2026-12-09,16:30,,https://kck.systembiletowy.pl/index.php/kup-bilet/tajemnica-spiewajacych-ptakow-2026-12-09-16-30
 Kalisz,Helios (Galeria Amber),Asteriks i Obeliks: Królestwo Nubii,2026-12-09,16:50,"2D, dubbing",https://bilety.helios.pl/screen/f8ce1722-0986-4e9d-8892-e84efb0719fc?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Narodzenie Króla. Zero A.D.,2026-12-09,17:00,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002319/68575
+Kalisz,Multikino (Galeria Tęcza),Narodzenie Króla. Zero A.D.,2026-12-09,17:00,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002319/68575
 Kalisz,Helios (Galeria Amber),Violetta Villas,2026-12-09,17:00,2D,https://bilety.helios.pl/screen/27c93ad7-e95a-4dcd-8c1c-bd6c79809042?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Igrzyska śmierci: Wschód słońca w dniu dożynek,2026-12-09,17:15,"2D, dubbing",https://bilety.helios.pl/screen/74ffec7d-9158-4861-8d9f-c4b30b2a807e?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Andre Rieu. Pada śnieg!,2026-12-09,17:30,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003021/68644
 Kalisz,Multikino (Galeria Tęcza),Hokus: Królestwo magii,2026-12-09,17:30,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002827/68609
 Kalisz,Helios (Galeria Amber),Narodzenie Króla. Zero A.D,2026-12-09,17:45,"2D, napisy",https://bilety.helios.pl/screen/5a401025-eb20-4118-8902-208b7be9d22f?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Kino Centrum 3D (CKiS),Hot Spot,2026-12-09,18:00,,https://kck.systembiletowy.pl/index.php/kup-bilet/hot-spot-2026-12-09-18-00
@@ -122,13 +53,13 @@ Kalisz,Helios (Galeria Amber),Dzika noc 2,2026-12-09,18:45,"2D, napisy",https://
 Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna,2026-12-09,19:00,"2D, napisy",https://bilety.helios.pl/screen/eeea1eaa-5bb5-4f1e-bd72-167a00272ff7?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Multikino (Galeria Tęcza),Violetta Villas,2026-12-09,19:35,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002735/68577
 Kalisz,Helios (Galeria Amber),Violetta Villas,2026-12-09,19:50,2D,https://bilety.helios.pl/screen/25575437-1c84-4e04-af19-1d0756e4f03e?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Dzika noc 2,2026-12-09,20:00,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003070/68610
+Kalisz,Multikino (Galeria Tęcza),Dzika noc 2,2026-12-09,20:00,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003070/68610
 Kalisz,Kino Centrum 3D (CKiS),Violetta Villas,2026-12-09,20:00,,https://kck.systembiletowy.pl/index.php/kup-bilet/violetta-villas-2026-12-09-20-00
 Kalisz,Helios (Galeria Amber),Poznaj swojego teścia,2026-12-09,20:15,"2D, napisy",https://bilety.helios.pl/screen/e91c169a-5fe5-4564-ab7c-717c9ff774a9?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Buddy,2026-12-09,20:20,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003038/68537
+Kalisz,Multikino (Galeria Tęcza),Buddy,2026-12-09,20:20,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003038/68537
 Kalisz,Helios (Galeria Amber),Przepis na Święta,2026-12-09,20:30,2D,https://bilety.helios.pl/screen/540a6043-105f-4bdb-bc8b-6584511564f9?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Igrzyska śmierci: Wschód słońca w dniu dożynek,2026-12-09,20:40,"2D, napisy",https://bilety.helios.pl/screen/949acb19-eccb-4aa7-b360-269252d99d30?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Poznaj swojego teścia,2026-12-09,20:50,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002739/68641
+Kalisz,Multikino (Galeria Tęcza),Poznaj swojego teścia,2026-12-09,20:50,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002739/68641
 Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna,2026-12-09,21:15,"2D, napisy",https://bilety.helios.pl/screen/6ce5f080-b44f-441d-be64-db32c449ce85?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Buddy,2026-12-09,21:30,"2D, napisy",https://bilety.helios.pl/screen/7c58197a-cdc0-40bb-b745-07bb3f079953?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Elf. Świąteczne życzenie ,2026-12-10,09:25,"2D, dubbing",https://bilety.helios.pl/screen/22d037a7-bbc6-4ffb-86af-f53178016939?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
@@ -142,7 +73,7 @@ Kalisz,Multikino (Galeria Tęcza),Pikkuli i świąteczny renifer,2026-12-10,10:0
 Kalisz,Multikino (Galeria Tęcza),Chmurka i burza,2026-12-10,10:10,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002869/68534
 Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna,2026-12-10,10:50,"2D, dubbing",https://bilety.helios.pl/screen/0214f546-013e-4905-9d9a-6da352009962?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Multikino (Galeria Tęcza),Ebenezer Scrooge. Opowieść wigilijna,2026-12-10,11:00,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002885/68708
-Kalisz,Multikino (Galeria Tęcza),Igrzyska śmierci. Wschód słońca w dniu dożynek,2026-12-10,11:20,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002525/68573
+Kalisz,Multikino (Galeria Tęcza),Igrzyska śmierci. Wschód słońca w dniu dożynek,2026-12-10,11:20,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002525/68573
 Kalisz,Multikino (Galeria Tęcza),Chmurka i burza,2026-12-10,11:30,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002869/68535
 Kalisz,Helios (Galeria Amber),Asteriks i Obeliks: Królestwo Nubii,2026-12-10,11:40,"2D, dubbing",https://bilety.helios.pl/screen/744f5b04-eb50-4a09-98f5-d82f5a16dbec?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Chmurka i Burza,2026-12-10,11:50,"2D, dubbing",https://bilety.helios.pl/screen/9521bdc0-2df8-41be-9e44-766a1bae8741?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
@@ -151,7 +82,7 @@ Kalisz,Multikino (Galeria Tęcza),Asteriks i Obeliks: Królestwo Nubii,2026-12-1
 Kalisz,Helios (Galeria Amber),Nasza rewolucja,2026-12-10,12:00,2D,https://bilety.helios.pl/screen/d0ecf8e8-e115-4dd4-8562-a397671e75fb?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna,2026-12-10,12:15,"2D, dubbing",https://bilety.helios.pl/screen/4165f56a-57e4-4cdf-9f08-8d3ba2c06f2c?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Pikkuli i świąteczny Renifer,2026-12-10,12:30,"2D, dubbing",https://bilety.helios.pl/screen/56a217d5-e2b4-47f6-a0a3-9d56c662bd45?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Spider-Man: (Całkiem nowy) Całkiem nowy dzień,2026-12-10,12:45,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003066/68532
+Kalisz,Multikino (Galeria Tęcza),Spider-Man: (Całkiem nowy) Całkiem nowy dzień,2026-12-10,12:45,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003066/68532
 Kalisz,Helios (Galeria Amber),Spider-Man. (Całkiem nowy) Całkiem nowy dzień,2026-12-10,13:00,"2D, napisy",https://bilety.helios.pl/screen/599d8ee5-61aa-4719-8bfa-6dbdd7ef4d0e?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Asteriks i Obeliks: Królestwo Nubii,2026-12-10,13:20,"2D, dubbing",https://bilety.helios.pl/screen/9a2e578e-5691-4653-b400-cf3a73ca50fd?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Multikino (Galeria Tęcza),Asteriks i Obeliks: Królestwo Nubii,2026-12-10,13:30,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002853/68671
@@ -171,15 +102,14 @@ Kalisz,Kino Centrum 3D (CKiS),Violetta Villas,2026-12-10,16:00,,https://kck.syst
 Kalisz,Helios (Galeria Amber),Hokus: Królestwo magii,2026-12-10,16:10,"2D, dubbing",https://bilety.helios.pl/screen/95980bfd-cf7e-4223-b1f8-a4eb734e305f?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Violetta Villas,2026-12-10,16:20,2D,https://bilety.helios.pl/screen/07674658-04f8-4460-acc2-8f33d520bb82?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Multikino (Galeria Tęcza),Hokus: Królestwo magii,2026-12-10,16:30,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002827/68603
-Kalisz,Multikino (Galeria Tęcza),Andre Rieu. Pada śnieg!,2026-12-10,16:40,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003021/68639
 Kalisz,Helios (Galeria Amber),Asteriks i Obeliks: Królestwo Nubii,2026-12-10,16:45,"2D, dubbing",https://bilety.helios.pl/screen/e5c3b611-4145-4071-9323-04515e2ddca8?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Przepis na Święta - Salon Kultury Helios,2026-12-10,17:00,2D,https://bilety.helios.pl/screen/47fbfaa7-9b66-4ea5-b288-1bfc31f661b2?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Narodzenie Króla. Zero A.D.,2026-12-10,17:15,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002319/68574
+Kalisz,Multikino (Galeria Tęcza),Narodzenie Króla. Zero A.D.,2026-12-10,17:15,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002319/68574
 Kalisz,Helios (Galeria Amber),Narodzenie Króla. Zero A.D,2026-12-10,17:30,"2D, napisy",https://bilety.helios.pl/screen/543b55b2-b134-4da4-8e1d-05a7d4381f7c?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Multikino (Galeria Tęcza),Asteriks i Obeliks: Królestwo Nubii,2026-12-10,18:00,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002853/68670
 Kalisz,Helios (Galeria Amber),Igrzyska śmierci: Wschód słońca w dniu dożynek,2026-12-10,18:00,"2D, dubbing",https://bilety.helios.pl/screen/32ba25eb-4867-46da-a7c8-8921a391cb26?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Buddy,2026-12-10,18:15,"2D, napisy",https://bilety.helios.pl/screen/bc2ebda9-f75c-4e4d-9e5d-9314227bed9e?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Buddy,2026-12-10,18:25,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003038/68531
+Kalisz,Multikino (Galeria Tęcza),Buddy,2026-12-10,18:25,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003038/68531
 Kalisz,Helios (Galeria Amber),Dzika noc 2,2026-12-10,18:40,"2D, napisy",https://bilety.helios.pl/screen/e44bb283-7ffd-4c09-a7de-b13f083207fa?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Multikino (Galeria Tęcza),Violetta Villas,2026-12-10,18:45,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002735/68604
 Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna,2026-12-10,19:00,"2D, napisy",https://bilety.helios.pl/screen/08a95878-8e43-4d3c-9e13-29c6a54a69af?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
@@ -187,129 +117,446 @@ Kalisz,Helios (Galeria Amber),Violetta Villas,2026-12-10,19:15,2D,https://bilety
 Kalisz,Kino Centrum 3D (CKiS),Hot Spot,2026-12-10,19:30,,https://kck.systembiletowy.pl/index.php/kup-bilet/hot-spot-2026-12-10-19-30
 Kalisz,Helios (Galeria Amber),Igrzyska śmierci: Wschód słońca w dniu dożynek,2026-12-10,19:40,"2D, napisy",https://bilety.helios.pl/screen/673f3298-496d-42c7-84e5-6e92f7ccc092?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Poznaj swojego teścia,2026-12-10,20:00,"2D, napisy",https://bilety.helios.pl/screen/6c6d7cff-05e4-4d6a-8678-7e0efb3162fd?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Wiklinowy mąż,2026-12-10,20:00,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003042/68636
-Kalisz,Multikino (Galeria Tęcza),Dzika noc 2,2026-12-10,20:05,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003070/68571
-Kalisz,Multikino (Galeria Tęcza),Poznaj swojego teścia,2026-12-10,20:15,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002739/68668
+Kalisz,Multikino (Galeria Tęcza),Wiklinowy mąż,2026-12-10,20:00,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003042/68636
+Kalisz,Multikino (Galeria Tęcza),Dzika noc 2,2026-12-10,20:05,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003070/68571
+Kalisz,Multikino (Galeria Tęcza),Poznaj swojego teścia,2026-12-10,20:15,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002739/68668
 Kalisz,Helios (Galeria Amber),Przepis na Święta,2026-12-10,20:30,2D,https://bilety.helios.pl/screen/7c25e92e-2cf2-47d2-93ec-2d0fd1d4fb5a?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Buddy,2026-12-10,20:40,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003038/68533
+Kalisz,Multikino (Galeria Tęcza),Buddy,2026-12-10,20:40,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003038/68533
 Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna,2026-12-10,21:10,"2D, napisy",https://bilety.helios.pl/screen/cd847185-82da-47c2-aa1f-6008dfa3e5e2?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Buddy,2026-12-10,21:20,"2D, napisy",https://bilety.helios.pl/screen/3c4f1a4b-9d2a-4c47-9487-616ef4edac0b?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Dzika noc 2,2026-12-10,21:30,"2D, napisy",https://bilety.helios.pl/screen/495e998d-ada7-4f31-b3eb-ce6d7929b45b?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Chmurka i burza,2026-12-11,09:00,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002869/69005
+Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna,2026-12-11,09:00,"2D, dubbing",https://bilety.helios.pl/screen/c3150472-9316-4e42-8e10-f4cbbd517df3?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Ebenezer Scrooge. Opowieść wigilijna,2026-12-11,09:00,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002885/69027
+Kalisz,Multikino (Galeria Tęcza),Mysz-masz na Święta,2026-12-11,09:00,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002408/69058
+Kalisz,Helios (Galeria Amber),Mój pies Barry - KNT,2026-12-11,09:00,"2D, dubbing",https://bilety.helios.pl/screen/144f3f05-f009-4fa9-abbe-5016964bc6ad?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Pikkuli i świąteczny Renifer,2026-12-11,09:00,"2D, dubbing",https://bilety.helios.pl/screen/f30dbf40-ab05-4395-9358-a6c4dfa40d39?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Narodzenie Króla. Zero A.D.,2026-12-11,09:20,lektor,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002319/68948
+Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna - 2D DUB - KNT,2026-12-11,09:30,"2D, dubbing",https://bilety.helios.pl/screen/94ff5d92-84c5-4559-be90-c1982701c329?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Niesamowite przygody skarpetek 4. Do roboty! - KNTJ,2026-12-11,10:00,"2D, dubbing",https://bilety.helios.pl/screen/41f8685c-16c6-4c83-8c68-0f57ecdacaa4?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Poznaj swojego teścia,2026-12-11,10:00,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002739/68974
+Kalisz,Helios (Galeria Amber),Przepis na Święta,2026-12-11,10:00,2D,https://bilety.helios.pl/screen/b2f5ace9-163b-4d7c-847d-04a7887c3d9a?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Struś Pędziwiatr i zemsta Kojota,2026-12-11,10:00,"2D, dubbing",https://bilety.helios.pl/screen/5b3cc70e-3e32-419c-be51-ef33333406c9?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Diuna,2026-12-11,10:15,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00000684/69001
+Kalisz,Helios (Galeria Amber),Hokus: Królestwo magii,2026-12-11,10:30,"2D, dubbing",https://bilety.helios.pl/screen/ab8bb577-34d1-407f-a033-ead3afbdd000?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna,2026-12-11,11:00,"2D, dubbing",https://bilety.helios.pl/screen/ae0035c4-0465-4fd7-80cc-2aab3a394b74?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Nasza rewolucja,2026-12-11,11:20,2D,https://bilety.helios.pl/screen/b4121966-b34c-4fab-925d-27d21d114d7f?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Poznaj swojego teścia,2026-12-11,11:30,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002739/69062
+Kalisz,Helios (Galeria Amber),Violetta Villas,2026-12-11,11:50,2D,https://bilety.helios.pl/screen/c7fcad25-c50f-4587-9faa-121fe019b4ae?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Chmurka i Burza,2026-12-11,12:00,"2D, dubbing",https://bilety.helios.pl/screen/12a8c567-2d99-4a40-ba48-36ca48a6c44e?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Violetta Villas,2026-12-11,12:00,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002735/68947
+Kalisz,Multikino (Galeria Tęcza),Ebenezer Scrooge. Opowieść wigilijna,2026-12-11,12:20,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002885/69029
+Kalisz,Helios (Galeria Amber),Asteriks i Obeliks: Królestwo Nubii,2026-12-11,12:30,"2D, dubbing",https://bilety.helios.pl/screen/ce7df667-3af7-4689-91c7-5236ee30268e?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Hokus: Królestwo magii,2026-12-11,12:40,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002827/68972
+Kalisz,Helios (Galeria Amber),Igrzyska śmierci: Wschód słońca w dniu dożynek,2026-12-11,12:40,"2D, dubbing",https://bilety.helios.pl/screen/6083c909-eda0-4d38-96b7-94f15938bcae?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Dzika noc 2,2026-12-11,13:00,"2D, napisy",https://bilety.helios.pl/screen/764241bf-158a-4419-8239-5cc30b0ac372?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Poznaj swojego teścia,2026-12-11,13:40,"2D, dubbing",https://bilety.helios.pl/screen/bc282f8d-dfc0-4028-a6c3-5c8a2dd0b3ea?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część druga,2026-12-11,13:45,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00001269/69004
+Kalisz,Helios (Galeria Amber),Mój pies Barry,2026-12-11,13:50,"2D, dubbing",https://bilety.helios.pl/screen/900f1ee1-b8ea-44ad-952b-196f0fb8d2be?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Asteriks i Obeliks: Królestwo Nubii,2026-12-11,14:05,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002853/69060
+Kalisz,Helios (Galeria Amber),Hokus: Królestwo magii,2026-12-11,14:15,"2D, dubbing",https://bilety.helios.pl/screen/e5679a5a-2303-4907-89a4-95bcd1f39d0c?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Narodzenie Króla. Zero A.D,2026-12-11,14:45,"2D, napisy",https://bilety.helios.pl/screen/c25563ec-97e4-407d-a77e-47bae2bbfd46?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Asteriks i Obeliks: Królestwo Nubii,2026-12-11,14:50,"2D, dubbing",https://bilety.helios.pl/screen/5b8d790c-c953-40e2-a941-360b8415c134?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Hokus: Królestwo magii,2026-12-11,15:00,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002827/68946
+Kalisz,Multikino (Galeria Tęcza),Ebenezer Scrooge. Opowieść wigilijna,2026-12-11,15:10,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002885/68971
+Kalisz,Multikino (Galeria Tęcza),Camino dla opornych,2026-12-11,15:20,lektor,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002844/69026
 Kalisz,Kino Centrum 3D (CKiS),Lalka,2026-12-11,15:20,,https://kck.systembiletowy.pl/index.php/kup-bilet/lalka-2026-12-11-15-20
+Kalisz,Helios (Galeria Amber),Igrzyska śmierci: Wschód słońca w dniu dożynek,2026-12-11,15:45,"2D, napisy",https://bilety.helios.pl/screen/bc83a4a9-7e07-4a81-bf79-37ec8fec907e?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna,2026-12-11,16:00,"2D, napisy",https://bilety.helios.pl/screen/ddd20d9d-c17f-491c-be50-c2610b2799b1?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Asteriks i Obeliks: Królestwo Nubii,2026-12-11,16:10,"2D, dubbing",https://bilety.helios.pl/screen/220f2021-dba3-41d5-9bf4-b37cbdd1981f?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Asteriks i Obeliks: Królestwo Nubii,2026-12-11,16:15,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002853/69059
+Kalisz,Helios (Galeria Amber),Pikkuli i świąteczny Renifer,2026-12-11,16:15,"2D, dubbing",https://bilety.helios.pl/screen/159a3377-1e6e-4f23-b3a1-5efbbf55ede9?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Narodzenie Króla. Zero A.D,2026-12-11,16:50,"2D, napisy",https://bilety.helios.pl/screen/8fd8b48e-863f-45d5-8f94-579ab20c6154?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Diuna w Helios RePlay,2026-12-11,17:00,"2D, napisy",https://bilety.helios.pl/screen/39e78e15-38c9-4950-b8cc-9275e7c1036e?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Andre Rieu. Pada śnieg!,2026-12-11,17:30,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003021/67512
+Kalisz,Helios (Galeria Amber),Violetta Villas,2026-12-11,17:15,2D,https://bilety.helios.pl/screen/a285d7c9-d73c-4081-a9fc-1fdd889be348?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Holiday,2026-12-11,17:20,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003033/69003
+Kalisz,Multikino (Galeria Tęcza),Przepis na święta,2026-12-11,18:00,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002839/68824
+Kalisz,Multikino (Galeria Tęcza),Mój pies Barry,2026-12-11,18:10,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003028/69030
 Kalisz,Helios (Galeria Amber),Holiday 20. rocznica w Helios RePlay,2026-12-11,18:15,"2D, napisy",https://bilety.helios.pl/screen/4081d23b-465f-4341-be28-50094136ed8d?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Przepis na Święta,2026-12-11,18:15,2D,https://bilety.helios.pl/screen/1b47c5a5-c95c-4b4c-9a07-817cff803960?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Kino Centrum 3D (CKiS),Pieśni lasu,2026-12-11,18:20,,https://kck.systembiletowy.pl/index.php/kup-bilet/piesni-lasu-2026-12-11-18-20
+Kalisz,Multikino (Galeria Tęcza),Asteriks i Obeliks: Królestwo Nubii,2026-12-11,18:30,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002853/69057
+Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna,2026-12-11,18:45,"2D, dubbing",https://bilety.helios.pl/screen/301ba3e6-bcff-43cb-a8df-1f0cfeda5846?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Igrzyska śmierci: Wschód słońca w dniu dożynek,2026-12-11,19:15,"2D, napisy",https://bilety.helios.pl/screen/4168f7ba-80e2-43b0-81a1-4d772c386a43?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Poznaj swojego teścia,2026-12-11,19:40,"2D, napisy",https://bilety.helios.pl/screen/5fb86d9b-6b1c-4b02-9691-92a7d41f2e52?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Kino Centrum 3D (CKiS),Inni,2026-12-11,20:00,,https://kck.systembiletowy.pl/index.php/kup-bilet/inni-2026-12-11-20-00
 Kalisz,Helios (Galeria Amber),Diuna: Część druga w Helios RePlay,2026-12-11,20:15,"2D, napisy",https://bilety.helios.pl/screen/e5622dec-8858-4292-b35b-0d575d4224c1?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Violetta Villas,2026-12-11,20:15,2D,https://bilety.helios.pl/screen/01a4a8a5-9c2e-4fbd-a8df-57683c311727?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Violetta Villas,2026-12-11,20:20,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002735/69002
+Kalisz,Multikino (Galeria Tęcza),Dzika noc 2,2026-12-11,20:30,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003070/69028
+Kalisz,Multikino (Galeria Tęcza),Buddy,2026-12-11,20:40,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003038/68973
+Kalisz,Helios (Galeria Amber),Dzika noc 2,2026-12-11,20:50,"2D, napisy",https://bilety.helios.pl/screen/1fc06179-4df9-4927-af75-1885688e5e34?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Poznaj swojego teścia,2026-12-11,20:55,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002739/69061
+Kalisz,Helios (Galeria Amber),Buddy,2026-12-11,21:20,"2D, napisy",https://bilety.helios.pl/screen/4b17f0bf-04f7-4586-82ee-1530282b5dbd?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Mój pies Barry,2026-12-12,09:50,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003028/68982
+Kalisz,Helios (Galeria Amber),Asteriks i Obeliks: Królestwo Nubii,2026-12-12,10:00,"2D, dubbing",https://bilety.helios.pl/screen/e88abdc8-444a-4112-a966-9e9ba701a3b9?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Chmurka i Burza,2026-12-12,10:00,"2D, dubbing",https://bilety.helios.pl/screen/1dd6b7ed-1696-4219-9800-50a20738047a?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Hokus: Królestwo magii,2026-12-12,10:00,"2D, dubbing",https://bilety.helios.pl/screen/d3bd75b5-65a0-4cd3-bc92-76365e5c82b9?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Pikkuli i świąteczny Renifer,2026-12-12,10:10,"2D, dubbing",https://bilety.helios.pl/screen/007226a2-6396-4c9e-a575-0290d62092ef?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Baranek Shaun i Kudłata bestia,2026-12-12,10:15,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002733/69037
+Kalisz,Multikino (Galeria Tęcza),Chmurka i burza,2026-12-12,10:15,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002869/68956
+Kalisz,Multikino (Galeria Tęcza),Diuna,2026-12-12,10:20,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00000684/69013
+Kalisz,Helios (Galeria Amber),Mój pies Barry,2026-12-12,10:30,"2D, dubbing",https://bilety.helios.pl/screen/ffb6254b-eade-430b-8bcd-ef7ca01a5296?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna,2026-12-12,10:40,"2D, dubbing",https://bilety.helios.pl/screen/bc89940b-b709-42ff-b103-b0b3c96b6677?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Narodzenie Króla. Zero A.D.,2026-12-12,10:40,lektor,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002319/69072
+Kalisz,Helios (Galeria Amber),Narodzenie Króla. Zero A.D,2026-12-12,10:50,"2D, napisy",https://bilety.helios.pl/screen/743d0e77-9a2c-4b84-8e1a-430595279a5b?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Igrzyska śmierci. Wschód słońca w dniu dożynek,2026-12-12,11:45,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002525/68954
+Kalisz,Helios (Galeria Amber),Violetta Villas,2026-12-12,11:45,2D,https://bilety.helios.pl/screen/f462fd45-5a0d-4039-bf3e-2d935e7aabf7?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Asteriks i Obeliks: Królestwo Nubii,2026-12-12,12:10,"2D, dubbing",https://bilety.helios.pl/screen/9090d11a-2a8e-47c2-8713-e94f27f12717?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Hokus: Królestwo magii,2026-12-12,12:10,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002827/68981
+Kalisz,Helios (Galeria Amber),Igrzyska śmierci: Wschód słońca w dniu dożynek,2026-12-12,12:20,"2D, dubbing",https://bilety.helios.pl/screen/f033e30c-b945-452b-b744-50ff6143d573?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Clayface,2026-12-12,12:30,"2D, napisy",https://bilety.helios.pl/screen/5483d3d3-da3a-4bf2-bc3e-c9da7bff32ee?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Ebenezer Scrooge. Opowieść wigilijna,2026-12-12,12:30,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002885/69034
+Kalisz,Helios (Galeria Amber),Hokus: Królestwo magii,2026-12-12,13:00,"2D, dubbing",https://bilety.helios.pl/screen/cea03179-631d-465d-88f4-1810430c5216?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Nasza rewolucja,2026-12-12,13:15,2D,https://bilety.helios.pl/screen/35e6c8f7-6ab1-4beb-941e-dade5f0697cf?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Asteriks i Obeliks: Królestwo Nubii,2026-12-12,13:20,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002853/69071
+Kalisz,Helios (Galeria Amber),Chmurka i Burza,2026-12-12,13:30,"2D, dubbing",https://bilety.helios.pl/screen/911678d5-540f-4934-ba0b-df76b32569f9?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część druga,2026-12-12,13:50,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00001269/69012
+Kalisz,Helios (Galeria Amber),Poznaj swojego teścia,2026-12-12,14:20,"2D, dubbing",https://bilety.helios.pl/screen/e206ce6a-94bd-41bb-a8ae-c40c1fb81c9d?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Asteriks i Obeliks: Królestwo Nubii,2026-12-12,14:30,"2D, dubbing",https://bilety.helios.pl/screen/5253e974-5c90-4a19-97ac-22ea88232f9a?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Dzika noc 2,2026-12-12,14:40,"2D, napisy",https://bilety.helios.pl/screen/4946ea64-0c7c-4b31-b2c3-2dd073965344?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Hokus: Królestwo magii,2026-12-12,14:40,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002827/68980
 Kalisz,Helios (Galeria Amber),André Rieu. Pada śnieg! w Helios na Scenie,2026-12-12,15:00,"2D, napisy",https://bilety.helios.pl/screen/88772154-b01b-46da-86f4-b4f06129b737?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Andre Rieu. Pada śnieg!,2026-12-12,15:15,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003021/67513
+Kalisz,Multikino (Galeria Tęcza),Camino dla opornych,2026-12-12,15:10,lektor,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002844/69038
+Kalisz,Multikino (Galeria Tęcza),Asteriks i Obeliks: Królestwo Nubii,2026-12-12,15:30,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002853/69068
+Kalisz,Helios (Galeria Amber),Hokus: Królestwo magii,2026-12-12,15:30,"2D, dubbing",https://bilety.helios.pl/screen/2f6f5ffb-72c5-4dc3-8f73-d59846aad39e?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Igrzyska śmierci: Wschód słońca w dniu dożynek,2026-12-12,15:45,"2D, napisy",https://bilety.helios.pl/screen/842d96c4-e082-4e23-8b68-c94ec725896c?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna,2026-12-12,16:00,"2D, napisy",https://bilety.helios.pl/screen/5a572452-b00a-488b-85fe-00b368c7b89f?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Violetta Villas,2026-12-12,16:45,2D,https://bilety.helios.pl/screen/b3763545-6981-44e1-8d62-6d39404d9723?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Diuna w Helios RePlay,2026-12-12,17:00,"2D, napisy",https://bilety.helios.pl/screen/5cd74140-523f-4090-82bd-5a4d41d95300?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Kevin sam w domu,2026-12-12,17:30,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002534/67935
+Kalisz,Helios (Galeria Amber),Asteriks i Obeliks: Królestwo Nubii,2026-12-12,17:15,"2D, dubbing",https://bilety.helios.pl/screen/7ff35cfa-9e68-49ee-a6c3-f8e8c3b7b7ee?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Violetta Villas,2026-12-12,17:15,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002735/68983
+Kalisz,Multikino (Galeria Tęcza),Kevin sam w domu,2026-12-12,17:30,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002534/67935
+Kalisz,Multikino (Galeria Tęcza),Asteriks i Obeliks: Królestwo Nubii,2026-12-12,17:40,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002853/69070
+Kalisz,Multikino (Galeria Tęcza),Ebenezer Scrooge. Opowieść wigilijna,2026-12-12,17:50,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002885/69035
+Kalisz,Helios (Galeria Amber),Przepis na Święta,2026-12-12,18:00,2D,https://bilety.helios.pl/screen/0066afc4-bedb-4ac3-88a8-8e8f7ed73312?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Holiday 20. rocznica w Helios RePlay,2026-12-12,18:15,"2D, napisy",https://bilety.helios.pl/screen/59783021-b2b6-42cc-a891-f712816d1498?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Przepis na święta,2026-12-12,18:40,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002839/68955
+Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna,2026-12-12,18:45,"2D, dubbing",https://bilety.helios.pl/screen/e1a5b68a-80a4-40d1-aa97-2f8334bd4493?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Igrzyska śmierci: Wschód słońca w dniu dożynek,2026-12-12,19:15,"2D, napisy",https://bilety.helios.pl/screen/b89595e7-b70b-432c-9827-04c9f681617e?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Narodzenie Króla. Zero A.D,2026-12-12,19:30,"2D, napisy",https://bilety.helios.pl/screen/a5705043-9d99-4e99-b8b3-992ad59c2698?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Buddy,2026-12-12,19:45,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003038/69011
+Kalisz,Helios (Galeria Amber),Violetta Villas,2026-12-12,19:45,2D,https://bilety.helios.pl/screen/7af1c7e6-7ea8-412d-aa55-9c38742addc0?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Poznaj swojego teścia,2026-12-12,19:55,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002739/69069
+Kalisz,Multikino (Galeria Tęcza),Holiday,2026-12-12,20:10,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003033/68984
 Kalisz,Helios (Galeria Amber),Diuna: Część druga w Helios RePlay,2026-12-12,20:15,"2D, napisy",https://bilety.helios.pl/screen/c4918199-781b-463c-a4a9-84aa7b43e19b?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Dzika noc 2,2026-12-12,20:30,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003070/69036
+Kalisz,Helios (Galeria Amber),Poznaj swojego teścia,2026-12-12,20:40,"2D, napisy",https://bilety.helios.pl/screen/855ec41d-d18b-4560-ae00-e1635eac1507?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Dzika noc 2,2026-12-12,21:00,"2D, napisy",https://bilety.helios.pl/screen/33909c51-d113-41ab-a3c1-d5f128b216f0?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Buddy,2026-12-12,21:20,"2D, napisy",https://bilety.helios.pl/screen/a2bb3f03-9feb-40d8-bd79-0de9344933d3?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Chmurka i burza,2026-12-13,09:20,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002869/69048
+Kalisz,Multikino (Galeria Tęcza),Mój pies Barry,2026-12-13,09:35,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003028/68966
+Kalisz,Multikino (Galeria Tęcza),Pikkuli i świąteczny renifer,2026-12-13,09:45,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003001/68938
+Kalisz,Helios (Galeria Amber),Pikkuli i świąteczny Renifer,2026-12-13,10:10,"2D, dubbing",https://bilety.helios.pl/screen/0e6aa738-8fb2-4ca3-bd6f-a92ad26a3569?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Diuna,2026-12-13,10:15,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00000684/68995
+Kalisz,Helios (Galeria Amber),Asteriks i Obeliks: Królestwo Nubii,2026-12-13,10:20,"2D, dubbing",https://bilety.helios.pl/screen/c04aac4d-aac9-473f-b164-ab130bc0a362?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Hokus: Królestwo magii,2026-12-13,10:30,"2D, dubbing",https://bilety.helios.pl/screen/81931782-2284-4299-bb5e-10ba38fd00cc?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Hokus: Królestwo magii,2026-12-13,10:30,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002827/69022
+Kalisz,Multikino (Galeria Tęcza),Narodzenie Króla. Zero A.D.,2026-12-13,10:40,lektor,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002319/69051
+Kalisz,Helios (Galeria Amber),Przepis na Święta,2026-12-13,10:45,2D,https://bilety.helios.pl/screen/54fb2a6d-27e8-487f-b8f3-66ed9ce9ee5f?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Chmurka i Burza,2026-12-13,11:15,"2D, dubbing",https://bilety.helios.pl/screen/b12bcbf6-f897-4d75-8944-bc73e97b49aa?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Violetta Villas,2026-12-13,11:30,2D,https://bilety.helios.pl/screen/3a8a498c-fbe3-4eea-87db-66124db489a9?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Igrzyska śmierci. Wschód słońca w dniu dożynek,2026-12-13,11:40,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002525/68940
+Kalisz,Multikino (Galeria Tęcza),Hokus: Królestwo magii,2026-12-13,11:55,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002827/68964
 Kalisz,Helios (Galeria Amber),Holiday 20. rocznica w Helios RePlay,2026-12-13,12:00,"2D, napisy",https://bilety.helios.pl/screen/bcd9508c-7a2c-4d1e-a2db-d64625e66ea8?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Igrzyska śmierci: Wschód słońca w dniu dożynek,2026-12-13,12:15,"2D, dubbing",https://bilety.helios.pl/screen/0990cec4-9f83-45fc-be4a-23258b9c840a?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Diuna w Helios RePlay,2026-12-13,12:30,"2D, napisy",https://bilety.helios.pl/screen/993ff437-6830-4572-8ff3-f009e7a205e0?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Andre Rieu. Pada śnieg!,2026-12-13,15:00,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003021/67514
+Kalisz,Helios (Galeria Amber),Mój pies Barry,2026-12-13,12:45,"2D, dubbing",https://bilety.helios.pl/screen/f99dc9ce-16ef-46c2-bac1-c97c98251152?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Hokus: Królestwo magii,2026-12-13,13:00,"2D, dubbing",https://bilety.helios.pl/screen/6f6a7be5-49e4-4c99-b09b-cba38c42ed92?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna,2026-12-13,13:15,"2D, dubbing",https://bilety.helios.pl/screen/0c437662-5bc8-44d7-ad5d-b5285419723d?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Ebenezer Scrooge. Opowieść wigilijna,2026-12-13,13:15,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002885/69020
+Kalisz,Multikino (Galeria Tęcza),Asteriks i Obeliks: Królestwo Nubii,2026-12-13,13:20,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002853/69049
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część druga,2026-12-13,13:45,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00001269/68997
+Kalisz,Multikino (Galeria Tęcza),Hokus: Królestwo magii,2026-12-13,14:25,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002827/68965
+Kalisz,Helios (Galeria Amber),Narodzenie Króla. Zero A.D,2026-12-13,14:30,"2D, napisy",https://bilety.helios.pl/screen/63260a2e-27cf-4437-9f14-a5f57f809799?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),André Rieu. Pada śnieg! w Helios na Scenie,2026-12-13,15:00,"2D, napisy",https://bilety.helios.pl/screen/28f12c8d-1cbb-4aa3-b7c0-0a9754c82c44?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Asteriks i Obeliks: Królestwo Nubii,2026-12-13,15:15,"2D, dubbing",https://bilety.helios.pl/screen/78fea735-73ca-4c9d-ab0c-e9a8d7729400?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Asteriks i Obeliks: Królestwo Nubii,2026-12-13,15:30,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002853/69047
+Kalisz,Helios (Galeria Amber),Hokus: Królestwo magii,2026-12-13,15:30,"2D, dubbing",https://bilety.helios.pl/screen/61602436-235a-422c-a087-15e913a17fc2?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Diuna: Część druga w Helios RePlay,2026-12-13,15:40,"2D, napisy",https://bilety.helios.pl/screen/34b6b82e-a657-4304-bb97-0cd9a6acfcd7?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Igrzyska śmierci: Wschód słońca w dniu dożynek,2026-12-13,15:45,"2D, napisy",https://bilety.helios.pl/screen/d667f382-07a7-4b16-b397-f31a55545fd3?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Camino dla opornych,2026-12-13,16:00,lektor,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002844/69021
+Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna,2026-12-13,16:00,"2D, napisy",https://bilety.helios.pl/screen/bd3e4805-6a34-4203-80b1-ca910c9d19a1?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Kino Centrum 3D (CKiS),Jazz nocy generała,2026-12-13,16:00,,https://kck.systembiletowy.pl/index.php/kup-bilet/jazz-nocy-generala-2026-12-13-16-00
+Kalisz,Multikino (Galeria Tęcza),Violetta Villas,2026-12-13,17:00,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002735/68968
+Kalisz,Helios (Galeria Amber),Violetta Villas,2026-12-13,17:15,2D,https://bilety.helios.pl/screen/62af8220-ba8f-4ff6-99e6-b3ca808b511e?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Przepis na święta,2026-12-13,17:25,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002839/68994
+Kalisz,Helios (Galeria Amber),Asteriks i Obeliks: Królestwo Nubii,2026-12-13,17:30,"2D, dubbing",https://bilety.helios.pl/screen/fecb2091-0672-4a82-bc9a-7d3e94c72899?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Asteriks i Obeliks: Królestwo Nubii,2026-12-13,17:40,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002853/69052
+Kalisz,Helios (Galeria Amber),Poznaj swojego teścia,2026-12-13,18:00,"2D, dubbing",https://bilety.helios.pl/screen/ee053187-37b7-4939-bc82-a5fbdb74b978?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Nasza rewolucja,2026-12-13,18:15,2D,https://bilety.helios.pl/screen/e13d504a-a245-42d0-bd51-e2f1ed1f9902?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Dzika noc 2,2026-12-13,18:25,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003070/68939
+Kalisz,Multikino (Galeria Tęcza),Ebenezer Scrooge. Opowieść wigilijna,2026-12-13,18:35,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002885/69023
+Kalisz,Helios (Galeria Amber),Przepis na Święta,2026-12-13,18:45,2D,https://bilety.helios.pl/screen/01e683af-16e8-4e51-a14e-887b7dd82475?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna,2026-12-13,19:00,"2D, dubbing",https://bilety.helios.pl/screen/28836f95-7575-484a-bf35-3b82a5e7f8cf?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Kino Centrum 3D (CKiS),Pieśni lasu,2026-12-13,19:00,,https://kck.systembiletowy.pl/index.php/kup-bilet/piesni-lasu-2026-12-13-19-00
-Kalisz,Multikino (Galeria Tęcza),Największy lęk Hitlera: proces przeciwko sztuce zdegenerowanej,2026-12-14,15:00,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002903/67945
+Kalisz,Helios (Galeria Amber),Igrzyska śmierci: Wschód słońca w dniu dożynek,2026-12-13,19:15,"2D, napisy",https://bilety.helios.pl/screen/23339adc-18bb-4313-ae94-111f0db501c4?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Violetta Villas,2026-12-13,19:45,2D,https://bilety.helios.pl/screen/ae6aee73-71dc-4c7d-bb49-5b5886125786?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Poznaj swojego teścia,2026-12-13,19:55,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002739/69050
+Kalisz,Multikino (Galeria Tęcza),Buddy,2026-12-13,20:00,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003038/68996
+Kalisz,Multikino (Galeria Tęcza),Holiday,2026-12-13,20:10,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003033/68967
+Kalisz,Helios (Galeria Amber),Dzika noc 2,2026-12-13,20:20,"2D, napisy",https://bilety.helios.pl/screen/4d8b2030-dbcb-4362-9be8-2168cd976db7?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Poznaj swojego teścia,2026-12-13,20:30,"2D, napisy",https://bilety.helios.pl/screen/801c9029-ffa9-457b-a9dd-cfb0ff972bbb?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Buddy,2026-12-13,21:00,"2D, napisy",https://bilety.helios.pl/screen/24e3bad7-3f30-415f-93c7-f654d62e7a42?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna,2026-12-14,09:00,"2D, dubbing",https://bilety.helios.pl/screen/a222241e-bebe-434d-8b22-e55a89529d3c?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Ebenezer Scrooge. Opowieść wigilijna,2026-12-14,09:00,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002885/69018
+Kalisz,Helios (Galeria Amber),Przepis na Święta,2026-12-14,09:00,2D,https://bilety.helios.pl/screen/afa0a8e1-7d3c-4b7e-b6a0-a107fdfffc21?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna,2026-12-14,09:30,"2D, dubbing",https://bilety.helios.pl/screen/8b985a1e-eba6-4c3c-8de2-d1a6beb3f30e?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Pikkuli i świąteczny renifer,2026-12-14,09:30,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003001/68985
+Kalisz,Helios (Galeria Amber),Przepis na Święta,2026-12-14,09:30,2D,https://bilety.helios.pl/screen/fd8254bc-d09c-491c-9da2-24c9fa4f8544?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Mój pies Barry,2026-12-14,09:40,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003028/68958
+Kalisz,Multikino (Galeria Tęcza),Chmurka i burza,2026-12-14,10:15,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002869/68932
+Kalisz,Multikino (Galeria Tęcza),Narodzenie Króla. Zero A.D.,2026-12-14,10:40,lektor,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002319/69040
+Kalisz,Helios (Galeria Amber),Asteriks i Obeliks: Królestwo Nubii,2026-12-14,11:00,"2D, dubbing",https://bilety.helios.pl/screen/8ea8cebb-faf9-42d3-aded-fa12cd21942a?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Chmurka i Burza,2026-12-14,11:10,"2D, dubbing",https://bilety.helios.pl/screen/c857553f-2274-4746-ba5c-0a7935b58a9e?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Hokus: Królestwo magii,2026-12-14,11:20,"2D, dubbing",https://bilety.helios.pl/screen/caac0754-1964-44df-a43d-65f7aac6ae47?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Pikkuli i świąteczny Renifer,2026-12-14,11:30,"2D, dubbing",https://bilety.helios.pl/screen/5921cc06-d91e-4bf8-b29a-65c3971a80f3?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Igrzyska śmierci. Wschód słońca w dniu dożynek,2026-12-14,11:35,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002525/68930
+Kalisz,Helios (Galeria Amber),Violetta Villas,2026-12-14,11:45,2D,https://bilety.helios.pl/screen/7ea395fa-61dd-41e3-bd59-8cfdde35a8d2?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Hokus: Królestwo magii,2026-12-14,12:00,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002827/68987
+Kalisz,Multikino (Galeria Tęcza),Przepis na święta,2026-12-14,12:00,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002839/68960
+Kalisz,Helios (Galeria Amber),Igrzyska śmierci: Wschód słońca w dniu dożynek,2026-12-14,12:10,"2D, dubbing",https://bilety.helios.pl/screen/d31f93cb-289c-4a80-ae7a-d19191fdf0e5?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Ebenezer Scrooge. Opowieść wigilijna,2026-12-14,12:20,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002885/69015
+Kalisz,Helios (Galeria Amber),Mój pies Barry,2026-12-14,12:40,"2D, dubbing",https://bilety.helios.pl/screen/168e9997-43b1-4f2e-afe3-a4898d0b88aa?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Asteriks i Obeliks: Królestwo Nubii,2026-12-14,12:50,"2D, dubbing",https://bilety.helios.pl/screen/0535942e-9f7e-424b-9297-08a6166f5467?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Asteriks i Obeliks: Królestwo Nubii,2026-12-14,13:20,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002853/69042
+Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna,2026-12-14,13:20,"2D, dubbing",https://bilety.helios.pl/screen/b3afdb7c-c8ac-474c-920a-96bc9f1e6aad?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Poznaj swojego teścia,2026-12-14,13:40,"2D, dubbing",https://bilety.helios.pl/screen/c6ea5827-23e8-473c-9c2a-8103eed228f3?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Chmurka i Burza,2026-12-14,13:50,"2D, dubbing",https://bilety.helios.pl/screen/d3b27055-1b9a-4fd4-8bcc-1f91e3a774e2?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Hokus: Królestwo magii,2026-12-14,14:30,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002827/68989
+Kalisz,Multikino (Galeria Tęcza),Ebenezer Scrooge. Opowieść wigilijna,2026-12-14,14:35,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002885/68961
+Kalisz,Helios (Galeria Amber),Dzika noc 2,2026-12-14,14:40,"2D, napisy",https://bilety.helios.pl/screen/6d6c0fcd-e3cd-442c-9e25-fd5b1106fbdf?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Camino dla opornych,2026-12-14,15:00,lektor,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002844/69016
+Kalisz,Multikino (Galeria Tęcza),Największy lęk Hitlera: proces przeciwko sztuce zdegenerowanej,2026-12-14,15:00,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002903/68933
+Kalisz,Helios (Galeria Amber),Narodzenie Króla. Zero A.D,2026-12-14,15:00,"2D, napisy",https://bilety.helios.pl/screen/c94bcef3-8501-49cf-a4fe-a2ba8620b2f8?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Asteriks i Obeliks: Królestwo Nubii,2026-12-14,15:10,"2D, dubbing",https://bilety.helios.pl/screen/61ead642-a0a1-452b-a147-d5042bc16dec?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Hokus: Królestwo magii,2026-12-14,15:20,"2D, dubbing",https://bilety.helios.pl/screen/2cf61401-635c-43d0-8cfe-5020d3a41ecc?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Asteriks i Obeliks: Królestwo Nubii,2026-12-14,15:30,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002853/69039
+Kalisz,Helios (Galeria Amber),Igrzyska śmierci: Wschód słońca w dniu dożynek,2026-12-14,15:45,"2D, napisy",https://bilety.helios.pl/screen/cd1d55ca-4def-4f59-931c-5b17bc8f42e4?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Kino Centrum 3D (CKiS),Jazz nocy generała,2026-12-14,15:50,,https://kck.systembiletowy.pl/index.php/kup-bilet/jazz-nocy-generala-2026-12-14-15-50
-Kalisz,Multikino (Galeria Tęcza),Hauser symfonicznie z Royal Albert Hall,2026-12-14,17:10,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003023/67503
+Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna,2026-12-14,16:00,"2D, napisy",https://bilety.helios.pl/screen/f46d549c-4a1f-4c4a-81a5-0637dcda438a?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Pikkuli i świąteczny Renifer,2026-12-14,16:15,"2D, dubbing",https://bilety.helios.pl/screen/82e1f48b-3845-4ce9-95d6-369db80f5297?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Hokus: Królestwo magii,2026-12-14,17:00,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002827/68988
+Kalisz,Helios (Galeria Amber),Violetta Villas,2026-12-14,17:15,2D,https://bilety.helios.pl/screen/70d1626e-5414-4637-a068-1e44711f962c?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Violetta Villas,2026-12-14,17:15,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002735/68959
 Kalisz,Kino Centrum 3D (CKiS),Pieśni lasu,2026-12-14,17:20,,https://kck.systembiletowy.pl/index.php/kup-bilet/piesni-lasu-2026-12-14-17-20
+Kalisz,Helios (Galeria Amber),Narodzenie Króla. Zero A.D,2026-12-14,17:30,"2D, napisy",https://bilety.helios.pl/screen/baf664b8-5e02-4996-888d-950539dec7d7?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Asteriks i Obeliks: Królestwo Nubii,2026-12-14,17:40,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002853/69043
+Kalisz,Helios (Galeria Amber),Asteriks i Obeliks: Królestwo Nubii,2026-12-14,17:45,"2D, dubbing",https://bilety.helios.pl/screen/678e8786-e2d2-47b8-93d1-d4182c32537c?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Ebenezer Scrooge. Opowieść wigilijna,2026-12-14,17:50,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002885/69014
 Kalisz,Helios (Galeria Amber),Lachtara. Tęsknota - Kino Konesera,2026-12-14,18:00,2D,https://bilety.helios.pl/screen/61a4bbe5-2493-4a9d-8c47-7909a284c46b?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Nasza rewolucja,2026-12-14,18:15,2D,https://bilety.helios.pl/screen/2f14e23e-e4b6-4853-a825-534d67df0316?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna,2026-12-14,18:45,"2D, dubbing",https://bilety.helios.pl/screen/1d9d5d9c-bb40-4f1e-a232-c4743bf66b66?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Kino Centrum 3D (CKiS),Wilki,2026-12-14,19:00,,https://kck.systembiletowy.pl/index.php/kup-bilet/wilki-2026-12-14-19-00
-Kalisz,Multikino (Galeria Tęcza),Nagi lunch,2026-12-14,20:00,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003032/67936
+Kalisz,Helios (Galeria Amber),Igrzyska śmierci: Wschód słońca w dniu dożynek,2026-12-14,19:15,"2D, napisy",https://bilety.helios.pl/screen/b57ded69-4389-492b-97cb-bb0c7588dc64?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Holiday,2026-12-14,19:25,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003033/68986
+Kalisz,Multikino (Galeria Tęcza),Poznaj swojego teścia,2026-12-14,19:55,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002739/69041
+Kalisz,Multikino (Galeria Tęcza),Nagi lunch,2026-12-14,20:00,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003032/68931
+Kalisz,Helios (Galeria Amber),Przepis na Święta,2026-12-14,20:00,2D,https://bilety.helios.pl/screen/d0cdc15b-6b60-4b7f-a80f-e86121df38ac?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Szymon Godziek - Moja historia na Red Bull Rampage w Helios Sport,2026-12-14,20:00,2D,https://bilety.helios.pl/screen/a4c7aa61-e276-4dca-8f85-bb78d24d7eed?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Buddy,2026-12-14,20:10,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003038/68957
+Kalisz,Helios (Galeria Amber),Violetta Villas,2026-12-14,20:15,2D,https://bilety.helios.pl/screen/afc78f4b-c3f7-4280-9314-e8fc3043827f?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Dzika noc 2,2026-12-14,20:30,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003070/69017
+Kalisz,Helios (Galeria Amber),Poznaj swojego teścia,2026-12-14,20:30,"2D, napisy",https://bilety.helios.pl/screen/56b64c3b-260b-42a0-a62a-27be8124bd41?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Dzika noc 2,2026-12-14,21:00,"2D, napisy",https://bilety.helios.pl/screen/f8614021-f97f-4fe4-8009-e59447165d77?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Buddy,2026-12-14,21:20,"2D, napisy",https://bilety.helios.pl/screen/375dfa94-5a38-4433-81cd-03f9280c7007?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Ebenezer Scrooge. Opowieść wigilijna,2026-12-15,09:00,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002885/69031
+Kalisz,Helios (Galeria Amber),Kot Prot,2026-12-15,09:00,"2D, dubbing",https://bilety.helios.pl/screen/2bc2e5fd-4a2c-4042-8694-06bfa462d309?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Przepis na Święta,2026-12-15,09:00,2D,https://bilety.helios.pl/screen/bd214204-6146-40b6-8227-412c66a811c2?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Narodzenie Króla. Zero A.D.,2026-12-15,09:30,lektor,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002319/68976
+Kalisz,Multikino (Galeria Tęcza),Pikkuli i świąteczny renifer,2026-12-15,09:30,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003001/69008
+Kalisz,Multikino (Galeria Tęcza),Chmurka i burza,2026-12-15,10:50,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002869/68950
+Kalisz,Helios (Galeria Amber),Asteriks i Obeliks: Królestwo Nubii,2026-12-15,11:00,"2D, dubbing",https://bilety.helios.pl/screen/bf02ab55-872f-470b-9517-5918c2de4aba?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Pikkuli i świąteczny renifer,2026-12-15,11:00,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003001/69064
+Kalisz,Helios (Galeria Amber),Chmurka i Burza,2026-12-15,11:10,"2D, dubbing",https://bilety.helios.pl/screen/1a0ff97b-fd16-401f-af8d-6f21c0cb3188?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Hokus: Królestwo magii,2026-12-15,11:20,"2D, dubbing",https://bilety.helios.pl/screen/8fd0ed6f-af62-49ac-b104-21ce23e895f3?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Pikkuli i świąteczny Renifer,2026-12-15,11:30,"2D, dubbing",https://bilety.helios.pl/screen/b5da5944-6921-40f2-8505-33d6fb480a9e?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Ebenezer Scrooge. Opowieść wigilijna,2026-12-15,11:35,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002885/69009
+Kalisz,Helios (Galeria Amber),Violetta Villas,2026-12-15,11:45,2D,https://bilety.helios.pl/screen/8100bbb0-27dc-48a2-9f0a-2ea8a496c577?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Hokus: Królestwo magii,2026-12-15,12:10,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002827/68977
+Kalisz,Helios (Galeria Amber),Igrzyska śmierci: Wschód słońca w dniu dożynek,2026-12-15,12:10,"2D, dubbing",https://bilety.helios.pl/screen/9f89ae7a-666c-4357-8645-5e673bfff8b6?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Violetta Villas,2026-12-15,12:15,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002735/68952
+Kalisz,Helios (Galeria Amber),Asteriks i Obeliks: Królestwo Nubii,2026-12-15,12:30,"2D, dubbing",https://bilety.helios.pl/screen/9e949dae-11b1-4bcf-af8e-3e2d1ed7a5cb?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Igrzyska śmierci. Wschód słońca w dniu dożynek,2026-12-15,12:35,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002525/69033
+Kalisz,Helios (Galeria Amber),Mój pies Barry,2026-12-15,12:40,"2D, dubbing",https://bilety.helios.pl/screen/ae2af0d6-f13c-4890-b3bf-48e9763b5114?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Asteriks i Obeliks: Królestwo Nubii,2026-12-15,13:20,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002853/69063
+Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna,2026-12-15,13:20,"2D, dubbing",https://bilety.helios.pl/screen/dfa161c3-92bb-4506-87c5-412b6474db3b?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Poznaj swojego teścia,2026-12-15,13:40,"2D, dubbing",https://bilety.helios.pl/screen/13151adf-5ba7-4382-ba26-859a64f60983?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Chmurka i Burza,2026-12-15,13:50,"2D, dubbing",https://bilety.helios.pl/screen/e04c4411-e85d-4642-b0dd-3019121a24f3?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Ebenezer Scrooge. Opowieść wigilijna,2026-12-15,14:20,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002885/69010
+Kalisz,Helios (Galeria Amber),Dzika noc 2,2026-12-15,14:40,"2D, napisy",https://bilety.helios.pl/screen/f4fb277c-858b-4ab7-8331-022ad8e80828?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Hokus: Królestwo magii,2026-12-15,14:40,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002827/68979
+Kalisz,Helios (Galeria Amber),Asteriks i Obeliks: Królestwo Nubii,2026-12-15,14:50,"2D, dubbing",https://bilety.helios.pl/screen/217f0af9-c593-49b0-80bd-47cdc0f9ed75?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Narodzenie Króla. Zero A.D,2026-12-15,15:00,"2D, napisy",https://bilety.helios.pl/screen/b19b6726-9751-463c-b188-e5ce91456b41?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Przepis na święta,2026-12-15,15:15,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002839/68953
+Kalisz,Helios (Galeria Amber),Hokus: Królestwo magii,2026-12-15,15:20,"2D, dubbing",https://bilety.helios.pl/screen/501e379f-e554-41e6-9a8c-62162974433d?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Kino Centrum 3D (CKiS),Lalka,2026-12-15,15:20,,https://kck.systembiletowy.pl/index.php/kup-bilet/lalka-2026-12-15-15-20
-Kalisz,Multikino (Galeria Tęcza),Córki góry,2026-12-15,18:00,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003039/67941
+Kalisz,Multikino (Galeria Tęcza),Asteriks i Obeliks: Królestwo Nubii,2026-12-15,15:30,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002853/69065
+Kalisz,Helios (Galeria Amber),Igrzyska śmierci: Wschód słońca w dniu dożynek,2026-12-15,15:45,"2D, napisy",https://bilety.helios.pl/screen/02588b8c-75ba-45a1-a83a-d3956e85add0?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna,2026-12-15,16:00,"2D, napisy",https://bilety.helios.pl/screen/937a1474-0356-416c-b8a1-fea445cccb89?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Violetta Villas,2026-12-15,16:00,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002735/69032
+Kalisz,Helios (Galeria Amber),Pikkuli i świąteczny Renifer,2026-12-15,16:15,"2D, dubbing",https://bilety.helios.pl/screen/bac2b6e4-6c7c-436c-af6c-673a4d47203d?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Ebenezer Scrooge. Opowieść wigilijna,2026-12-15,17:00,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002885/69006
+Kalisz,Helios (Galeria Amber),Violetta Villas,2026-12-15,17:00,2D,https://bilety.helios.pl/screen/4e191102-3341-48e9-aa67-759918a0fbd9?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Asteriks i Obeliks: Królestwo Nubii,2026-12-15,17:15,"2D, dubbing",https://bilety.helios.pl/screen/425d97be-5249-4e46-8abb-0f17c9d49607?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Camino dla opornych,2026-12-15,17:15,lektor,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002844/68978
+Kalisz,Multikino (Galeria Tęcza),Asteriks i Obeliks: Królestwo Nubii,2026-12-15,17:40,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002853/69067
+Kalisz,Helios (Galeria Amber),Nasza rewolucja,2026-12-15,17:45,2D,https://bilety.helios.pl/screen/89a43358-0068-4e4b-a799-e9c0f936e556?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Córki góry,2026-12-15,18:00,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003039/67941
+Kalisz,Helios (Galeria Amber),Przepis na Święta,2026-12-15,18:00,2D,https://bilety.helios.pl/screen/8bff353d-3123-429b-9a92-647f858ae71a?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna,2026-12-15,18:15,"2D, dubbing",https://bilety.helios.pl/screen/464d09bb-0efe-401f-9256-b3b893a4b0a9?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Kino Centrum 3D (CKiS),Pieśni lasu,2026-12-15,18:20,,https://kck.systembiletowy.pl/index.php/kup-bilet/piesni-lasu-2026-12-15-18-20
-Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-15,19:00,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/64905
+Kalisz,Helios (Galeria Amber),Igrzyska śmierci: Wschód słońca w dniu dożynek,2026-12-15,18:45,"2D, napisy",https://bilety.helios.pl/screen/f97f5eb3-03ed-40e5-abbd-8191411efb1f?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-15,19:00,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/64905
 Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2026-12-15,19:00,"2D, napisy",https://bilety.helios.pl/screen/9baf3cfd-0f32-4a69-bf96-4e010ae6bb7e?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Narodzenie Króla. Zero A.D,2026-12-15,19:30,"2D, napisy",https://bilety.helios.pl/screen/e734ceec-9248-4045-a8c9-c63efa669b7c?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Holiday,2026-12-15,19:40,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003033/69007
+Kalisz,Multikino (Galeria Tęcza),Poznaj swojego teścia,2026-12-15,19:55,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002739/69066
+Kalisz,Helios (Galeria Amber),Violetta Villas,2026-12-15,20:00,2D,https://bilety.helios.pl/screen/69091765-0b2c-444d-8358-6a5d0d9cc85a?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Kino Centrum 3D (CKiS),Wszystko na sprzedaż,2026-12-15,20:00,,https://kck.systembiletowy.pl/index.php/kup-bilet/wszystko-na-sprzedaz-2026-12-15-20-00
+Kalisz,Multikino (Galeria Tęcza),Buddy,2026-12-15,20:10,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003038/68975
+Kalisz,Multikino (Galeria Tęcza),Dzika noc 2,2026-12-15,20:25,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003070/68951
+Kalisz,Helios (Galeria Amber),Poznaj swojego teścia,2026-12-15,20:30,"2D, napisy",https://bilety.helios.pl/screen/dc79b0c5-4678-4513-bc09-c0cb0157136a?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Dzika noc 2,2026-12-15,20:45,"2D, napisy",https://bilety.helios.pl/screen/0d005aab-3437-420c-ab13-c32bfc1bbb84?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Buddy,2026-12-15,21:00,"2D, napisy",https://bilety.helios.pl/screen/6a28bae2-7df3-4fd9-8ecb-c93828148b93?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2026-12-16,00:05,"2D, dubbing",https://bilety.helios.pl/screen/1c06bf7f-fded-457b-a611-85077e865064?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Avengers: Doomsday Infinity Vision,2026-12-16,00:05,"2D, napisy",https://bilety.helios.pl/screen/d81a13a1-8fa9-44a3-ae68-9b9a5914fd74?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Ebenezer Scrooge. Opowieść wigilijna,2026-12-16,09:00,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002885/68944
+Kalisz,Multikino (Galeria Tęcza),Hokus: Królestwo magii,2026-12-16,09:00,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002827/68970
+Kalisz,Helios (Galeria Amber),Mój pies Barry,2026-12-16,09:00,"2D, dubbing",https://bilety.helios.pl/screen/3c37fb80-e9cc-4273-9376-03a0412955cb?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Chmurka i burza,2026-12-16,09:15,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002869/69025
+Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna,2026-12-16,09:30,"2D, dubbing",https://bilety.helios.pl/screen/d3af5f08-9bdb-42c2-a987-62fd393731b0?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Chmurka i Burza,2026-12-16,09:40,"2D, dubbing",https://bilety.helios.pl/screen/f688d4b3-e56d-4fa0-ac4d-8836887a1506?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna - 2D DUB - KNT,2026-12-16,10:00,"2D, dubbing",https://bilety.helios.pl/screen/347368c7-bae2-41c7-9091-ede06fc120d5?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Vinski i skarb wikingów - KNT,2026-12-16,10:00,"2D, dubbing",https://bilety.helios.pl/screen/9aba6b39-87c9-4565-8897-01490c46d2c4?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Avengers: Doomsday Infinity Vision,2026-12-16,10:30,"2D, dubbing",https://bilety.helios.pl/screen/f0758e4b-d22b-4b07-bfc0-6248b0d36c64?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-16,10:30,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67015
+Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna,2026-12-16,10:30,"2D, dubbing",https://bilety.helios.pl/screen/08f8a63b-615c-4d28-b0c2-222568c67c25?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-16,10:40,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/67008
+Kalisz,Multikino (Galeria Tęcza),Narodzenie Króla. Zero A.D.,2026-12-16,11:10,lektor,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002319/69053
+Kalisz,Helios (Galeria Amber),Asteriks i Obeliks: Królestwo Nubii,2026-12-16,11:15,"2D, dubbing",https://bilety.helios.pl/screen/95672683-eaed-4e2d-8e7c-2b398c48840a?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2026-12-16,11:15,"2D, dubbing",https://bilety.helios.pl/screen/11d7c5ee-5ce1-461b-83d0-9050956e532b?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-16,11:40,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/66241
+Kalisz,Helios (Galeria Amber),Pikkuli i świąteczny Renifer,2026-12-16,11:40,"2D, dubbing",https://bilety.helios.pl/screen/f1f236bf-cd68-4153-9760-707aea738014?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Narodzenie Króla. Zero A.D,2026-12-16,12:00,"2D, napisy",https://bilety.helios.pl/screen/dcaa8ea3-d9bb-4bd1-a7fe-c8eaf8863cb0?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2026-12-16,12:30,"2D, napisy",https://bilety.helios.pl/screen/e157501d-9f52-4971-b30b-45497efca44d?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-16,12:40,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67021
-Kalisz,Multikino (Galeria Tęcza),Największy lęk Hitlera: proces przeciwko sztuce zdegenerowanej,2026-12-16,13:00,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002903/67944
-Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-16,13:50,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67013
+Kalisz,Helios (Galeria Amber),Violetta Villas,2026-12-16,12:40,2D,https://bilety.helios.pl/screen/0cb04e03-559c-470a-953b-0d1d5bbabe44?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Największy lęk Hitlera: proces przeciwko sztuce zdegenerowanej,2026-12-16,13:00,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002903/68941
+Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna,2026-12-16,13:30,"2D, dubbing",https://bilety.helios.pl/screen/1d79c375-54ed-42bc-9b71-b8547efa51d5?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Asteriks i Obeliks: Królestwo Nubii,2026-12-16,13:40,"2D, dubbing",https://bilety.helios.pl/screen/cd39cf05-5a57-44e0-89f6-42e3cfd5c26a?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Asteriks i Obeliks: Królestwo Nubii,2026-12-16,13:50,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002853/69054
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-16,13:50,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/68998
 Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2026-12-16,13:50,"2D, dubbing",https://bilety.helios.pl/screen/02217d1d-4c29-4052-a12d-391693d1df9e?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-16,14:20,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/66236
 Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2026-12-16,14:30,"2D, dubbing",https://bilety.helios.pl/screen/227fbeb1-4384-41bf-aec9-49349f6f386b?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-16,15:20,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/67004
+Kalisz,Helios (Galeria Amber),Przepis na Święta,2026-12-16,14:40,2D,https://bilety.helios.pl/screen/159321b3-2c84-48c6-b88e-fa790c74f5db?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Ebenezer Scrooge. Opowieść wigilijna,2026-12-16,15:10,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002885/68945
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-16,15:20,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/68969
+Kalisz,Helios (Galeria Amber),Hokus: Królestwo magii,2026-12-16,15:40,"2D, dubbing",https://bilety.helios.pl/screen/49345a1e-ae5d-421f-97a5-63a1583f534a?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Kino Centrum 3D (CKiS),Jazz nocy generała,2026-12-16,15:50,,https://kck.systembiletowy.pl/index.php/kup-bilet/jazz-nocy-generala-2026-12-16-15-50
-Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-16,16:00,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67020
+Kalisz,Helios (Galeria Amber),André Rieu. Pada śnieg! w Helios na Scenie,2026-12-16,16:00,"2D, napisy",https://bilety.helios.pl/screen/6e5cd130-604a-434a-87b9-96927b6c7628?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-16,16:00,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/69056
 Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2026-12-16,16:00,"2D, napisy",https://bilety.helios.pl/screen/6c9b12a0-ee4c-428d-b71b-1cf56a865803?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2026-12-16,16:15,"3D, dubbing",https://bilety.helios.pl/screen/6d1793d8-1988-4c7f-998e-f9f6fc0ed450?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Avengers: Doomsday Infinity Vision,2026-12-16,17:00,"2D, napisy",https://bilety.helios.pl/screen/c715fe6d-acdd-4717-ace3-8553667138ad?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-16,17:10,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67012
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-16,17:10,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/69000
+Kalisz,Helios (Galeria Amber),Violetta Villas,2026-12-16,17:15,2D,https://bilety.helios.pl/screen/772fe060-ed1c-4848-b65b-fd710e58614c?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Kino Centrum 3D (CKiS),Pieśni lasu,2026-12-16,17:20,,https://kck.systembiletowy.pl/index.php/kup-bilet/piesni-lasu-2026-12-16-17-20
+Kalisz,Multikino (Galeria Tęcza),Ebenezer Scrooge. Opowieść wigilijna,2026-12-16,17:50,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002885/68942
 Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2026-12-16,18:00,"2D, dubbing",https://bilety.helios.pl/screen/d39ab82c-fd7b-4a39-956b-bee3a98bab5b?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-16,18:00,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/67007
-Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-16,19:00,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/66243
+Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna,2026-12-16,18:10,"2D, napisy",https://bilety.helios.pl/screen/7a6cd133-2e04-453e-af5b-7d299209df96?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-16,19:00,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/66243
 Kalisz,Kino Centrum 3D (CKiS),Diuna: Część trzecia,2026-12-16,19:00,,https://kck.systembiletowy.pl/index.php/kup-bilet/diuna-czesc-trzecia-2026-12-16-19-00
 Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2026-12-16,19:10,"2D, dubbing",https://bilety.helios.pl/screen/818a4fde-98ee-4065-9038-e5c33f4216bf?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-16,19:20,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67022
-Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-16,20:30,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67014
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-16,19:20,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67022
+Kalisz,Helios (Galeria Amber),Igrzyska śmierci: Wschód słońca w dniu dożynek,2026-12-16,19:20,"2D, napisy",https://bilety.helios.pl/screen/c0539af3-1177-44f6-8a56-42b72e1ee14a?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2026-12-16,19:45,"3D, napisy",https://bilety.helios.pl/screen/b72f81ba-73d5-4dc8-830d-28eeb3e243c9?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Poznaj swojego teścia,2026-12-16,20:15,"2D, napisy",https://bilety.helios.pl/screen/f5de75ae-e0ec-4b36-92ec-8b21cdc39180?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-16,20:30,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/68999
 Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2026-12-16,20:30,"2D, napisy",https://bilety.helios.pl/screen/7247fcae-217f-48b5-bc75-e61f5ea4d5af?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Buddy,2026-12-16,20:40,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003038/68943
+Kalisz,Helios (Galeria Amber),Dzika noc 2,2026-12-16,20:45,"2D, napisy",https://bilety.helios.pl/screen/bdb0b1c3-c93c-4f7f-ae06-ac056cf6282e?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Dzika noc 2,2026-12-16,21:15,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003070/69024
 Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2026-12-16,21:30,"2D, napisy",https://bilety.helios.pl/screen/5d240798-1519-4a76-84ad-8d4a154facca?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2026-12-16,22:15,"2D, napisy",https://bilety.helios.pl/screen/180ccac8-048f-452a-aa6a-41cdb5dc7125?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-17,09:00,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/69019
+Kalisz,Multikino (Galeria Tęcza),Dzika noc 2,2026-12-17,09:10,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003070/68962
+Kalisz,Multikino (Galeria Tęcza),Chmurka i burza,2026-12-17,09:15,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002869/68991
+Kalisz,Multikino (Galeria Tęcza),Narodzenie Króla. Zero A.D.,2026-12-17,09:45,lektor,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002319/69045
+Kalisz,Helios (Galeria Amber),Elf. Świąteczne życzenie ,2026-12-17,10:00,"2D, dubbing",https://bilety.helios.pl/screen/ce96f90b-321e-403b-b0c8-90dc92a56edc?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Igrzyska śmierci: Wschód słońca w dniu dożynek,2026-12-17,10:00,"2D, dubbing",https://bilety.helios.pl/screen/81a88d3e-e803-450b-9da5-b38d87b94fc9?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2026-12-17,10:15,"2D, dubbing",https://bilety.helios.pl/screen/fb4686e8-4621-4026-a8be-e3421a358640?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-17,10:30,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67019
-Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-17,10:40,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/67011
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-17,10:30,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/68992
 Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2026-12-17,10:45,"2D, dubbing",https://bilety.helios.pl/screen/c722e27d-e9df-4598-837c-c47b6ea7ffc3?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-17,11:40,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/67005
-Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2026-12-17,11:45,"2D, dubbing",https://bilety.helios.pl/screen/6f0ea5f3-6a9c-405e-9265-3b9a1e6a911a?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-17,12:40,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67023
+Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna,2026-12-17,10:45,"2D, dubbing",https://bilety.helios.pl/screen/5faf0ab2-a180-42e5-b6ad-750bdd0481ad?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna - 2D DUB - KNT,2026-12-17,11:00,"2D, dubbing",https://bilety.helios.pl/screen/5d0df995-aacd-4534-96a4-49797c1cc6b4?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Przepis na Święta,2026-12-17,11:00,2D,https://bilety.helios.pl/screen/7f033036-1f8a-4cd5-98dc-21f195598630?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Chmurka i Burza,2026-12-17,11:30,"2D, dubbing",https://bilety.helios.pl/screen/fa3fa2b1-94a6-4612-adb5-5890c6655b2a?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-17,11:40,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/68963
+Kalisz,Multikino (Galeria Tęcza),Asteriks i Obeliks: Królestwo Nubii,2026-12-17,12:30,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002853/68937
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-17,12:40,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/69044
+Kalisz,Helios (Galeria Amber),Asteriks i Obeliks: Królestwo Nubii,2026-12-17,12:50,"2D, dubbing",https://bilety.helios.pl/screen/3933ec5f-dd7f-4562-aa4a-5d80d77af95a?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Pikkuli i świąteczny Renifer,2026-12-17,12:50,"2D, dubbing",https://bilety.helios.pl/screen/b74892ff-374b-4a03-9d1b-c117290489c6?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2026-12-17,13:00,"2D, dubbing",https://bilety.helios.pl/screen/21d885bc-db12-43dd-b167-c5dad5e30628?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Mój pies Barry,2026-12-17,13:10,"2D, dubbing",https://bilety.helios.pl/screen/b023956c-e9a6-486c-aaf1-f3c6ee5bd677?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Avengers: Doomsday Infinity Vision,2026-12-17,13:30,"2D, dubbing",https://bilety.helios.pl/screen/dcba1477-16e2-4ed2-bb2e-184f9bb0027a?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-17,13:50,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67017
+Kalisz,Helios (Galeria Amber),Violetta Villas,2026-12-17,13:40,2D,https://bilety.helios.pl/screen/ef63abb5-bb38-4ac4-8c7e-676a333a2789?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-17,13:50,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/68990
 Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2026-12-17,14:15,"2D, napisy",https://bilety.helios.pl/screen/bdb7ebeb-690a-4e47-8dc6-39a143b23c72?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-17,14:20,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/67009
+Kalisz,Multikino (Galeria Tęcza),Ebenezer Scrooge. Opowieść wigilijna,2026-12-17,14:50,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002885/68934
+Kalisz,Helios (Galeria Amber),Asteriks i Obeliks: Królestwo Nubii,2026-12-17,15:00,"2D, dubbing",https://bilety.helios.pl/screen/de6d9470-b3ca-43f7-a099-0aa5965ff859?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2026-12-17,15:00,"2D, napisy",https://bilety.helios.pl/screen/9750e3e1-b2da-40bc-af3e-a62b76aedb6f?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-17,15:20,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/67006
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-17,15:20,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/67006
+Kalisz,Helios (Galeria Amber),Narodzenie Króla. Zero A.D,2026-12-17,15:30,"2D, napisy",https://bilety.helios.pl/screen/e6300d67-30f8-48bf-8f9f-b4e70bc0f874?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2026-12-17,16:00,"3D, dubbing",https://bilety.helios.pl/screen/eada4ba7-0aa6-4651-b829-89703c639829?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-17,16:00,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67024
+Kalisz,Helios (Galeria Amber),Hokus: Królestwo magii,2026-12-17,16:30,"2D, dubbing",https://bilety.helios.pl/screen/66da72ae-4033-4fa0-8610-8379793c8ce8?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2026-12-17,16:50,"2D, napisy",https://bilety.helios.pl/screen/1d004a65-96bb-4575-b237-c26e877b21e0?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Kino Centrum 3D (CKiS),Pieśni lasu,2026-12-17,17:00,,https://kck.systembiletowy.pl/index.php/kup-bilet/piesni-lasu-2026-12-17-17-00
-Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-17,17:10,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67018
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-17,17:10,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67018
+Kalisz,Helios (Galeria Amber),Violetta Villas,2026-12-17,17:15,2D,https://bilety.helios.pl/screen/e2293637-2202-4809-b3db-8d77eaa1a5a2?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2026-12-17,17:30,"2D, dubbing",https://bilety.helios.pl/screen/a12c318a-f803-46f8-8ebc-feb7d9533aa4?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Buddy,2026-12-17,17:30,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003038/68936
 Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-17,18:00,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/67010
 Kalisz,Kino Centrum 3D (CKiS),Diuna: Część trzecia,2026-12-17,18:00,,https://kck.systembiletowy.pl/index.php/kup-bilet/diuna-czesc-trzecia-2026-12-17-18-00
+Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna,2026-12-17,18:00,"2D, napisy",https://bilety.helios.pl/screen/ded6fb96-9fd5-4030-9766-fc98debc56b2?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2026-12-17,18:30,"2D, dubbing",https://bilety.helios.pl/screen/d4bcacc6-bfcb-4b57-9cb8-93da4fc5022c?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-17,19:00,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/66246
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-17,19:00,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/66246
 Kalisz,Kino Centrum 3D (CKiS),Diuna: Część trzecia,2026-12-17,19:00,,https://kck.systembiletowy.pl/index.php/kup-bilet/diuna-czesc-trzecia-2026-12-17-19-00
-Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-17,19:20,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67025
+Kalisz,Helios (Galeria Amber),Poznaj swojego teścia,2026-12-17,19:00,"2D, napisy",https://bilety.helios.pl/screen/0a8ec090-ffcf-4f62-8709-02237db44374?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-17,19:20,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/69046
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2026-12-17,19:30,"3D, napisy",https://bilety.helios.pl/screen/0bd4068c-fb5e-4deb-ab76-7b619d173798?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Avengers: Doomsday Infinity Vision,2026-12-17,20:00,"2D, napisy",https://bilety.helios.pl/screen/14ff83e0-2a75-4b0c-9f6e-0fa587c69a62?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),La Gradiva,2026-12-17,20:00,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003065/68514
-Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-17,20:30,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67016
+Kalisz,Multikino (Galeria Tęcza),La Gradiva,2026-12-17,20:00,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003065/68514
+Kalisz,Helios (Galeria Amber),Igrzyska śmierci: Wschód słońca w dniu dożynek,2026-12-17,20:15,"2D, napisy",https://bilety.helios.pl/screen/8cbdcda1-62b9-45aa-9815-b8b37e9e4a89?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-17,20:30,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/68993
+Kalisz,Helios (Galeria Amber),Dzika noc 2,2026-12-17,20:45,"2D, napisy",https://bilety.helios.pl/screen/bc4f28c7-8937-45a7-aa79-cdf8671ffcb6?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2026-12-17,21:00,"2D, napisy",https://bilety.helios.pl/screen/f1afe849-ea42-4a71-aaa8-844be21cc198?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Przepis na Święta,2026-12-17,21:30,2D,https://bilety.helios.pl/screen/33a7eef0-5347-4613-8fb2-57f078860355?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2026-12-17,21:45,"2D, napisy",https://bilety.helios.pl/screen/eba84d31-0825-4668-b7d7-943570d97360?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Avengers: Doomsday Infinity Vision,2026-12-18,10:20,"2D, dubbing",https://bilety.helios.pl/screen/13363e44-8de6-4664-b16b-bf344a986ee0?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-18,10:30,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67150
 Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-18,10:40,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/67141
 Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2026-12-18,11:20,"2D, dubbing",https://bilety.helios.pl/screen/8e9e52b5-37b2-4c8f-b6e9-bf0d2793bbae?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-18,11:40,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/67169
-Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-18,12:40,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67160
-Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-18,13:50,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67152
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-18,12:40,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67160
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-18,13:50,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67152
 Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2026-12-18,13:50,"2D, dubbing",https://bilety.helios.pl/screen/0a83492c-f71c-4ced-9765-39d311c3ef35?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-18,14:20,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/67140
 Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2026-12-18,14:30,"2D, dubbing",https://bilety.helios.pl/screen/3c467889-f87a-437e-ba30-9005682b711a?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-18,15:20,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/67168
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-18,15:20,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/67168
 Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2026-12-18,16:00,"3D, dubbing",https://bilety.helios.pl/screen/1fe7f460-ba51-4fc9-a173-3ff0d0f3550f?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-18,16:00,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67162
 Kalisz,Helios (Galeria Amber),Avengers: Doomsday Infinity Vision,2026-12-18,17:00,"2D, napisy",https://bilety.helios.pl/screen/e7a3118f-48d3-42eb-b92d-cbaaa2c10b14?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-18,17:10,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67151
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-18,17:10,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67151
 Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-18,18:00,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/66217
 Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2026-12-18,18:00,"2D, napisy",https://bilety.helios.pl/screen/51e99aa4-f6f1-4d1f-b5d4-f5809b47eca8?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-18,19:00,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/66228
-Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-18,19:20,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67161
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-18,19:00,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/66228
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-18,19:20,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67161
 Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2026-12-18,19:30,"3D, napisy",https://bilety.helios.pl/screen/992d7a4d-b938-4a9d-8f98-4eabef2b5e86?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-18,20:30,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67149
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-18,20:30,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67149
 Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2026-12-18,20:30,"2D, napisy",https://bilety.helios.pl/screen/97989a4b-3539-4f6f-ae46-47cf55b3929e?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2026-12-18,21:10,"2D, napisy",https://bilety.helios.pl/screen/1bacf2e7-34bb-44c4-afb7-42fbf895f0f3?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Maraton Diuny,2026-12-18,23:00,"2D, napisy",https://bilety.helios.pl/screen/eba1f9c0-4c75-4ba4-8582-c74e2553f2a3?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
@@ -319,23 +566,23 @@ Kalisz,Helios (Galeria Amber),Warsztat świętego Mikołaja – seanse z konkurs
 Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-19,10:40,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/67143
 Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2026-12-19,10:50,"2D, dubbing",https://bilety.helios.pl/screen/eda06d2b-2cbe-4700-b250-c1ca6525af75?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-19,11:40,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/67170
-Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-19,12:40,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67165
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-19,12:40,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67165
 Kalisz,Helios (Galeria Amber),Avengers: Doomsday Infinity Vision,2026-12-19,13:30,"2D, dubbing",https://bilety.helios.pl/screen/dfa18190-45a6-4240-a10a-a5e129bd128f?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-19,13:50,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67155
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-19,13:50,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67155
 Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-19,14:20,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/67142
 Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2026-12-19,14:20,"2D, dubbing",https://bilety.helios.pl/screen/6728b3ed-58f3-4fc1-81f1-f0a8af966500?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-19,15:20,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/67172
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-19,15:20,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/67172
 Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2026-12-19,16:00,"3D, dubbing",https://bilety.helios.pl/screen/868b8f7a-a650-4cc1-a52b-64b29d3fd7b2?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-19,16:00,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67163
 Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2026-12-19,16:50,"2D, napisy",https://bilety.helios.pl/screen/abf8e16d-efc1-4f37-99a1-b6beb8352626?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-19,17:10,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67156
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-19,17:10,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67156
 Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2026-12-19,17:30,"2D, napisy",https://bilety.helios.pl/screen/f5e505b5-1e78-4f82-9933-e0784d612bd3?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-19,18:00,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/67144
-Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-19,19:00,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/67171
-Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-19,19:20,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67164
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-19,19:00,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/67171
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-19,19:20,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67164
 Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2026-12-19,19:30,"3D, napisy",https://bilety.helios.pl/screen/f1abef7d-a3bb-4a16-b032-751ec1c54a24?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Avengers: Doomsday Infinity Vision,2026-12-19,20:00,"2D, napisy",https://bilety.helios.pl/screen/0366c658-3c62-435a-be47-3f5d8f9349a1?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-19,20:30,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67153
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-19,20:30,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67153
 Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2026-12-19,21:00,"2D, napisy",https://bilety.helios.pl/screen/776874e1-0ee6-451f-b7f9-e8629791ea36?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Avengers: Doomsday Infinity Vision,2026-12-20,10:30,"2D, dubbing",https://bilety.helios.pl/screen/699f0167-2ecb-408b-817c-c441eeced9e0?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-20,10:30,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67145
@@ -343,45 +590,73 @@ Kalisz,Helios (Galeria Amber),Warsztat świętego Mikołaja – seanse z konkurs
 Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-20,10:40,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/67139
 Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2026-12-20,11:20,"2D, dubbing",https://bilety.helios.pl/screen/ead0420f-ea9b-419b-8de5-6de04dd3e8e5?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-20,11:40,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/67167
-Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-20,12:40,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67159
-Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-20,13:50,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67146
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-20,12:40,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67159
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-20,13:50,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67146
 Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2026-12-20,13:50,"2D, dubbing",https://bilety.helios.pl/screen/b7507c91-59bf-4160-abfc-dcda8693bc31?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-20,14:20,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/67137
 Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2026-12-20,14:30,"2D, dubbing",https://bilety.helios.pl/screen/d8da68d7-78ee-4c57-9e81-d778c57c4454?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),André Rieu. Pada śnieg! w Helios na Scenie,2026-12-20,15:00,"2D, napisy",https://bilety.helios.pl/screen/4954886f-4f16-4c2c-aac3-fcf9791b595d?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-20,15:20,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/67166
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-20,15:20,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/67166
 Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2026-12-20,16:00,"3D, dubbing",https://bilety.helios.pl/screen/426ff413-5a92-41df-a32e-7ce57c6e3a2a?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-20,16:00,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67157
 Kalisz,Helios (Galeria Amber),Avengers: Doomsday Infinity Vision,2026-12-20,17:00,"2D, napisy",https://bilety.helios.pl/screen/30529314-ec23-4a65-b3a0-f4073c733f4c?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-20,17:10,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67147
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-20,17:10,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67147
 Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-20,18:00,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/67138
 Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2026-12-20,18:00,"2D, napisy",https://bilety.helios.pl/screen/e5240832-e1e1-4a0d-994e-c7a519ad7c36?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-20,19:00,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/66233
-Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-20,19:20,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67158
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-20,19:00,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/66233
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-20,19:20,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67158
 Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2026-12-20,19:30,"3D, napisy",https://bilety.helios.pl/screen/49c85c57-ea4e-4125-8bb7-9d8f73aa05d2?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-20,20:30,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67148
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-20,20:30,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67148
 Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2026-12-20,20:30,"2D, napisy",https://bilety.helios.pl/screen/7f80e216-813a-4165-9106-b55a134a5abe?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2026-12-20,21:10,"2D, napisy",https://bilety.helios.pl/screen/811505fc-1206-4b71-b9ec-20e6d4996a2e?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2026-12-21,10:15,"2D, dubbing",https://bilety.helios.pl/screen/292939a0-ff73-4bde-b270-e08c4ec01676?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-21,10:30,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/68768
 Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2026-12-21,10:50,"2D, dubbing",https://bilety.helios.pl/screen/c6bd548f-559c-4dc2-8393-7a6b28d40d19?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-21,12:40,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/68771
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-21,13:10,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/68769
 Kalisz,Helios (Galeria Amber),Avengers: Doomsday Infinity Vision,2026-12-21,13:20,"2D, dubbing",https://bilety.helios.pl/screen/eab30b9f-caf2-44b2-a29e-d067200f6004?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-21,13:50,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/68772
 Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2026-12-21,14:20,"2D, dubbing",https://bilety.helios.pl/screen/063c0b8f-2e71-4f5d-8cb2-dbabdcf0ff9a?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-21,15:40,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/68774
 Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2026-12-21,16:00,"3D, dubbing",https://bilety.helios.pl/screen/69db6d5a-1235-4641-9025-2ce97a0fcb04?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-21,16:00,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/68775
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-21,16:35,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/68773
 Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2026-12-21,16:50,"2D, napisy",https://bilety.helios.pl/screen/132f6d3b-634f-4257-baef-fadd30bf4bb7?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-21,17:10,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/68776
 Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2026-12-21,17:30,"2D, napisy",https://bilety.helios.pl/screen/1b63dfe3-4dd7-40b7-8dce-157a8893fd15?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Kino Centrum 3D (CKiS),Najlepsza owsianka na świecie,2026-12-21,19:00,,https://kck.systembiletowy.pl/index.php/kup-bilet/najlepsza-owsianka-na-swiecie-2026-12-21-19-00
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-21,19:05,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/68778
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-21,19:20,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/68779
 Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2026-12-21,19:30,"3D, napisy",https://bilety.helios.pl/screen/823594e3-3790-469d-8a47-71c36794c112?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-21,20:00,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/68777
 Kalisz,Helios (Galeria Amber),Avengers: Doomsday Infinity Vision,2026-12-21,20:00,"2D, napisy",https://bilety.helios.pl/screen/1925a432-36b0-418c-afc1-7b4d2243bfac?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Mulholland Drive,2026-12-21,20:00,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002116/67937
+Kalisz,Multikino (Galeria Tęcza),Mulholland Drive,2026-12-21,20:00,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002116/67937
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-21,20:30,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/68780
 Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2026-12-21,21:00,"2D, napisy",https://bilety.helios.pl/screen/63281c1d-860a-4491-bf80-c8f376384b56?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Sieradz,Kino Teatr SCK,FILM: VIOLETTA VILLAS,2026-12-08,12:30,2D,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18666&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-08
-Sieradz,Kino Teatr SCK,FILM: HOKUS: KRÓLESTWO MAGII dubbing,2026-12-08,13:15,dubbing,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18669&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-08
-Sieradz,Kino Teatr SCK,Film: Narodzenie Króla. Zero A.D. 2D Napisy PL,2026-12-08,15:15,"2D, napisy",https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18679&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-08
-Sieradz,Kino Teatr SCK,Film: Asterix i Obelix: Królestwo Nubii,2026-12-08,15:30,"2D, dubbing",https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18670&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-08
-Sieradz,Kino Teatr SCK,Film: Jestem Rocky,2026-12-08,17:30,"2D, napisy",https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18693&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-08
-Sieradz,Kino Teatr SCK,FILM: HOKUS: KRÓLESTWO MAGII dubbing,2026-12-08,17:45,dubbing,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18667&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-08
-Sieradz,Kino Teatr SCK,FILM: VIOLETTA VILLAS,2026-12-08,20:15,2D,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18668&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-08
-Sieradz,Kino Teatr SCK,Film: Narodzenie Króla. Zero A.D. 2D Napisy PL,2026-12-08,20:30,"2D, napisy",https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18680&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-08
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday Infinity Vision,2026-12-22,10:20,"2D, dubbing",https://bilety.helios.pl/screen/a1cc5da5-7e22-486a-a04c-4a47ebcf1e1c?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-22,10:30,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/68781
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-22,11:10,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/68782
+Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2026-12-22,11:20,"2D, dubbing",https://bilety.helios.pl/screen/22f08d31-39bb-486f-8447-4dcb5e82f28e?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-22,12:10,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/68783
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-22,12:40,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/68784
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-22,13:50,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/68785
+Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2026-12-22,13:50,"2D, dubbing",https://bilety.helios.pl/screen/edae36ef-9b49-47bd-89ea-667d28268afe?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2026-12-22,14:30,"2D, dubbing",https://bilety.helios.pl/screen/a4a1ce39-125f-48db-840b-2c6fe00abe75?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-22,14:35,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/68786
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-22,15:35,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/68787
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2026-12-22,16:00,"3D, dubbing",https://bilety.helios.pl/screen/27f43e34-e280-4790-bd4a-71d9cd34afd2?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-22,16:00,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/68788
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday Infinity Vision,2026-12-22,17:00,"2D, napisy",https://bilety.helios.pl/screen/a96eb830-ec5c-453d-be53-c8dbdf6cf4ba?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-22,17:10,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/68789
+Kalisz,Multikino (Galeria Tęcza),Arek.Mama.Panorama,2026-12-22,18:00,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003041/67942
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-22,18:00,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/68790
+Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2026-12-22,18:00,"2D, napisy",https://bilety.helios.pl/screen/dec1effe-e438-4ca1-84ea-1a7213cc6482?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-22,19:00,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/68791
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-22,19:20,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/68792
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2026-12-22,19:30,"3D, napisy",https://bilety.helios.pl/screen/7db0844a-fd9b-49ba-9d26-99ad1081d68e?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-22,20:30,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/68793
+Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2026-12-22,20:30,"2D, napisy",https://bilety.helios.pl/screen/80dc89cf-0825-4e33-800e-93a9e4b272cf?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2026-12-22,21:10,"2D, napisy",https://bilety.helios.pl/screen/24dba580-e0db-43dc-9969-b28265a166c8?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Sieradz,Kino Teatr SCK,FILM: HOKUS: KRÓLESTWO MAGII dubbing,2026-12-09,13:15,dubbing,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18671&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-09
 Sieradz,Kino Teatr SCK,Film: Asterix i Obelix: Królestwo Nubii,2026-12-09,15:00,"2D, dubbing",https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18672&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-09
 Sieradz,Kino Teatr SCK,Film: Narodzenie Króla. Zero A.D. 2D Napisy PL,2026-12-09,15:30,"2D, napisy",https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18681&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-09
@@ -470,14 +745,13 @@ Sieradz,Kino Teatr SCK,Film: Avengers: Doomsday (Dubbing 2D),2026-12-21,14:00,"2
 Sieradz,Kino Teatr SCK,FILM: DIUNA: CZĘŚĆ TRZECIA (DUBBING PL 2D),2026-12-21,17:15,dubbing,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18777&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-21
 Sieradz,Kino Teatr SCK,Film: Avengers: Doomsday (Napisy 2D),2026-12-21,20:15,"2D, napisy",https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18778&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-21
 Sieradz,Kino Teatr SCK,FILM: DIUNA: CZĘŚĆ TRZECIA (NAPISY PL),2026-12-21,20:30,napisy,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18780&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-21
-Wieluń,Kino-Teatr Syrena (WDK),Warsztat Świętego Mikołaja,2026-12-08,13:30,,https://bilety.wdkwielun.pl/index.php/kup-bilet/warsztat-swietego-mikolaja-2026-12-08-13-30
-Wieluń,Kino-Teatr Syrena (WDK),Asteriks i Obeliks: Królestwo Nubii,2026-12-08,14:10,,https://bilety.wdkwielun.pl/index.php/kup-bilet/asteriks-i-obeliks-krolestwo-nubii-2026-12-08-14-10
-Wieluń,Kino-Teatr Syrena (WDK),Hokus: Królestwo magii,2026-12-08,15:15,,https://bilety.wdkwielun.pl/index.php/kup-bilet/hokus-krolestwo-magii-2026-12-08-15-15
-Wieluń,Kino-Teatr Syrena (WDK),Chmurka i Burza,2026-12-08,16:00,,https://bilety.wdkwielun.pl/index.php/kup-bilet/chmurka-i-burza-2026-12-08-16-00
-Wieluń,Kino-Teatr Syrena (WDK),Pikkuli i Świąteczny Renifer,2026-12-08,17:15,,https://bilety.wdkwielun.pl/index.php/kup-bilet/pikkuli-i-swiateczny-renifer-2026-12-08-17-15
-Wieluń,Kino-Teatr Syrena (WDK),Violetta Villas,2026-12-08,17:30,,https://bilety.wdkwielun.pl/index.php/kup-bilet/violetta-villas-2026-12-08-17-30
-Wieluń,Kino-Teatr Syrena (WDK),Narodzenie Króla. Zero A.D.,2026-12-08,19:00,,https://bilety.wdkwielun.pl/index.php/kup-bilet/narodzenie-krola-zero-a-d-2026-12-08-19-00
-Wieluń,Kino-Teatr Syrena (WDK),Ebenezer Scrooge. Opowieść wigilijna,2026-12-08,20:15,,https://bilety.wdkwielun.pl/index.php/kup-bilet/ebenezer-scrooge-opowiesc-wigilijna-2026-12-08-20-15
+Sieradz,Kino Teatr SCK,FILM: CHMURKA I BURZA,2026-12-22,10:30,dubbing,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18794&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-22
+Sieradz,Kino Teatr SCK,FILM: DIUNA: CZĘŚĆ TRZECIA (DUBBING PL 2D),2026-12-22,11:15,dubbing,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18790&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-22
+Sieradz,Kino Teatr SCK,Film: Pikkuli i świąteczny renifer,2026-12-22,11:45,"2D, dubbing",https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18795&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-22
+Sieradz,Kino Teatr SCK,Film: Avengers: Doomsday (Dubbing 2D),2026-12-22,14:15,"2D, dubbing",https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18791&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-22
+Sieradz,Kino Teatr SCK,FILM: DIUNA: CZĘŚĆ TRZECIA (NAPISY PL),2026-12-22,17:45,napisy,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18792&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-22
+Sieradz,Kino Teatr SCK,Film: Avengers: Doomsday (Napisy 2D),2026-12-22,20:30,"2D, napisy",https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18796&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-22
+Sieradz,Kino Teatr SCK,FILM: WIKLINOWY MĄŻ,2026-12-22,20:45,napisy,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18793&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-22
 Wieluń,Kino-Teatr Syrena (WDK),Asteriks i Obeliks: Królestwo Nubii,2026-12-09,14:05,,https://bilety.wdkwielun.pl/index.php/kup-bilet/asteriks-i-obeliks-krolestwo-nubii-2026-12-09-14-05
 Wieluń,Kino-Teatr Syrena (WDK),Pikkuli i Świąteczny Renifer,2026-12-09,14:20,,https://bilety.wdkwielun.pl/index.php/kup-bilet/pikkuli-i-swiateczny-renifer-2026-12-09-14-20
 Wieluń,Kino-Teatr Syrena (WDK),Ebenezer Scrooge. Opowieść wigilijna,2026-12-09,16:00,,https://bilety.wdkwielun.pl/index.php/kup-bilet/ebenezer-scrooge-opowiesc-wigilijna-2026-12-09-16-00
@@ -494,12 +768,6 @@ Wieluń,Kino-Teatr Syrena (WDK),Ebenezer Scrooge. Opowieść wigilijna,2026-12-1
 Wieluń,Kino-Teatr Syrena (WDK),Hokus: Królestwo magii,2026-12-10,19:00,,https://bilety.wdkwielun.pl/index.php/kup-bilet/hokus-krolestwo-magii-2026-12-10-19-00
 Wieluń,Kino-Teatr Syrena (WDK),Narodzenie Króla. Zero A.D.,2026-12-10,20:00,,https://bilety.wdkwielun.pl/index.php/kup-bilet/narodzenie-krola-zero-a-d-2026-12-10-20-00
 Wieluń,Kino-Teatr Syrena (WDK),"Specjały Syreny - ""Daleko od brzegu"" reż. Lance Hammer",2026-12-15,18:00,,https://bilety.wdkwielun.pl/index.php/kup-bilet/specjaly-syreny-daleko-od-brzegu-rez-lance-hammer-2026-12-15-18-00
-Zduńska Wola,Kino Ratusz (MDK),Hokus: Królestwo magii,2026-12-08,13:00,dubbing,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34441&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-08
-Zduńska Wola,Kino Ratusz (MDK),Hokus: Królestwo magii,2026-12-08,15:00,dubbing,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34442&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-08
-Zduńska Wola,Kino Ratusz (MDK),Chmurka i Burza,2026-12-08,17:00,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34443&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-08
-Zduńska Wola,Kino Ratusz (MDK),"Koncert Galowy- VII Powiatowy Festiwal Kolęd i Pastorałek ""Podzielmy się Kolędą""",2026-12-08,17:00,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34403&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-08
-Zduńska Wola,Kino Ratusz (MDK),Violetta Villas,2026-12-08,18:15,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34444&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-08
-Zduńska Wola,Kino Ratusz (MDK),Narodzenie Króla. Zero A.D.,2026-12-08,20:45,napisy,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34445&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-08
 Zduńska Wola,Kino Ratusz (MDK),Hokus: Królestwo magii,2026-12-09,12:45,dubbing,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34449&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-09
 Zduńska Wola,Kino Ratusz (MDK),Hokus: Królestwo magii,2026-12-09,15:00,dubbing,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34450&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-09
 Zduńska Wola,Kino Ratusz (MDK),Pikkuli i Świąteczny Renifer,2026-12-09,15:45,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34446&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-09
@@ -542,17 +810,17 @@ Zduńska Wola,Kino Ratusz (MDK),Chmurka i Burza,2026-12-13,14:45,,https://bilety
 Zduńska Wola,Kino Ratusz (MDK),Przez ścianę./Pokaz przedpremierowy/  DKF,2026-12-13,16:00,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34528&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-13
 Zduńska Wola,Kino Ratusz (MDK),Narodzenie Króla. Zero A.D.LEKTOR.,2026-12-13,18:15,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34494&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-13
 Zduńska Wola,Kino Ratusz (MDK),Holiday 20. Rocznica,2026-12-13,20:30,napisy,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34495&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-13
-Zduńska Wola,Kino Ratusz (MDK),Chmurka i Burza,2026-12-14,13:00,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34496&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-14
-Zduńska Wola,Kino Ratusz (MDK),Pikkuli i Świąteczny Renifer,2026-12-14,13:00,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34501&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-14
-Zduńska Wola,Kino Ratusz (MDK),Chmurka i Burza,2026-12-14,14:15,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34497&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-14
-Zduńska Wola,Kino Ratusz (MDK),Mali detektywi i tajemniczy prezent,2026-12-14,15:00,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34502&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-14
-Zduńska Wola,Kino Ratusz (MDK),Pikkuli i Świąteczny Renifer,2026-12-14,15:30,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34499&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-14
-Zduńska Wola,Kino Ratusz (MDK),Mali detektywi i tajemniczy prezent,2026-12-14,17:00,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34503&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-14
-Zduńska Wola,Kino Ratusz (MDK),Chmurka i Burza,2026-12-14,17:15,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34498&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-14
-Zduńska Wola,Kino Ratusz (MDK),Narodzenie Króla. Zero A.D.,2026-12-14,18:30,napisy,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34508&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-14
-Zduńska Wola,Kino Ratusz (MDK),Odwilż,2026-12-14,18:45,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34504&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-14
-Zduńska Wola,Kino Ratusz (MDK),Narodzenie Króla. Zero A.D.LEKTOR.,2026-12-14,20:45,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34505&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-14
-Zduńska Wola,Kino Ratusz (MDK),Odwilż,2026-12-14,20:45,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34500&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-14
+Zduńska Wola,Kino Ratusz (MDK),Chmurka i Burza,2026-12-14,13:00,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34496&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dNameDesc%26date%3d2026-12-14
+Zduńska Wola,Kino Ratusz (MDK),Pikkuli i Świąteczny Renifer,2026-12-14,13:00,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34501&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dNameDesc%26date%3d2026-12-14
+Zduńska Wola,Kino Ratusz (MDK),Chmurka i Burza,2026-12-14,14:15,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34497&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dNameDesc%26date%3d2026-12-14
+Zduńska Wola,Kino Ratusz (MDK),Mali detektywi i tajemniczy prezent,2026-12-14,15:00,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34502&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dNameDesc%26date%3d2026-12-14
+Zduńska Wola,Kino Ratusz (MDK),Pikkuli i Świąteczny Renifer,2026-12-14,15:30,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34499&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dNameDesc%26date%3d2026-12-14
+Zduńska Wola,Kino Ratusz (MDK),Mali detektywi i tajemniczy prezent,2026-12-14,17:00,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34503&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dNameDesc%26date%3d2026-12-14
+Zduńska Wola,Kino Ratusz (MDK),Chmurka i Burza,2026-12-14,17:15,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34498&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dNameDesc%26date%3d2026-12-14
+Zduńska Wola,Kino Ratusz (MDK),Narodzenie Króla. Zero A.D.,2026-12-14,18:30,napisy,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34508&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dNameDesc%26date%3d2026-12-14
+Zduńska Wola,Kino Ratusz (MDK),Odwilż,2026-12-14,18:45,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34504&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dNameDesc%26date%3d2026-12-14
+Zduńska Wola,Kino Ratusz (MDK),Narodzenie Króla. Zero A.D.LEKTOR.,2026-12-14,20:45,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34505&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dNameDesc%26date%3d2026-12-14
+Zduńska Wola,Kino Ratusz (MDK),Odwilż,2026-12-14,20:45,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34500&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dNameDesc%26date%3d2026-12-14
 Zduńska Wola,Kino Ratusz (MDK),Chmurka i Burza,2026-12-15,13:15,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34511&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-15
 Zduńska Wola,Kino Ratusz (MDK),Chmurka i Burza,2026-12-15,14:30,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34512&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-15
 Zduńska Wola,Kino Ratusz (MDK),Pikkuli i Świąteczny Renifer,2026-12-15,15:00,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34506&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-15
