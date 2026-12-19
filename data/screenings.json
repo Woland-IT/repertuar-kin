@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-18 11:55",
- "from": "2026-12-18",
- "to": "2026-12-31",
+ "generated": "2026-12-19 11:27",
+ "from": "2026-12-19",
+ "to": "2027-01-01",
  "cities": [
   {
    "id": "sieradz",
@@ -30,7 +30,7 @@
    "source": "bilety.scksieradz.pl (system biletowy SCK)",
    "status": "ok",
    "note": "",
-   "count": 84
+   "count": 77
   },
   {
    "id": "zdunska-wola-ratusz",
@@ -41,7 +41,7 @@
    "source": "bilety.mdk-zdunskawola.pl (system biletowy MDK)",
    "status": "ok",
    "note": "",
-   "count": 43
+   "count": 84
   },
   {
    "id": "wielun-syrena",
@@ -52,7 +52,7 @@
    "source": "bilety.wdkwielun.pl (system biletowy WDK)",
    "status": "ok",
    "note": "",
-   "count": 35
+   "count": 29
   },
   {
    "id": "kalisz-helios",
@@ -63,7 +63,7 @@
    "source": "helios.pl",
    "status": "ok",
    "note": "",
-   "count": 232
+   "count": 200
   },
   {
    "id": "kalisz-multikino",
@@ -74,7 +74,7 @@
    "source": "repertuarkinowy.pl (oficjalne API Multikino wymaga logowania)",
    "status": "ok",
    "note": "",
-   "count": 158
+   "count": 138
   },
   {
    "id": "kalisz-centrum-3d",
@@ -85,523 +85,10 @@
    "source": "kck.systembiletowy.pl (system biletowy CKiS)",
    "status": "ok",
    "note": "",
-   "count": 24
+   "count": 22
   }
  ],
  "screenings": [
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-multikino",
-   "title": "Lalka",
-   "date": "2026-12-18",
-   "time": "08:00",
-   "version": "",
-   "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002537/69110"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Ebenezer Scrooge. Opowieść wigilijna",
-   "date": "2026-12-18",
-   "time": "09:00",
-   "version": "2D, dubbing",
-   "url": "https://bilety.helios.pl/screen/57468649-9fba-47b7-a0e8-ef220dfd3320?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-multikino",
-   "title": "Chmurka i burza",
-   "date": "2026-12-18",
-   "time": "09:15",
-   "version": "dubbing",
-   "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002869/69173"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-multikino",
-   "title": "Asteriks i Obeliks: Królestwo Nubii",
-   "date": "2026-12-18",
-   "time": "09:25",
-   "version": "dubbing",
-   "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002853/69186"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-18",
-   "time": "09:30",
-   "version": "2D, napisy",
-   "url": "https://bilety.helios.pl/screen/74c4677d-9e50-4710-94b4-c4927cbba35f?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Ebenezer Scrooge. Opowieść wigilijna",
-   "date": "2026-12-18",
-   "time": "09:30",
-   "version": "2D, dubbing",
-   "url": "https://bilety.helios.pl/screen/bbba8f56-1edf-4ac9-80ee-56a4e962609f?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Elf. Świąteczne życzenie ",
-   "date": "2026-12-18",
-   "time": "09:30",
-   "version": "2D, dubbing",
-   "url": "https://bilety.helios.pl/screen/d3883bd9-0288-47ce-bb63-b802d88270f7?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Mój pies Barry",
-   "date": "2026-12-18",
-   "time": "09:30",
-   "version": "2D, dubbing",
-   "url": "https://bilety.helios.pl/screen/dd0738ef-63c5-498d-be00-73c5fcdf2228?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Przepis na Święta",
-   "date": "2026-12-18",
-   "time": "09:30",
-   "version": "2D",
-   "url": "https://bilety.helios.pl/screen/6026953e-b1fd-4c43-8cc7-1dfb3de14e4b?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-multikino",
-   "title": "Ebenezer Scrooge. Opowieść wigilijna",
-   "date": "2026-12-18",
-   "time": "09:45",
-   "version": "dubbing",
-   "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002885/69133"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-multikino",
-   "title": "Pikkuli i świąteczny renifer",
-   "date": "2026-12-18",
-   "time": "10:00",
-   "version": "dubbing",
-   "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003001/69155"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Avengers: Doomsday Infinity Vision",
-   "date": "2026-12-18",
-   "time": "10:20",
-   "version": "2D, dubbing",
-   "url": "https://bilety.helios.pl/screen/13363e44-8de6-4664-b16b-bf344a986ee0?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-multikino",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-18",
-   "time": "10:30",
-   "version": "dubbing",
-   "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/67141"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Chmurka i Burza",
-   "date": "2026-12-18",
-   "time": "11:10",
-   "version": "2D, dubbing",
-   "url": "https://bilety.helios.pl/screen/e4213364-ab97-47a5-9c6f-21ce27fcd140?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Diuna: Część trzecia",
-   "date": "2026-12-18",
-   "time": "11:20",
-   "version": "2D, dubbing",
-   "url": "https://bilety.helios.pl/screen/8e9e52b5-37b2-4c8f-b6e9-bf0d2793bbae?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Hokus: Królestwo magii",
-   "date": "2026-12-18",
-   "time": "11:30",
-   "version": "2D, dubbing",
-   "url": "https://bilety.helios.pl/screen/b220fadb-0721-444d-b2ca-8c5a501fc657?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-multikino",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-18",
-   "time": "11:40",
-   "version": "dubbing",
-   "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/69185"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-18",
-   "time": "11:50",
-   "version": "2D, dubbing",
-   "url": "https://bilety.helios.pl/screen/506d3803-62b4-4a8a-bc8c-2f19b82d1bbb?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Asteriks i Obeliks: Królestwo Nubii",
-   "date": "2026-12-18",
-   "time": "12:00",
-   "version": "2D, dubbing",
-   "url": "https://bilety.helios.pl/screen/54b7c590-c59c-4631-a2d5-ee29aa04bc44?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-multikino",
-   "title": "Świąteczna zabawa z Peppą - Kinowe przeżycie",
-   "date": "2026-12-18",
-   "time": "12:25",
-   "version": "dubbing",
-   "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002984/69131"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-18",
-   "time": "12:30",
-   "version": "3D, dubbing",
-   "url": "https://bilety.helios.pl/screen/7ff610db-451b-4eeb-b513-91d433fcbe93?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Diuna: Część trzecia",
-   "date": "2026-12-18",
-   "time": "12:30",
-   "version": "2D, napisy",
-   "url": "https://bilety.helios.pl/screen/2faaa55d-8f03-4f7e-b911-fd9a2239482b?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-multikino",
-   "title": "Diuna: Część Trzecia",
-   "date": "2026-12-18",
-   "time": "12:40",
-   "version": "napisy",
-   "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/69111"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-multikino",
-   "title": "Diuna: Część Trzecia",
-   "date": "2026-12-18",
-   "time": "13:50",
-   "version": "napisy",
-   "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67152"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Diuna: Część trzecia",
-   "date": "2026-12-18",
-   "time": "13:50",
-   "version": "2D, dubbing",
-   "url": "https://bilety.helios.pl/screen/0a83492c-f71c-4ced-9765-39d311c3ef35?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-multikino",
-   "title": "Ebenezer Scrooge. Opowieść wigilijna",
-   "date": "2026-12-18",
-   "time": "14:00",
-   "version": "dubbing",
-   "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002885/69129"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Przepis na Święta",
-   "date": "2026-12-18",
-   "time": "14:00",
-   "version": "2D",
-   "url": "https://bilety.helios.pl/screen/cafc94b3-d97d-4a6b-a463-4f3e6dcccefc?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Igrzyska śmierci: Wschód słońca w dniu dożynek",
-   "date": "2026-12-18",
-   "time": "14:15",
-   "version": "2D, dubbing",
-   "url": "https://bilety.helios.pl/screen/a4b5f06c-8fb7-45ff-b954-636a4e8454dd?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-multikino",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-18",
-   "time": "14:20",
-   "version": "dubbing",
-   "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/67140"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-18",
-   "time": "14:30",
-   "version": "2D, dubbing",
-   "url": "https://bilety.helios.pl/screen/3c467889-f87a-437e-ba30-9005682b711a?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-18",
-   "time": "15:00",
-   "version": "2D, napisy",
-   "url": "https://bilety.helios.pl/screen/374b9448-33f6-44f5-a74b-a2715ae15081?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-multikino",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-18",
-   "time": "15:20",
-   "version": "napisy",
-   "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/67168"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Diuna: Część trzecia",
-   "date": "2026-12-18",
-   "time": "15:45",
-   "version": "2D, dubbing",
-   "url": "https://bilety.helios.pl/screen/4953cf5a-f0a5-447a-99fd-013ea82e70df?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-18",
-   "time": "16:00",
-   "version": "3D, dubbing",
-   "url": "https://bilety.helios.pl/screen/1fe7f460-ba51-4fc9-a173-3ff0d0f3550f?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-multikino",
-   "title": "Diuna: Część Trzecia",
-   "date": "2026-12-18",
-   "time": "16:00",
-   "version": "dubbing",
-   "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67162"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-multikino",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-18",
-   "time": "16:40",
-   "version": "napisy",
-   "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/69132"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Diuna: Część trzecia",
-   "date": "2026-12-18",
-   "time": "16:45",
-   "version": "2D, napisy",
-   "url": "https://bilety.helios.pl/screen/99e48e65-a206-4717-82da-1b3df07b3dea?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Avengers: Doomsday Infinity Vision",
-   "date": "2026-12-18",
-   "time": "17:00",
-   "version": "2D, napisy",
-   "url": "https://bilety.helios.pl/screen/e7a3118f-48d3-42eb-b92d-cbaaa2c10b14?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-multikino",
-   "title": "Diuna: Część Trzecia",
-   "date": "2026-12-18",
-   "time": "17:10",
-   "version": "napisy",
-   "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67151"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Ebenezer Scrooge. Opowieść wigilijna",
-   "date": "2026-12-18",
-   "time": "17:30",
-   "version": "2D, dubbing",
-   "url": "https://bilety.helios.pl/screen/313eeb87-4e40-4b08-ac4b-87745b4c1d58?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-multikino",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-18",
-   "time": "18:00",
-   "version": "dubbing",
-   "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/66217"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-centrum-3d",
-   "title": "Diuna: Część trzecia",
-   "date": "2026-12-18",
-   "time": "18:00",
-   "version": "",
-   "url": "https://kck.systembiletowy.pl/index.php/kup-bilet/diuna-czesc-trzecia-2026-12-18-18-00"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Diuna: Część trzecia",
-   "date": "2026-12-18",
-   "time": "18:00",
-   "version": "2D, napisy",
-   "url": "https://bilety.helios.pl/screen/51e99aa4-f6f1-4d1f-b5d4-f5809b47eca8?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-18",
-   "time": "18:15",
-   "version": "2D, dubbing",
-   "url": "https://bilety.helios.pl/screen/8a79b8ec-f507-4dd0-9e44-87226959d29a?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-multikino",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-18",
-   "time": "19:00",
-   "version": "napisy",
-   "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/66228"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-centrum-3d",
-   "title": "Diuna: Część trzecia",
-   "date": "2026-12-18",
-   "time": "19:00",
-   "version": "",
-   "url": "https://kck.systembiletowy.pl/index.php/kup-bilet/diuna-czesc-trzecia-2026-12-18-19-00"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Diuna: Część trzecia",
-   "date": "2026-12-18",
-   "time": "19:00",
-   "version": "2D, napisy",
-   "url": "https://bilety.helios.pl/screen/19688bed-5813-480f-809c-40da0a277e20?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-multikino",
-   "title": "Diuna: Część Trzecia",
-   "date": "2026-12-18",
-   "time": "19:20",
-   "version": "napisy",
-   "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67161"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-18",
-   "time": "19:30",
-   "version": "3D, napisy",
-   "url": "https://bilety.helios.pl/screen/992d7a4d-b938-4a9d-8f98-4eabef2b5e86?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Igrzyska śmierci: Wschód słońca w dniu dożynek",
-   "date": "2026-12-18",
-   "time": "20:00",
-   "version": "2D, napisy",
-   "url": "https://bilety.helios.pl/screen/add06460-9e35-4496-abe9-ab2e4c0ed1cb?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-multikino",
-   "title": "Przepis na święta",
-   "date": "2026-12-18",
-   "time": "20:00",
-   "version": "",
-   "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002839/69130"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Violetta Villas",
-   "date": "2026-12-18",
-   "time": "20:15",
-   "version": "2D",
-   "url": "https://bilety.helios.pl/screen/79e44f8a-3168-46e7-9b43-e01b80d03e05?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-multikino",
-   "title": "Diuna: Część Trzecia",
-   "date": "2026-12-18",
-   "time": "20:30",
-   "version": "napisy",
-   "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/69154"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Diuna: Część trzecia",
-   "date": "2026-12-18",
-   "time": "20:30",
-   "version": "2D, napisy",
-   "url": "https://bilety.helios.pl/screen/97989a4b-3539-4f6f-ae46-47cf55b3929e?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-18",
-   "time": "21:10",
-   "version": "2D, napisy",
-   "url": "https://bilety.helios.pl/screen/1bacf2e7-34bb-44c4-afb7-42fbf895f0f3?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Diuna: Część trzecia",
-   "date": "2026-12-18",
-   "time": "21:30",
-   "version": "2D, napisy",
-   "url": "https://bilety.helios.pl/screen/8a009020-afe8-48bf-81c2-97e31215e9e8?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Maraton Diuny",
-   "date": "2026-12-18",
-   "time": "23:00",
-   "version": "2D, napisy",
-   "url": "https://bilety.helios.pl/screen/eba1f9c0-4c75-4ba4-8582-c74e2553f2a3?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
   {
    "city": "kalisz",
    "cinema": "kalisz-multikino",
@@ -1810,6 +1297,15 @@
   },
   {
    "city": "kalisz",
+   "cinema": "kalisz-multikino",
+   "title": "Mysz-masz na Święta",
+   "date": "2026-12-21",
+   "time": "15:45",
+   "version": "dubbing",
+   "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002408/69204"
+  },
+  {
+   "city": "kalisz",
    "cinema": "kalisz-helios",
    "title": "Avengers: Doomsday",
    "date": "2026-12-21",
@@ -1843,15 +1339,6 @@
    "time": "16:35",
    "version": "dubbing",
    "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/69179"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-multikino",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-21",
-   "time": "16:40",
-   "version": "napisy",
-   "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/69140"
   },
   {
    "city": "kalisz",
@@ -3816,76 +3303,31 @@
    "url": "https://kck.systembiletowy.pl/index.php/kup-bilet/sylwestrowa-noc-filmowa-2026-12-31-21-00"
   },
   {
-   "city": "sieradz",
-   "cinema": "sieradz-sck",
-   "title": "FILM: CHMURKA I BURZA",
-   "date": "2026-12-18",
-   "time": "13:00",
-   "version": "dubbing",
-   "url": "https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18768&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-18"
-  },
-  {
-   "city": "sieradz",
-   "cinema": "sieradz-sck",
-   "title": "Film: Pikkuli i świąteczny renifer",
-   "date": "2026-12-18",
-   "time": "13:15",
-   "version": "2D, dubbing",
-   "url": "https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18766&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-18"
-  },
-  {
-   "city": "sieradz",
-   "cinema": "sieradz-sck",
-   "title": "Film: Avengers: Doomsday (Dubbing 2D)",
-   "date": "2026-12-18",
-   "time": "14:15",
-   "version": "2D, dubbing",
-   "url": "https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18548&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-18"
-  },
-  {
-   "city": "sieradz",
-   "cinema": "sieradz-sck",
-   "title": "FILM: WIKLINOWY MĄŻ",
-   "date": "2026-12-18",
+   "city": "kalisz",
+   "cinema": "kalisz-multikino",
+   "title": "Andre Rieu. Pada śnieg!",
+   "date": "2027-01-01",
    "time": "15:00",
    "version": "napisy",
-   "url": "https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18767&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-18"
+   "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003021/67520"
   },
   {
-   "city": "sieradz",
-   "cinema": "sieradz-sck",
-   "title": "Film: Diuna: Część trzecia (Dubbing 2D)",
-   "date": "2026-12-18",
-   "time": "17:15",
-   "version": "2D, dubbing",
-   "url": "https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18432&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-18"
-  },
-  {
-   "city": "sieradz",
-   "cinema": "sieradz-sck",
-   "title": "Film: Avengers: Doomsday (Napisy 2D)",
-   "date": "2026-12-18",
-   "time": "17:30",
+   "city": "kalisz",
+   "cinema": "kalisz-helios",
+   "title": "André Rieu. Pada śnieg! w Helios na Scenie",
+   "date": "2027-01-01",
+   "time": "15:00",
    "version": "2D, napisy",
-   "url": "https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18549&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-18"
+   "url": "https://bilety.helios.pl/screen/98d2c363-f971-448c-a7eb-b9431b1add1b?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
   },
   {
-   "city": "sieradz",
-   "cinema": "sieradz-sck",
-   "title": "Film: Avengers: Doomsday (Napisy 2D)",
-   "date": "2026-12-18",
-   "time": "20:15",
+   "city": "kalisz",
+   "cinema": "kalisz-helios",
+   "title": "Werwulf",
+   "date": "2027-01-01",
+   "time": "18:45",
    "version": "2D, napisy",
-   "url": "https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18550&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-18"
-  },
-  {
-   "city": "sieradz",
-   "cinema": "sieradz-sck",
-   "title": "Film: Diuna: Część trzecia (Napisy 2D)",
-   "date": "2026-12-18",
-   "time": "20:45",
-   "version": "2D, napisy",
-   "url": "https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18433&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-18"
+   "url": "https://bilety.helios.pl/screen/23247fd0-867a-4b1b-8b5f-c23c73c94eb1?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
   },
   {
    "city": "sieradz",
@@ -4572,58 +4014,13 @@
    "url": "https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18837&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-31"
   },
   {
-   "city": "wielun",
-   "cinema": "wielun-syrena",
-   "title": "Ebenezer Scrooge. Opowieść wigilijna",
-   "date": "2026-12-18",
-   "time": "14:30",
+   "city": "sieradz",
+   "cinema": "sieradz-sck",
+   "title": "SYLWESTROWA NOC PRZEBOJÓW FILMOWYCH 2026",
+   "date": "2026-12-31",
+   "time": "19:00",
    "version": "",
-   "url": "https://bilety.wdkwielun.pl/index.php/kup-bilet/ebenezer-scrooge-opowiesc-wigilijna-2026-12-18-14-30"
-  },
-  {
-   "city": "wielun",
-   "cinema": "wielun-syrena",
-   "title": "Avengers: Doomsday (3D Dubbing)",
-   "date": "2026-12-18",
-   "time": "14:40",
-   "version": "",
-   "url": "https://bilety.wdkwielun.pl/index.php/kup-bilet/avengers-doomsday-3d-dubbing-2026-12-18-14-40"
-  },
-  {
-   "city": "wielun",
-   "cinema": "wielun-syrena",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-18",
-   "time": "17:10",
-   "version": "dubbing",
-   "url": "https://bilety.wdkwielun.pl/index.php/kup-bilet/avengers-doomsday-dubbing-2026-12-18-17-10"
-  },
-  {
-   "city": "wielun",
-   "cinema": "wielun-syrena",
-   "title": "Diuna: Część trzecia",
-   "date": "2026-12-18",
-   "time": "17:35",
-   "version": "dubbing",
-   "url": "https://bilety.wdkwielun.pl/index.php/kup-bilet/diuna-czesc-trzecia-dubbing-2026-12-18-17-35"
-  },
-  {
-   "city": "wielun",
-   "cinema": "wielun-syrena",
-   "title": "Diuna: Część trzecia",
-   "date": "2026-12-18",
-   "time": "20:15",
-   "version": "napisy",
-   "url": "https://bilety.wdkwielun.pl/index.php/kup-bilet/diuna-czesc-trzecia-napisy-2026-12-18-20-15"
-  },
-  {
-   "city": "wielun",
-   "cinema": "wielun-syrena",
-   "title": "Avengers: Doomsday (3D Napisy)",
-   "date": "2026-12-18",
-   "time": "20:30",
-   "version": "",
-   "url": "https://bilety.wdkwielun.pl/"
+   "url": "https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18155&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-31"
   },
   {
    "city": "wielun",
@@ -4885,42 +4282,6 @@
    "time": "14:00",
    "version": "",
    "url": "https://bilety.wdkwielun.pl/index.php/kup-bilet/andre-rieu-pada-snieg-2026-12-27-14-00"
-  },
-  {
-   "city": "zdunska-wola",
-   "cinema": "zdunska-wola-ratusz",
-   "title": "Asteriks i Obeliks: Królestwo Nubii",
-   "date": "2026-12-18",
-   "time": "13:00",
-   "version": "",
-   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34551&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-18"
-  },
-  {
-   "city": "zdunska-wola",
-   "cinema": "zdunska-wola-ratusz",
-   "title": "Mali detektywi i tajemniczy prezent",
-   "date": "2026-12-18",
-   "time": "15:00",
-   "version": "",
-   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34552&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-18"
-  },
-  {
-   "city": "zdunska-wola",
-   "cinema": "zdunska-wola-ratusz",
-   "title": "Diuna:Część trzecia.",
-   "date": "2026-12-18",
-   "time": "17:00",
-   "version": "dubbing",
-   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34553&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-18"
-  },
-  {
-   "city": "zdunska-wola",
-   "cinema": "zdunska-wola-ratusz",
-   "title": "2D napisy Avengers: Doomsday",
-   "date": "2026-12-18",
-   "time": "20:00",
-   "version": "",
-   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34554&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-18"
   },
   {
    "city": "zdunska-wola",
@@ -5272,6 +4633,411 @@
    "time": "20:00",
    "version": "napisy",
    "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34593&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-23"
+  },
+  {
+   "city": "zdunska-wola",
+   "cinema": "zdunska-wola-ratusz",
+   "title": "2D dubbing Avengers: Doomsday",
+   "date": "2026-12-26",
+   "time": "11:00",
+   "version": "",
+   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34603&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-26"
+  },
+  {
+   "city": "zdunska-wola",
+   "cinema": "zdunska-wola-ratusz",
+   "title": "Pikkuli i Świąteczny Renifer",
+   "date": "2026-12-26",
+   "time": "11:15",
+   "version": "",
+   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34608&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-26"
+  },
+  {
+   "city": "zdunska-wola",
+   "cinema": "zdunska-wola-ratusz",
+   "title": "Asteriks i Obeliks: Królestwo Nubii",
+   "date": "2026-12-26",
+   "time": "13:00",
+   "version": "",
+   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34607&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-26"
+  },
+  {
+   "city": "zdunska-wola",
+   "cinema": "zdunska-wola-ratusz",
+   "title": "2D dubbing Jumanji: Wielka ucieczka.",
+   "date": "2026-12-26",
+   "time": "13:30",
+   "version": "",
+   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34604&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-26"
+  },
+  {
+   "city": "zdunska-wola",
+   "cinema": "zdunska-wola-ratusz",
+   "title": "2D dubbing Avengers: Doomsday",
+   "date": "2026-12-26",
+   "time": "15:00",
+   "version": "",
+   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34609&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-26"
+  },
+  {
+   "city": "zdunska-wola",
+   "cinema": "zdunska-wola-ratusz",
+   "title": "Diuna:Część trzecia.",
+   "date": "2026-12-26",
+   "time": "16:00",
+   "version": "dubbing",
+   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34605&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-26"
+  },
+  {
+   "city": "zdunska-wola",
+   "cinema": "zdunska-wola-ratusz",
+   "title": "2D napisy Jumanji: Wielka ucieczka.",
+   "date": "2026-12-26",
+   "time": "18:00",
+   "version": "",
+   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34610&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-26"
+  },
+  {
+   "city": "zdunska-wola",
+   "cinema": "zdunska-wola-ratusz",
+   "title": "Diuna:Część trzecia.",
+   "date": "2026-12-26",
+   "time": "20:00",
+   "version": "napisy",
+   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34606&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-26"
+  },
+  {
+   "city": "zdunska-wola",
+   "cinema": "zdunska-wola-ratusz",
+   "title": "2D napisy Avengers: Doomsday",
+   "date": "2026-12-26",
+   "time": "20:15",
+   "version": "",
+   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34611&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-26"
+  },
+  {
+   "city": "zdunska-wola",
+   "cinema": "zdunska-wola-ratusz",
+   "title": "3D dubbing Avengers: Doomsday",
+   "date": "2026-12-27",
+   "time": "13:15",
+   "version": "",
+   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34612&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-27"
+  },
+  {
+   "city": "zdunska-wola",
+   "cinema": "zdunska-wola-ratusz",
+   "title": "2D dubbing Jumanji: Wielka ucieczka.",
+   "date": "2026-12-27",
+   "time": "13:30",
+   "version": "",
+   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34615&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-27"
+  },
+  {
+   "city": "zdunska-wola",
+   "cinema": "zdunska-wola-ratusz",
+   "title": "Asteriks i Obeliks: Królestwo Nubii",
+   "date": "2026-12-27",
+   "time": "16:00",
+   "version": "",
+   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34616&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-27"
+  },
+  {
+   "city": "zdunska-wola",
+   "cinema": "zdunska-wola-ratusz",
+   "title": "Diuna:Część trzecia.",
+   "date": "2026-12-27",
+   "time": "16:15",
+   "version": "napisy",
+   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34613&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-27"
+  },
+  {
+   "city": "zdunska-wola",
+   "cinema": "zdunska-wola-ratusz",
+   "title": "2D dubbing Jumanji: Wielka ucieczka.",
+   "date": "2026-12-27",
+   "time": "18:00",
+   "version": "",
+   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34617&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-27"
+  },
+  {
+   "city": "zdunska-wola",
+   "cinema": "zdunska-wola-ratusz",
+   "title": "3D napisy  Avengers: Doomsday",
+   "date": "2026-12-27",
+   "time": "20:15",
+   "version": "",
+   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34614&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-27"
+  },
+  {
+   "city": "zdunska-wola",
+   "cinema": "zdunska-wola-ratusz",
+   "title": "Diuna:Część trzecia.",
+   "date": "2026-12-27",
+   "time": "20:15",
+   "version": "napisy",
+   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34618&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-27"
+  },
+  {
+   "city": "zdunska-wola",
+   "cinema": "zdunska-wola-ratusz",
+   "title": "3D dubbing Avengers: Doomsday",
+   "date": "2026-12-28",
+   "time": "11:00",
+   "version": "",
+   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34619&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-28"
+  },
+  {
+   "city": "zdunska-wola",
+   "cinema": "zdunska-wola-ratusz",
+   "title": "Asteriks i Obeliks: Królestwo Nubii",
+   "date": "2026-12-28",
+   "time": "11:00",
+   "version": "",
+   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34623&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-28"
+  },
+  {
+   "city": "zdunska-wola",
+   "cinema": "zdunska-wola-ratusz",
+   "title": "Asteriks i Obeliks: Królestwo Nubii",
+   "date": "2026-12-28",
+   "time": "13:00",
+   "version": "",
+   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34624&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-28"
+  },
+  {
+   "city": "zdunska-wola",
+   "cinema": "zdunska-wola-ratusz",
+   "title": "2D dubbing Jumanji: Wielka ucieczka.",
+   "date": "2026-12-28",
+   "time": "13:45",
+   "version": "",
+   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34620&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-28"
+  },
+  {
+   "city": "zdunska-wola",
+   "cinema": "zdunska-wola-ratusz",
+   "title": "2D dubbing Avengers: Doomsday",
+   "date": "2026-12-28",
+   "time": "15:00",
+   "version": "",
+   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34625&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-28"
+  },
+  {
+   "city": "zdunska-wola",
+   "cinema": "zdunska-wola-ratusz",
+   "title": "Diuna:Część trzecia.",
+   "date": "2026-12-28",
+   "time": "16:15",
+   "version": "napisy",
+   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34621&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-28"
+  },
+  {
+   "city": "zdunska-wola",
+   "cinema": "zdunska-wola-ratusz",
+   "title": "2D napisy Jumanji: Wielka ucieczka.",
+   "date": "2026-12-28",
+   "time": "18:00",
+   "version": "",
+   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34626&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-28"
+  },
+  {
+   "city": "zdunska-wola",
+   "cinema": "zdunska-wola-ratusz",
+   "title": "Diuna:Część trzecia.",
+   "date": "2026-12-28",
+   "time": "20:00",
+   "version": "napisy",
+   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34622&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-28"
+  },
+  {
+   "city": "zdunska-wola",
+   "cinema": "zdunska-wola-ratusz",
+   "title": "2D napisy Avengers: Doomsday",
+   "date": "2026-12-28",
+   "time": "20:30",
+   "version": "",
+   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34627&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-28"
+  },
+  {
+   "city": "zdunska-wola",
+   "cinema": "zdunska-wola-ratusz",
+   "title": "2D dubbing Avengers: Doomsday",
+   "date": "2026-12-29",
+   "time": "13:00",
+   "version": "",
+   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34628&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-29"
+  },
+  {
+   "city": "zdunska-wola",
+   "cinema": "zdunska-wola-ratusz",
+   "title": "2D dubbing Jumanji: Wielka ucieczka.",
+   "date": "2026-12-29",
+   "time": "13:30",
+   "version": "",
+   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34631&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-29"
+  },
+  {
+   "city": "zdunska-wola",
+   "cinema": "zdunska-wola-ratusz",
+   "title": "Asteriks i Obeliks: Królestwo Nubii",
+   "date": "2026-12-29",
+   "time": "16:00",
+   "version": "",
+   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34633&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-29"
+  },
+  {
+   "city": "zdunska-wola",
+   "cinema": "zdunska-wola-ratusz",
+   "title": "Diuna:Część trzecia.",
+   "date": "2026-12-29",
+   "time": "16:00",
+   "version": "dubbing",
+   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34629&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-29"
+  },
+  {
+   "city": "zdunska-wola",
+   "cinema": "zdunska-wola-ratusz",
+   "title": "2D napisy Jumanji: Wielka ucieczka.",
+   "date": "2026-12-29",
+   "time": "17:45",
+   "version": "",
+   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34632&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-29"
+  },
+  {
+   "city": "zdunska-wola",
+   "cinema": "zdunska-wola-ratusz",
+   "title": "Diuna:Część trzecia.",
+   "date": "2026-12-29",
+   "time": "19:45",
+   "version": "napisy",
+   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34630&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-29"
+  },
+  {
+   "city": "zdunska-wola",
+   "cinema": "zdunska-wola-ratusz",
+   "title": "2D napisy Avengers: Doomsday",
+   "date": "2026-12-29",
+   "time": "20:00",
+   "version": "",
+   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34634&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-29"
+  },
+  {
+   "city": "zdunska-wola",
+   "cinema": "zdunska-wola-ratusz",
+   "title": "3D dubbing Avengers: Doomsday",
+   "date": "2026-12-30",
+   "time": "11:00",
+   "version": "",
+   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34635&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-30"
+  },
+  {
+   "city": "zdunska-wola",
+   "cinema": "zdunska-wola-ratusz",
+   "title": "Asteriks i Obeliks: Królestwo Nubii",
+   "date": "2026-12-30",
+   "time": "12:30",
+   "version": "",
+   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34639&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-30"
+  },
+  {
+   "city": "zdunska-wola",
+   "cinema": "zdunska-wola-ratusz",
+   "title": "2D dubbing Jumanji: Wielka ucieczka.",
+   "date": "2026-12-30",
+   "time": "13:45",
+   "version": "",
+   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34636&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-30"
+  },
+  {
+   "city": "zdunska-wola",
+   "cinema": "zdunska-wola-ratusz",
+   "title": "2D dubbing Avengers: Doomsday",
+   "date": "2026-12-30",
+   "time": "14:45",
+   "version": "",
+   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34640&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-30"
+  },
+  {
+   "city": "zdunska-wola",
+   "cinema": "zdunska-wola-ratusz",
+   "title": "Diuna:Część trzecia.",
+   "date": "2026-12-30",
+   "time": "16:15",
+   "version": "napisy",
+   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34637&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-30"
+  },
+  {
+   "city": "zdunska-wola",
+   "cinema": "zdunska-wola-ratusz",
+   "title": "2D dubbing Jumanji: Wielka ucieczka.",
+   "date": "2026-12-30",
+   "time": "17:45",
+   "version": "",
+   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34641&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-30"
+  },
+  {
+   "city": "zdunska-wola",
+   "cinema": "zdunska-wola-ratusz",
+   "title": "2D napisy Avengers: Doomsday",
+   "date": "2026-12-30",
+   "time": "20:00",
+   "version": "",
+   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34638&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-30"
+  },
+  {
+   "city": "zdunska-wola",
+   "cinema": "zdunska-wola-ratusz",
+   "title": "Diuna:Część trzecia.",
+   "date": "2026-12-30",
+   "time": "20:15",
+   "version": "napisy",
+   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34642&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-30"
+  },
+  {
+   "city": "zdunska-wola",
+   "cinema": "zdunska-wola-ratusz",
+   "title": "2D dubbing Avengers: Doomsday",
+   "date": "2026-12-31",
+   "time": "11:45",
+   "version": "",
+   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34643&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-31"
+  },
+  {
+   "city": "zdunska-wola",
+   "cinema": "zdunska-wola-ratusz",
+   "title": "2D dubbing Jumanji: Wielka ucieczka.",
+   "date": "2026-12-31",
+   "time": "12:30",
+   "version": "",
+   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34645&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-31"
+  },
+  {
+   "city": "zdunska-wola",
+   "cinema": "zdunska-wola-ratusz",
+   "title": "Diuna:Część trzecia.",
+   "date": "2026-12-31",
+   "time": "14:45",
+   "version": "napisy",
+   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34644&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-31"
+  },
+  {
+   "city": "zdunska-wola",
+   "cinema": "zdunska-wola-ratusz",
+   "title": "2D napisy Jumanji: Wielka ucieczka.",
+   "date": "2026-12-31",
+   "time": "15:30",
+   "version": "",
+   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34646&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-31"
+  },
+  {
+   "city": "zdunska-wola",
+   "cinema": "zdunska-wola-ratusz",
+   "title": "André Rieu.\" Pada śnieg!”- Nowy koncert bożonarodzeniowo-noworoczny",
+   "date": "2027-01-01",
+   "time": "16:00",
+   "version": "napisy",
+   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=33981&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-01"
   }
  ]
 }
