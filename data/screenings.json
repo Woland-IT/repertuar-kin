@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-20 11:34",
- "from": "2026-12-20",
- "to": "2027-01-02",
+ "generated": "2026-12-21 13:33",
+ "from": "2026-12-21",
+ "to": "2027-01-03",
  "cities": [
   {
    "id": "sieradz",
@@ -41,7 +41,7 @@
    "source": "bilety.mdk-zdunskawola.pl (system biletowy MDK)",
    "status": "ok",
    "note": "",
-   "count": 74
+   "count": 66
   },
   {
    "id": "wielun-syrena",
@@ -52,7 +52,7 @@
    "source": "bilety.wdkwielun.pl (system biletowy WDK)",
    "status": "ok",
    "note": "",
-   "count": 20
+   "count": 15
   },
   {
    "id": "kalisz-helios",
@@ -63,7 +63,7 @@
    "source": "helios.pl",
    "status": "ok",
    "note": "",
-   "count": 172
+   "count": 144
   },
   {
    "id": "kalisz-multikino",
@@ -74,7 +74,7 @@
    "source": "repertuarkinowy.pl (oficjalne API Multikino wymaga logowania)",
    "status": "ok",
    "note": "",
-   "count": 117
+   "count": 96
   },
   {
    "id": "kalisz-centrum-3d",
@@ -85,505 +85,10 @@
    "source": "kck.systembiletowy.pl (system biletowy CKiS)",
    "status": "ok",
    "note": "",
-   "count": 18
+   "count": 27
   }
  ],
  "screenings": [
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-multikino",
-   "title": "Świąteczna zabawa z Peppą - Kinowe przeżycie",
-   "date": "2026-12-20",
-   "time": "09:00",
-   "version": "dubbing",
-   "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002984/69170"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-multikino",
-   "title": "Chmurka i burza",
-   "date": "2026-12-20",
-   "time": "09:15",
-   "version": "dubbing",
-   "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002869/69183"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-multikino",
-   "title": "Hokus: Królestwo magii",
-   "date": "2026-12-20",
-   "time": "09:15",
-   "version": "dubbing",
-   "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002827/69147"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-multikino",
-   "title": "Asteriks i Obeliks: Królestwo Nubii",
-   "date": "2026-12-20",
-   "time": "09:35",
-   "version": "dubbing",
-   "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002853/69202"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Hokus: Królestwo magii",
-   "date": "2026-12-20",
-   "time": "10:10",
-   "version": "2D, dubbing",
-   "url": "https://bilety.helios.pl/screen/914ca4e2-3368-4dda-a9ff-af190f67bb3b?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-multikino",
-   "title": "Poznaj swojego teścia",
-   "date": "2026-12-20",
-   "time": "10:10",
-   "version": "napisy",
-   "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002739/69122"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Avengers: Doomsday Infinity Vision",
-   "date": "2026-12-20",
-   "time": "10:30",
-   "version": "2D, dubbing",
-   "url": "https://bilety.helios.pl/screen/699f0167-2ecb-408b-817c-c441eeced9e0?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-multikino",
-   "title": "Diuna: Część Trzecia",
-   "date": "2026-12-20",
-   "time": "10:30",
-   "version": "dubbing",
-   "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/69169"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Warsztat świętego Mikołaja – seanse z konkursami HDD",
-   "date": "2026-12-20",
-   "time": "10:30",
-   "version": "2D, dubbing",
-   "url": "https://bilety.helios.pl/screen/c0d137e4-d84a-4034-ba5d-5a7dc0b68284?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-multikino",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-20",
-   "time": "10:40",
-   "version": "dubbing",
-   "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/67139"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Chmurka i Burza",
-   "date": "2026-12-20",
-   "time": "10:40",
-   "version": "2D, dubbing",
-   "url": "https://bilety.helios.pl/screen/50c34cda-2ed3-46bf-8425-07f530780f88?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Diuna: Część trzecia",
-   "date": "2026-12-20",
-   "time": "11:20",
-   "version": "2D, dubbing",
-   "url": "https://bilety.helios.pl/screen/ead0420f-ea9b-419b-8de5-6de04dd3e8e5?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Przepis na Święta",
-   "date": "2026-12-20",
-   "time": "11:30",
-   "version": "2D",
-   "url": "https://bilety.helios.pl/screen/c1ddff67-1146-4efe-9bdf-2567d2f0a5d2?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-multikino",
-   "title": "Asteriks i Obeliks: Królestwo Nubii",
-   "date": "2026-12-20",
-   "time": "11:40",
-   "version": "dubbing",
-   "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002853/69149"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-multikino",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-20",
-   "time": "11:40",
-   "version": "dubbing",
-   "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/67167"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-20",
-   "time": "11:45",
-   "version": "2D, dubbing",
-   "url": "https://bilety.helios.pl/screen/0b7f6e17-b3e6-4edc-84cd-d1c329935a8c?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Diuna: Część trzecia",
-   "date": "2026-12-20",
-   "time": "12:15",
-   "version": "2D, napisy",
-   "url": "https://bilety.helios.pl/screen/06c31538-949c-412c-b459-91f436392de5?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Asteriks i Obeliks: Królestwo Nubii",
-   "date": "2026-12-20",
-   "time": "12:30",
-   "version": "2D, dubbing",
-   "url": "https://bilety.helios.pl/screen/232cdc0c-6207-435f-9c23-3ed4811ff9ef?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-multikino",
-   "title": "Diuna: Część Trzecia",
-   "date": "2026-12-20",
-   "time": "12:40",
-   "version": "napisy",
-   "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67159"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-20",
-   "time": "12:45",
-   "version": "3D, dubbing",
-   "url": "https://bilety.helios.pl/screen/b0b5705c-4fe4-4612-a7bc-1de93036af10?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-multikino",
-   "title": "Diuna: Część Trzecia",
-   "date": "2026-12-20",
-   "time": "13:50",
-   "version": "napisy",
-   "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/69171"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Diuna: Część trzecia",
-   "date": "2026-12-20",
-   "time": "13:50",
-   "version": "2D, dubbing",
-   "url": "https://bilety.helios.pl/screen/b7507c91-59bf-4160-abfc-dcda8693bc31?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-multikino",
-   "title": "Ebenezer Scrooge. Opowieść wigilijna",
-   "date": "2026-12-20",
-   "time": "13:50",
-   "version": "dubbing",
-   "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002885/69146"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Igrzyska śmierci: Wschód słońca w dniu dożynek",
-   "date": "2026-12-20",
-   "time": "14:10",
-   "version": "2D, dubbing",
-   "url": "https://bilety.helios.pl/screen/91527a9c-9967-43a0-bf48-5846fae14b7f?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-multikino",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-20",
-   "time": "14:20",
-   "version": "dubbing",
-   "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/67137"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-20",
-   "time": "14:30",
-   "version": "2D, dubbing",
-   "url": "https://bilety.helios.pl/screen/d8da68d7-78ee-4c57-9e81-d778c57c4454?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Asteriks i Obeliks: Królestwo Nubii",
-   "date": "2026-12-20",
-   "time": "14:40",
-   "version": "2D, dubbing",
-   "url": "https://bilety.helios.pl/screen/7888a624-4f1c-4f93-b848-f7456b7ad60a?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "André Rieu. Pada śnieg! w Helios na Scenie",
-   "date": "2026-12-20",
-   "time": "15:00",
-   "version": "2D, napisy",
-   "url": "https://bilety.helios.pl/screen/4954886f-4f16-4c2c-aac3-fcf9791b595d?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-multikino",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-20",
-   "time": "15:20",
-   "version": "napisy",
-   "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/67166"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Diuna: Część trzecia",
-   "date": "2026-12-20",
-   "time": "15:45",
-   "version": "2D, dubbing",
-   "url": "https://bilety.helios.pl/screen/a61dd8cd-da48-4895-9eb0-270a76814f76?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-centrum-3d",
-   "title": "Pucio kocha zwierzaki",
-   "date": "2026-12-20",
-   "time": "15:45",
-   "version": "",
-   "url": "https://kck.systembiletowy.pl/index.php/kup-bilet/pucio-kocha-zwierzaki-2026-12-20-15-45"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-20",
-   "time": "16:00",
-   "version": "3D, dubbing",
-   "url": "https://bilety.helios.pl/screen/426ff413-5a92-41df-a32e-7ce57c6e3a2a?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-multikino",
-   "title": "Diuna: Część Trzecia",
-   "date": "2026-12-20",
-   "time": "16:00",
-   "version": "dubbing",
-   "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67157"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-multikino",
-   "title": "Violetta Villas",
-   "date": "2026-12-20",
-   "time": "16:30",
-   "version": "",
-   "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002735/69148"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Diuna: Część trzecia",
-   "date": "2026-12-20",
-   "time": "16:45",
-   "version": "2D, napisy",
-   "url": "https://bilety.helios.pl/screen/16f07116-dfdd-4661-a9ee-5d8331ca629f?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-centrum-3d",
-   "title": "Przez ścianę",
-   "date": "2026-12-20",
-   "time": "16:45",
-   "version": "",
-   "url": "https://kck.systembiletowy.pl/index.php/kup-bilet/przez-sciane-2026-12-20-16-45"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Avengers: Doomsday Infinity Vision",
-   "date": "2026-12-20",
-   "time": "17:00",
-   "version": "2D, napisy",
-   "url": "https://bilety.helios.pl/screen/30529314-ec23-4a65-b3a0-f4073c733f4c?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-multikino",
-   "title": "Diuna: Część Trzecia",
-   "date": "2026-12-20",
-   "time": "17:10",
-   "version": "napisy",
-   "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/67147"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Ebenezer Scrooge. Opowieść wigilijna",
-   "date": "2026-12-20",
-   "time": "17:30",
-   "version": "2D, dubbing",
-   "url": "https://bilety.helios.pl/screen/5aba5f8c-1b60-41e8-af71-c596896060a2?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-multikino",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-20",
-   "time": "18:00",
-   "version": "dubbing",
-   "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/67138"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Diuna: Część trzecia",
-   "date": "2026-12-20",
-   "time": "18:00",
-   "version": "2D, napisy",
-   "url": "https://bilety.helios.pl/screen/e5240832-e1e1-4a0d-994e-c7a519ad7c36?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-20",
-   "time": "18:15",
-   "version": "2D, dubbing",
-   "url": "https://bilety.helios.pl/screen/8cc5b1f1-7aec-4075-b1c5-d30ad3dd63e7?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-multikino",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-20",
-   "time": "19:00",
-   "version": "napisy",
-   "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/66233"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-centrum-3d",
-   "title": "Diuna: Część trzecia",
-   "date": "2026-12-20",
-   "time": "19:00",
-   "version": "",
-   "url": "https://kck.systembiletowy.pl/index.php/kup-bilet/diuna-czesc-trzecia-2026-12-20-19-00"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Diuna: Część trzecia",
-   "date": "2026-12-20",
-   "time": "19:00",
-   "version": "2D, napisy",
-   "url": "https://bilety.helios.pl/screen/bb42f7a2-4491-456c-846d-e0cd981c2d27?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-multikino",
-   "title": "Diuna: Część Trzecia",
-   "date": "2026-12-20",
-   "time": "19:20",
-   "version": "napisy",
-   "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/69123"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-20",
-   "time": "19:30",
-   "version": "3D, napisy",
-   "url": "https://bilety.helios.pl/screen/49c85c57-ea4e-4125-8bb7-9d8f73aa05d2?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-centrum-3d",
-   "title": "Diuna: Część trzecia",
-   "date": "2026-12-20",
-   "time": "19:30",
-   "version": "",
-   "url": "https://kck.systembiletowy.pl/index.php/kup-bilet/diuna-czesc-trzecia-2026-12-20-19-30"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-multikino",
-   "title": "Przepis na święta",
-   "date": "2026-12-20",
-   "time": "19:30",
-   "version": "",
-   "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002839/69145"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Igrzyska śmierci: Wschód słońca w dniu dożynek",
-   "date": "2026-12-20",
-   "time": "20:00",
-   "version": "2D, napisy",
-   "url": "https://bilety.helios.pl/screen/92e8ac7d-192f-4fd8-b6ad-6440e1742868?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Violetta Villas",
-   "date": "2026-12-20",
-   "time": "20:15",
-   "version": "2D",
-   "url": "https://bilety.helios.pl/screen/ed3a80ec-cfaf-4f35-94f3-474af76e3e18?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-multikino",
-   "title": "Diuna: Część Trzecia",
-   "date": "2026-12-20",
-   "time": "20:30",
-   "version": "napisy",
-   "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/69168"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Diuna: Część trzecia",
-   "date": "2026-12-20",
-   "time": "20:30",
-   "version": "2D, napisy",
-   "url": "https://bilety.helios.pl/screen/7f80e216-813a-4165-9106-b55a134a5abe?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-20",
-   "time": "21:10",
-   "version": "2D, napisy",
-   "url": "https://bilety.helios.pl/screen/811505fc-1206-4b71-b9ec-20e6d4996a2e?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
-  {
-   "city": "kalisz",
-   "cinema": "kalisz-helios",
-   "title": "Diuna: Część trzecia",
-   "date": "2026-12-20",
-   "time": "21:30",
-   "version": "2D, napisy",
-   "url": "https://bilety.helios.pl/screen/dc6230ae-b1c2-4bd2-8800-685ecb82f9e4?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
-  },
   {
    "city": "kalisz",
    "cinema": "kalisz-helios",
@@ -1010,11 +515,11 @@
   {
    "city": "kalisz",
    "cinema": "kalisz-helios",
-   "title": "Diuna: Część trzecia",
+   "title": "Avengers: Doomsday",
    "date": "2026-12-21",
-   "time": "21:10",
+   "time": "21:15",
    "version": "2D, napisy",
-   "url": "https://bilety.helios.pl/screen/1aa72c02-14e2-4974-bda7-87bc782db47a?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
+   "url": "https://bilety.helios.pl/screen/51135f9e-6553-4897-b586-bc710840c895?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
   },
   {
    "city": "kalisz",
@@ -2287,6 +1792,15 @@
   },
   {
    "city": "kalisz",
+   "cinema": "kalisz-centrum-3d",
+   "title": "Pieśni lasu",
+   "date": "2026-12-26",
+   "time": "16:00",
+   "version": "",
+   "url": "https://kck.systembiletowy.pl/index.php/kup-bilet/piesni-lasu-2026-12-26-16-00"
+  },
+  {
+   "city": "kalisz",
    "cinema": "kalisz-multikino",
    "title": "Avengers: Doomsday",
    "date": "2026-12-26",
@@ -2329,6 +1843,15 @@
    "time": "17:30",
    "version": "2D, napisy",
    "url": "https://bilety.helios.pl/screen/17326122-a77c-4702-988b-b45948441126?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
+  },
+  {
+   "city": "kalisz",
+   "cinema": "kalisz-centrum-3d",
+   "title": "Przez ścianę",
+   "date": "2026-12-26",
+   "time": "17:50",
+   "version": "",
+   "url": "https://kck.systembiletowy.pl/index.php/kup-bilet/przez-sciane-2026-12-26-17-50"
   },
   {
    "city": "kalisz",
@@ -2377,6 +1900,15 @@
   },
   {
    "city": "kalisz",
+   "cinema": "kalisz-centrum-3d",
+   "title": "Przez ścianę",
+   "date": "2026-12-26",
+   "time": "19:00",
+   "version": "",
+   "url": "https://kck.systembiletowy.pl/index.php/kup-bilet/przez-sciane-2026-12-26-19-00"
+  },
+  {
+   "city": "kalisz",
    "cinema": "kalisz-multikino",
    "title": "Avengers: Doomsday",
    "date": "2026-12-26",
@@ -2392,6 +1924,15 @@
    "time": "20:00",
    "version": "napisy",
    "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/68738"
+  },
+  {
+   "city": "kalisz",
+   "cinema": "kalisz-centrum-3d",
+   "title": "Diuna: Część trzecia",
+   "date": "2026-12-26",
+   "time": "20:00",
+   "version": "",
+   "url": "https://kck.systembiletowy.pl/index.php/kup-bilet/diuna-czesc-trzecia-2026-12-26-20-00"
   },
   {
    "city": "kalisz",
@@ -2539,6 +2080,15 @@
   },
   {
    "city": "kalisz",
+   "cinema": "kalisz-centrum-3d",
+   "title": "Przez ścianę",
+   "date": "2026-12-27",
+   "time": "15:10",
+   "version": "",
+   "url": "https://kck.systembiletowy.pl/index.php/kup-bilet/przez-sciane-2026-12-27-15-10"
+  },
+  {
+   "city": "kalisz",
    "cinema": "kalisz-helios",
    "title": "Jumanji: Wielka ucieczka",
    "date": "2026-12-27",
@@ -2575,6 +2125,15 @@
   },
   {
    "city": "kalisz",
+   "cinema": "kalisz-centrum-3d",
+   "title": "Pieśni lasu",
+   "date": "2026-12-27",
+   "time": "17:15",
+   "version": "",
+   "url": "https://kck.systembiletowy.pl/index.php/kup-bilet/piesni-lasu-2026-12-27-17-15"
+  },
+  {
+   "city": "kalisz",
    "cinema": "kalisz-helios",
    "title": "Avengers: Doomsday Infinity Vision",
    "date": "2026-12-27",
@@ -2599,6 +2158,15 @@
    "time": "18:00",
    "version": "2D, napisy",
    "url": "https://bilety.helios.pl/screen/907ff0ee-909c-428b-8c2c-f62930ef776c?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
+  },
+  {
+   "city": "kalisz",
+   "cinema": "kalisz-centrum-3d",
+   "title": "Przez ścianę",
+   "date": "2026-12-27",
+   "time": "18:00",
+   "version": "",
+   "url": "https://kck.systembiletowy.pl/index.php/kup-bilet/przez-sciane-2026-12-27-18-00"
   },
   {
    "city": "kalisz",
@@ -2635,6 +2203,15 @@
    "time": "19:00",
    "version": "napisy",
    "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/68726"
+  },
+  {
+   "city": "kalisz",
+   "cinema": "kalisz-centrum-3d",
+   "title": "Diuna: Część trzecia",
+   "date": "2026-12-27",
+   "time": "19:00",
+   "version": "",
+   "url": "https://kck.systembiletowy.pl/index.php/kup-bilet/diuna-czesc-trzecia-2026-12-27-19-00"
   },
   {
    "city": "kalisz",
@@ -2683,6 +2260,15 @@
   },
   {
    "city": "kalisz",
+   "cinema": "kalisz-centrum-3d",
+   "title": "Diuna: Część trzecia",
+   "date": "2026-12-28",
+   "time": "16:15",
+   "version": "",
+   "url": "https://kck.systembiletowy.pl/index.php/kup-bilet/diuna-czesc-trzecia-2026-12-28-16-15"
+  },
+  {
+   "city": "kalisz",
    "cinema": "kalisz-multikino",
    "title": "Andre Rieu. Pada śnieg!",
    "date": "2026-12-28",
@@ -2719,6 +2305,15 @@
   },
   {
    "city": "kalisz",
+   "cinema": "kalisz-centrum-3d",
+   "title": "Pieśni lasu",
+   "date": "2026-12-29",
+   "time": "17:15",
+   "version": "",
+   "url": "https://kck.systembiletowy.pl/index.php/kup-bilet/piesni-lasu-2026-12-29-17-15"
+  },
+  {
+   "city": "kalisz",
    "cinema": "kalisz-multikino",
    "title": "Ciemna strona Mount Everest",
    "date": "2026-12-29",
@@ -2728,12 +2323,39 @@
   },
   {
    "city": "kalisz",
+   "cinema": "kalisz-centrum-3d",
+   "title": "Diuna: Część trzecia",
+   "date": "2026-12-29",
+   "time": "19:00",
+   "version": "",
+   "url": "https://kck.systembiletowy.pl/index.php/kup-bilet/diuna-czesc-trzecia-2026-12-29-19-00"
+  },
+  {
+   "city": "kalisz",
    "cinema": "kalisz-multikino",
    "title": "Andre Rieu. Pada śnieg!",
    "date": "2026-12-30",
    "time": "16:40",
    "version": "napisy",
    "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003021/68714"
+  },
+  {
+   "city": "kalisz",
+   "cinema": "kalisz-centrum-3d",
+   "title": "Pieśni lasu",
+   "date": "2026-12-30",
+   "time": "17:15",
+   "version": "",
+   "url": "https://kck.systembiletowy.pl/index.php/kup-bilet/piesni-lasu-2026-12-30-17-15"
+  },
+  {
+   "city": "kalisz",
+   "cinema": "kalisz-centrum-3d",
+   "title": "Diuna: Część trzecia",
+   "date": "2026-12-30",
+   "time": "19:00",
+   "version": "",
+   "url": "https://kck.systembiletowy.pl/index.php/kup-bilet/diuna-czesc-trzecia-2026-12-30-19-00"
   },
   {
    "city": "kalisz",
@@ -2853,94 +2475,22 @@
    "url": "https://bilety.helios.pl/screen/472f9d90-09c5-4959-918b-32759dc33114?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
   },
   {
-   "city": "sieradz",
-   "cinema": "sieradz-sck",
-   "title": "FILM: CHMURKA I BURZA",
-   "date": "2026-12-20",
-   "time": "13:45",
-   "version": "dubbing",
-   "url": "https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18773&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-20"
-  },
-  {
-   "city": "sieradz",
-   "cinema": "sieradz-sck",
-   "title": "Film: Avengers: Doomsday (Dubbing 2D)",
-   "date": "2026-12-20",
-   "time": "14:00",
-   "version": "2D, dubbing",
-   "url": "https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18554&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-20"
-  },
-  {
-   "city": "sieradz",
-   "cinema": "sieradz-sck",
-   "title": "FILM: WIKLINOWY MĄŻ",
-   "date": "2026-12-20",
-   "time": "15:15",
+   "city": "kalisz",
+   "cinema": "kalisz-multikino",
+   "title": "Andre Rieu. Pada śnieg!",
+   "date": "2027-01-03",
+   "time": "15:00",
    "version": "napisy",
-   "url": "https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18774&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-20"
+   "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003021/67521"
   },
   {
-   "city": "sieradz",
-   "cinema": "sieradz-sck",
-   "title": "Film: Diuna: Część trzecia (Dubbing 2D)",
-   "date": "2026-12-20",
-   "time": "17:15",
-   "version": "2D, dubbing",
-   "url": "https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18437&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-20"
-  },
-  {
-   "city": "sieradz",
-   "cinema": "sieradz-sck",
-   "title": "Film: Avengers: Doomsday (Dubbing 2D)",
-   "date": "2026-12-20",
-   "time": "17:30",
-   "version": "2D, dubbing",
-   "url": "https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18555&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-20"
-  },
-  {
-   "city": "sieradz",
-   "cinema": "sieradz-sck",
-   "title": "Film: Avengers: Doomsday (Napisy 2D)",
-   "date": "2026-12-20",
-   "time": "20:30",
+   "city": "kalisz",
+   "cinema": "kalisz-helios",
+   "title": "Werwulf",
+   "date": "2027-01-03",
+   "time": "18:45",
    "version": "2D, napisy",
-   "url": "https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18556&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-20"
-  },
-  {
-   "city": "sieradz",
-   "cinema": "sieradz-sck",
-   "title": "Film: Diuna: Część trzecia (Napisy 2D)",
-   "date": "2026-12-20",
-   "time": "20:45",
-   "version": "2D, napisy",
-   "url": "https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18438&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-20"
-  },
-  {
-   "city": "sieradz",
-   "cinema": "sieradz-sck",
-   "title": "FILM: CHMURKA I BURZA",
-   "date": "2026-12-21",
-   "time": "12:00",
-   "version": "dubbing",
-   "url": "https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18779&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-21"
-  },
-  {
-   "city": "sieradz",
-   "cinema": "sieradz-sck",
-   "title": "Film: Pikkuli i świąteczny renifer",
-   "date": "2026-12-21",
-   "time": "12:15",
-   "version": "2D, dubbing",
-   "url": "https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18775&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-21"
-  },
-  {
-   "city": "sieradz",
-   "cinema": "sieradz-sck",
-   "title": "Film: Avengers: Doomsday (Dubbing 2D)",
-   "date": "2026-12-21",
-   "time": "14:00",
-   "version": "2D, dubbing",
-   "url": "https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18776&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-21"
+   "url": "https://bilety.helios.pl/screen/e29c046b-4520-43b5-a5de-b880283f95fb?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708"
   },
   {
    "city": "sieradz",
@@ -3447,49 +2997,94 @@
    "url": "https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18837&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-31"
   },
   {
-   "city": "wielun",
-   "cinema": "wielun-syrena",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-20",
-   "time": "13:45",
+   "city": "sieradz",
+   "cinema": "sieradz-sck",
+   "title": "FILM: KRÓL KRÓLÓW",
+   "date": "2027-01-02",
+   "time": "14:00",
    "version": "dubbing",
-   "url": "https://bilety.wdkwielun.pl/index.php/kup-bilet/avengers-doomsday-dubbing-2026-12-20-13-45"
+   "url": "https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18856&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-02"
   },
   {
-   "city": "wielun",
-   "cinema": "wielun-syrena",
-   "title": "Diuna: Część trzecia",
-   "date": "2026-12-20",
-   "time": "14:10",
-   "version": "napisy",
-   "url": "https://bilety.wdkwielun.pl/index.php/kup-bilet/diuna-czesc-trzecia-napisy-2026-12-20-14-10"
+   "city": "sieradz",
+   "cinema": "sieradz-sck",
+   "title": "FILM: PRZEZ ŚCIANĘ",
+   "date": "2027-01-02",
+   "time": "14:30",
+   "version": "oryg",
+   "url": "https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18859&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-02"
   },
   {
-   "city": "wielun",
-   "cinema": "wielun-syrena",
-   "title": "Avengers: Doomsday (3D Dubbing)",
-   "date": "2026-12-20",
-   "time": "17:05",
-   "version": "",
-   "url": "https://bilety.wdkwielun.pl/index.php/kup-bilet/avengers-doomsday-3d-dubbing-2026-12-20-17-05"
+   "city": "sieradz",
+   "cinema": "sieradz-sck",
+   "title": "Film: Avengers: Doomsday (Napisy 2D)",
+   "date": "2027-01-02",
+   "time": "16:30",
+   "version": "2D, napisy",
+   "url": "https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18857&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-02"
   },
   {
-   "city": "wielun",
-   "cinema": "wielun-syrena",
-   "title": "Diuna: Część trzecia",
-   "date": "2026-12-20",
-   "time": "19:15",
-   "version": "dubbing",
-   "url": "https://bilety.wdkwielun.pl/index.php/kup-bilet/diuna-czesc-trzecia-dubbing-2026-12-20-19-15"
+   "city": "sieradz",
+   "cinema": "sieradz-sck",
+   "title": "Film: Diuna: Część trzecia (Napisy 2D)",
+   "date": "2027-01-02",
+   "time": "17:00",
+   "version": "2D, napisy",
+   "url": "https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18860&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-02"
   },
   {
-   "city": "wielun",
-   "cinema": "wielun-syrena",
-   "title": "Avengers: Doomsday (3D Napisy)",
-   "date": "2026-12-20",
+   "city": "sieradz",
+   "cinema": "sieradz-sck",
+   "title": "FILM: PRZEZ ŚCIANĘ",
+   "date": "2027-01-02",
+   "time": "19:30",
+   "version": "oryg",
+   "url": "https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18858&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-02"
+  },
+  {
+   "city": "sieradz",
+   "cinema": "sieradz-sck",
+   "title": "FILM: OPI",
+   "date": "2027-01-02",
    "time": "20:00",
    "version": "",
-   "url": "https://bilety.wdkwielun.pl/index.php/kup-bilet/avengers-doomsday-3d-napisy-2026-12-20-20-00"
+   "url": "https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18861&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-02"
+  },
+  {
+   "city": "sieradz",
+   "cinema": "sieradz-sck",
+   "title": "FILM: PRZEZ ŚCIANĘ",
+   "date": "2027-01-03",
+   "time": "13:00",
+   "version": "oryg",
+   "url": "https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18862&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-03"
+  },
+  {
+   "city": "sieradz",
+   "cinema": "sieradz-sck",
+   "title": "Film: Diuna: Część trzecia (Napisy 2D)",
+   "date": "2027-01-03",
+   "time": "15:30",
+   "version": "2D, napisy",
+   "url": "https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18863&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-03"
+  },
+  {
+   "city": "sieradz",
+   "cinema": "sieradz-sck",
+   "title": "FILM: OPI",
+   "date": "2027-01-03",
+   "time": "18:30",
+   "version": "",
+   "url": "https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18864&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-03"
+  },
+  {
+   "city": "sieradz",
+   "cinema": "sieradz-sck",
+   "title": "Film: Avengers: Doomsday (Napisy 2D)",
+   "date": "2027-01-03",
+   "time": "20:30",
+   "version": "2D, napisy",
+   "url": "https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18865&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-03"
   },
   {
    "city": "wielun",
@@ -3625,78 +3220,6 @@
    "time": "15:00",
    "version": "",
    "url": "https://bilety.wdkwielun.pl/index.php/kup-bilet/skrzypek-na-dachu-2027-01-02-15-00"
-  },
-  {
-   "city": "zdunska-wola",
-   "cinema": "zdunska-wola-ratusz",
-   "title": "Asteriks i Obeliks: Królestwo Nubii",
-   "date": "2026-12-20",
-   "time": "12:30",
-   "version": "",
-   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34567&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-20"
-  },
-  {
-   "city": "zdunska-wola",
-   "cinema": "zdunska-wola-ratusz",
-   "title": "2D dubbing Avengers: Doomsday",
-   "date": "2026-12-20",
-   "time": "13:00",
-   "version": "",
-   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34565&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-20"
-  },
-  {
-   "city": "zdunska-wola",
-   "cinema": "zdunska-wola-ratusz",
-   "title": "André Rieu.\" Pada śnieg!”- Nowy koncert bożonarodzeniowo-noworoczny",
-   "date": "2026-12-20",
-   "time": "16:00",
-   "version": "napisy",
-   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=33980&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-20"
-  },
-  {
-   "city": "zdunska-wola",
-   "cinema": "zdunska-wola-ratusz",
-   "title": "Diuna:Część trzecia.",
-   "date": "2026-12-20",
-   "time": "17:00",
-   "version": "dubbing",
-   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34569&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-20"
-  },
-  {
-   "city": "zdunska-wola",
-   "cinema": "zdunska-wola-ratusz",
-   "title": "Diuna:Część trzecia.",
-   "date": "2026-12-20",
-   "time": "19:30",
-   "version": "napisy",
-   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34566&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-20"
-  },
-  {
-   "city": "zdunska-wola",
-   "cinema": "zdunska-wola-ratusz",
-   "title": "2D napisy Avengers: Doomsday",
-   "date": "2026-12-20",
-   "time": "20:00",
-   "version": "",
-   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34570&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-20"
-  },
-  {
-   "city": "zdunska-wola",
-   "cinema": "zdunska-wola-ratusz",
-   "title": "Mali detektywi i tajemniczy prezent",
-   "date": "2026-12-21",
-   "time": "13:00",
-   "version": "",
-   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34571&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-21"
-  },
-  {
-   "city": "zdunska-wola",
-   "cinema": "zdunska-wola-ratusz",
-   "title": "Pikkuli i Świąteczny Renifer",
-   "date": "2026-12-21",
-   "time": "13:30",
-   "version": "",
-   "url": "https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34575&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-21"
   },
   {
    "city": "zdunska-wola",
