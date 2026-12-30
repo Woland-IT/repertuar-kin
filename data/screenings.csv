@@ -1,60 +1,4 @@
 miasto,kino,tytul,data,godzina,wersja,link
-Kalisz,Multikino (Galeria Tęcza),Chmurka i burza,2026-12-29,09:10,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002869/69480
-Kalisz,Multikino (Galeria Tęcza),Pikkuli i świąteczny renifer,2026-12-29,09:10,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003001/69454
-Kalisz,Multikino (Galeria Tęcza),Jumanji: Wielka ucieczka,2026-12-29,09:45,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002889/69507
-Kalisz,Multikino (Galeria Tęcza),Wanda i jej Banda,2026-12-29,09:50,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003064/69558
-Kalisz,Multikino (Galeria Tęcza),Ebenezer Scrooge. Opowieść wigilijna,2026-12-29,10:00,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002885/69534
-Kalisz,Helios (Galeria Amber),Chmurka i Burza,2026-12-29,10:15,"2D, dubbing",https://bilety.helios.pl/screen/d4913952-d881-4032-b4a4-3ae635dbd0c9?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Helios (Galeria Amber),Asteriks i Obeliks: Królestwo Nubii,2026-12-29,10:20,"2D, dubbing",https://bilety.helios.pl/screen/2d4f8f26-f75b-4d3d-b252-e29038d7e1c6?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Helios (Galeria Amber),Jumanji: Wielka ucieczka,2026-12-29,10:20,"2D, napisy",https://bilety.helios.pl/screen/6489882d-62d3-40a5-8f9e-fe792026ca03?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Hokus: Królestwo magii,2026-12-29,10:25,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002827/69477
-Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2026-12-29,10:30,"3D, dubbing",https://bilety.helios.pl/screen/c4d91b35-a91a-4eb0-a669-e8696eea3502?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Helios (Galeria Amber),Wanda i jej Banda,2026-12-29,10:50,"2D, dubbing",https://bilety.helios.pl/screen/9fc9439f-ebce-4279-a520-d925d542166b?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2026-12-29,11:00,"2D, dubbing",https://bilety.helios.pl/screen/f248bab2-b629-4264-b4f4-2151fbd2566f?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Asteriks i Obeliks: Królestwo Nubii,2026-12-29,11:10,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002853/69451
-Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2026-12-29,11:15,"2D, dubbing",https://bilety.helios.pl/screen/af6805f1-0520-4084-bac0-588a9c2f3bca?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Lalka,2026-12-29,11:15,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002537/69559
-Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2026-12-29,11:45,"2D, napisy",https://bilety.helios.pl/screen/acc89d32-a3ea-4b62-a116-27a31c05955d?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2026-12-29,12:15,"2D, napisy",https://bilety.helios.pl/screen/5117315f-fe11-4f9d-ba5d-1b3e20958099?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna,2026-12-29,12:30,"2D, dubbing",https://bilety.helios.pl/screen/7940e85e-ef4b-4b28-b06b-3d25da6db7db?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Jumanji: Wielka ucieczka,2026-12-29,12:30,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002889/69509
-Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-29,12:50,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/69478
-Kalisz,Helios (Galeria Amber),Jumanji: Wielka ucieczka,2026-12-29,13:00,"2D, dubbing",https://bilety.helios.pl/screen/aebadc36-2a0b-413f-aebb-32e187961a53?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-29,13:20,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/69452
-Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2026-12-29,13:45,"3D, napisy",https://bilety.helios.pl/screen/550f1861-1b35-49f7-b5c7-80dca4d0d610?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2026-12-29,14:15,"2D, dubbing",https://bilety.helios.pl/screen/fe3cd0fb-7324-491d-8354-f9877ac3ca6f?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-29,14:40,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/69557
-Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2026-12-29,14:45,"2D, dubbing",https://bilety.helios.pl/screen/28f1401f-3760-45f1-82d9-d9b6c99d5a45?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Helios (Galeria Amber),Igrzyska śmierci: Wschód słońca w dniu dożynek,2026-12-29,15:00,"2D, dubbing",https://bilety.helios.pl/screen/3b3b2121-79ab-40b5-9b9a-913377102cda?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Helios (Galeria Amber),Pikkuli i świąteczny Renifer,2026-12-29,15:00,"2D, dubbing",https://bilety.helios.pl/screen/69a821c0-2f1f-407c-864d-6bad6ca72f6c?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Jumanji: Wielka ucieczka,2026-12-29,15:15,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002889/69506
-Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2026-12-29,15:30,"2D, dubbing",https://bilety.helios.pl/screen/6017ec90-45ca-4c4b-8f24-615456eaf1da?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Helios (Galeria Amber),Jumanji: Wielka ucieczka,2026-12-29,15:45,"2D, dubbing",https://bilety.helios.pl/screen/61d62919-a053-4182-8d92-2b60357c36b3?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-29,16:10,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/69479
-Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2026-12-29,16:30,"2D, napisy",https://bilety.helios.pl/screen/3a81550e-be39-445e-973d-348e255ecc2e?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-29,16:40,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/69453
-Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-29,17:00,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/69532
-Kalisz,Helios (Galeria Amber),Jumanji: Wielka ucieczka,2026-12-29,17:15,"2D, napisy",https://bilety.helios.pl/screen/61a76657-201a-4797-b3df-00688e8a4643?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Kino Centrum 3D (CKiS),Pieśni lasu,2026-12-29,17:15,,https://kck.systembiletowy.pl/index.php/kup-bilet/piesni-lasu-2026-12-29-17-15
-Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2026-12-29,17:30,"2D, napisy",https://bilety.helios.pl/screen/983b3b5c-008f-4be5-a071-771a970e6666?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Helios (Galeria Amber),Debiut,2026-12-29,17:45,"2D, napisy",https://bilety.helios.pl/screen/abcc9532-0a3a-4cc6-bf9b-0c3aad2b16cb?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Ciemna strona Mount Everest,2026-12-29,18:00,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003040/67943
-Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2026-12-29,18:00,"2D, napisy",https://bilety.helios.pl/screen/f0d973a7-1345-482a-9701-216321e24c96?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Jumanji: Wielka ucieczka,2026-12-29,18:00,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002889/69508
-Kalisz,Helios (Galeria Amber),Jumanji: Wielka ucieczka,2026-12-29,18:30,"2D, dubbing",https://bilety.helios.pl/screen/46f7831a-f1d1-436b-a74f-82016da5cbe6?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2026-12-29,19:00,"2D, dubbing",https://bilety.helios.pl/screen/700631d0-a94c-41e4-a889-afe7faaf4f63?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Kino Centrum 3D (CKiS),Diuna: Część trzecia,2026-12-29,19:00,,https://kck.systembiletowy.pl/index.php/kup-bilet/diuna-czesc-trzecia-2026-12-29-19-00
-Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2026-12-29,19:30,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/69481
-Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2026-12-29,19:40,"2D, dubbing",https://bilety.helios.pl/screen/3cd7cb0a-cd73-479f-affc-9987dc3b986a?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Violetta Villas,2026-12-29,19:55,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002735/69556
-Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2026-12-29,20:00,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/69450
-Kalisz,Helios (Galeria Amber),Jumanji: Wielka ucieczka,2026-12-29,20:00,"2D, napisy",https://bilety.helios.pl/screen/7eb209f8-6e33-4107-9b69-7ca4b987a3cd?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2026-12-29,20:15,"2D, napisy",https://bilety.helios.pl/screen/5aa2a2bc-f8a3-49d7-a4de-f02e3af0ff3f?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Tabloid,2026-12-29,20:15,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003012/69533
-Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2026-12-29,20:45,"2D, napisy",https://bilety.helios.pl/screen/8028aaab-b2c2-4f96-8e04-7243d34aaf38?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Przepis na święta,2026-12-29,20:45,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002839/69510
-Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2026-12-29,21:10,"2D, napisy",https://bilety.helios.pl/screen/e13133a0-429f-407c-8eca-3323cf196360?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Helios (Galeria Amber),Òpi,2026-12-29,21:20,2D,https://bilety.helios.pl/screen/4cd77d08-8c8c-4595-bd7c-9fd6671fb29d?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Multikino (Galeria Tęcza),Chmurka i burza,2026-12-30,09:10,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002869/69466
 Kalisz,Multikino (Galeria Tęcza),Pikkuli i świąteczny renifer,2026-12-30,09:10,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003001/69436
 Kalisz,Multikino (Galeria Tęcza),Ebenezer Scrooge. Opowieść wigilijna,2026-12-30,09:40,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002885/69522
@@ -160,27 +104,385 @@ Kalisz,Helios (Galeria Amber),Filmowy Sylwester 2026 - zestaw 1,2026-12-31,19:
 Kalisz,Helios (Galeria Amber),Filmowy Sylwester 2026 - zestaw 2,2026-12-31,19:45,2D,https://bilety.helios.pl/screen/5a16e15c-051b-4582-9a18-33e39312198c?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),André Rieu. Pada Śnieg! Seans sylwestrowy z toastem noworocznym w Helios na Scenie,2026-12-31,20:00,"2D, napisy",https://bilety.helios.pl/screen/6da42edb-f0bf-457a-850b-13c20909d214?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Kino Centrum 3D (CKiS),Sylwestrowe KinoKawka,2026-12-31,21:00,,https://kck.systembiletowy.pl/index.php/kup-bilet/sylwestrowa-noc-filmowa-2026-12-31-21-00
+Kalisz,Helios (Galeria Amber),Jumanji: Wielka ucieczka,2027-01-01,11:40,"2D, dubbing",https://bilety.helios.pl/screen/139dad92-3f8b-4d05-9733-f82e152d6ad4?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Kroniki lasu. Wildwood,2027-01-01,12:00,"2D, dubbing",https://bilety.helios.pl/screen/656c334c-2560-4517-bf21-32a7f8f47c1f?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Wanda i jej Banda,2027-01-01,12:30,"2D, dubbing",https://bilety.helios.pl/screen/f8bf062e-c468-4a01-8f61-cb9437ecf1dc?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2027-01-01,12:40,"2D, dubbing",https://bilety.helios.pl/screen/fe4acf65-a0c3-4033-a9bf-ddcceacb1340?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2027-01-01,12:50,"2D, dubbing",https://bilety.helios.pl/screen/3dcf0a12-b613-46ac-9ba7-7623f3721f4b?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Angry Birds 3 Film - przedpremierowe seanse z konkursami 1-3 stycznia,2027-01-01,13:00,"2D, dubbing",https://bilety.helios.pl/screen/0d50013b-9ebc-4472-804f-0a40822fb2b4?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Andre Rieu. Pada śnieg!,2027-01-01,15:00,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003021/67520
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2027-01-01,13:45,"2D, napisy",https://bilety.helios.pl/screen/e1d4bff2-e69f-44c7-a38c-56812ef4d6f1?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Król królów,2027-01-01,14:00,"2D, dubbing",https://bilety.helios.pl/screen/567874ac-3043-40a8-b92a-767263b04999?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Piesiul,2027-01-01,14:30,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003013/69874
+Kalisz,Helios (Galeria Amber),Przez ścianę,2027-01-01,14:30,2D,https://bilety.helios.pl/screen/c3ff6437-90d4-421c-bf87-da73beff2fd2?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Angry Birds 3 Film,2027-01-01,14:45,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002841/69749
+Kalisz,Multikino (Galeria Tęcza),Kroniki lasu. Wildwood,2027-01-01,14:50,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002949/69811
+Kalisz,Multikino (Galeria Tęcza),Andre Rieu. Pada śnieg!,2027-01-01,15:00,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003021/69780
 Kalisz,Helios (Galeria Amber),André Rieu. Pada śnieg! w Helios na Scenie,2027-01-01,15:00,"2D, napisy",https://bilety.helios.pl/screen/98d2c363-f971-448c-a7eb-b9431b1add1b?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna,2027-01-01,15:15,"2D, dubbing",https://bilety.helios.pl/screen/c5d7252e-b97a-4317-a735-ce0cbe6c03a3?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Jumanji: Wielka ucieczka,2027-01-01,15:50,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002889/69843
+Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2027-01-01,16:00,"2D, dubbing",https://bilety.helios.pl/screen/7612f1fc-6658-41a4-b912-5e186a77ec20?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Adam,2027-01-01,16:15,2D,https://bilety.helios.pl/screen/d6642d91-05ba-4e6b-afbf-01cbbc06afff?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Kroniki lasu. Wildwood,2027-01-01,16:30,"2D, napisy",https://bilety.helios.pl/screen/657c8991-5508-4c06-b7c6-ca6063bc7f64?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2027-01-01,16:40,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/69873
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2027-01-01,17:00,"2D, dubbing",https://bilety.helios.pl/screen/bba32458-745c-4480-978d-6d2a9d5cb202?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Kino Centrum 3D (CKiS),Przez ścianę,2027-01-01,17:00,,https://kck.systembiletowy.pl/index.php/kup-bilet/prez-sciane-2027-01-01-17-00
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2027-01-01,17:05,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/69747
+Kalisz,Helios (Galeria Amber),Jumanji: Wielka ucieczka,2027-01-01,17:15,"2D, dubbing",https://bilety.helios.pl/screen/cf4fa095-0066-463a-8436-4ad9e2027380?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Kroniki lasu. Wildwood,2027-01-01,17:50,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002949/69810
+Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2027-01-01,18:00,"2D, napisy",https://bilety.helios.pl/screen/382a747f-da17-44aa-83dc-5b082c0078f7?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Kino Centrum 3D (CKiS),Przez ścianę,2027-01-01,18:00,,https://kck.systembiletowy.pl/index.php/kup-bilet/prez-sciane-2027-01-01-18-00
+Kalisz,Helios (Galeria Amber),Òpi,2027-01-01,18:15,2D,https://bilety.helios.pl/screen/a20960ed-c010-4e57-a75e-33a285f5ecee?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Adam,2027-01-01,18:20,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002876/69778
+Kalisz,Multikino (Galeria Tęcza),Jumanji: Wielka ucieczka,2027-01-01,18:35,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002889/69842
 Kalisz,Helios (Galeria Amber),Werwulf,2027-01-01,18:45,"2D, napisy",https://bilety.helios.pl/screen/23247fd0-867a-4b1b-8b5f-c23c73c94eb1?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2027-01-01,19:15,"2D, dubbing",https://bilety.helios.pl/screen/60a34375-8dfd-4ede-a38e-91bd36123ffb?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Kino Centrum 3D (CKiS),DEBIUT,2027-01-01,19:15,,https://kck.systembiletowy.pl/index.php/kup-bilet/debiut-2027-01-01-19-15
+Kalisz,Helios (Galeria Amber),Przez ścianę,2027-01-01,19:30,2D,https://bilety.helios.pl/screen/38249148-8f21-4c49-98aa-c10ae4990643?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2027-01-01,20:00,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/69875
+Kalisz,Helios (Galeria Amber),Jumanji: Wielka ucieczka,2027-01-01,20:00,"2D, napisy",https://bilety.helios.pl/screen/a6df87a4-6858-4177-99ce-f907d3d25150?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2027-01-01,20:15,"2D, napisy",https://bilety.helios.pl/screen/d77d6d88-fdc8-4f8a-b1bf-e569dc6598c8?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2027-01-01,20:15,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/69748
+Kalisz,Helios (Galeria Amber),Òpi,2027-01-01,20:30,2D,https://bilety.helios.pl/screen/217b38d8-80c1-4a9a-8907-96fb55d0bdc1?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Òpi,2027-01-01,20:50,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002950/69809
+Kalisz,Multikino (Galeria Tęcza),Werwulf,2027-01-01,20:55,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002870/69779
+Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2027-01-01,21:15,"2D, napisy",https://bilety.helios.pl/screen/fe137045-e444-45f9-ab01-a17c2ad39326?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Debiut,2027-01-01,21:30,"2D, napisy",https://bilety.helios.pl/screen/ef7418ab-9a05-4840-86b9-1e14712a9787?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Wanda i jej Banda,2027-01-02,09:00,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003064/69838
+Kalisz,Multikino (Galeria Tęcza),Hokus: Królestwo magii,2027-01-02,09:25,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002827/69806
+Kalisz,Multikino (Galeria Tęcza),Asteriks i Obeliks: Królestwo Nubii,2027-01-02,09:35,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002853/69745
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2027-01-02,10:00,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/69869
+Kalisz,Multikino (Galeria Tęcza),Ebenezer Scrooge. Opowieść wigilijna,2027-01-02,10:00,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002885/69775
+Kalisz,Helios (Galeria Amber),Kroniki lasu. Wildwood,2027-01-02,10:00,"2D, dubbing",https://bilety.helios.pl/screen/33dc5c76-c5c9-4a37-9042-fa1b03fec3e8?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Król królów,2027-01-02,10:10,"2D, dubbing",https://bilety.helios.pl/screen/e18d1b62-f37b-40ef-be50-3df92b512ba5?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2027-01-02,10:20,"2D, dubbing",https://bilety.helios.pl/screen/905c79a4-9c2d-42a6-9faf-669fe3057903?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Jumanji: Wielka ucieczka,2027-01-02,10:20,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002889/69841
 Kalisz,Helios (Galeria Amber),Angry Birds 3 Film - przedpremierowe seanse z konkursami 1-3 stycznia,2027-01-02,10:30,"2D, dubbing",https://bilety.helios.pl/screen/9ce4e3b7-980e-4cf2-b5cc-41df9e5eab6d?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Wanda i jej Banda,2027-01-02,10:45,"2D, dubbing",https://bilety.helios.pl/screen/8d51072a-80d6-40e6-ab2c-4e0aa134a91e?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Òpi,2027-01-02,11:30,2D,https://bilety.helios.pl/screen/2784a203-7392-4520-9cab-af6097e9368d?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Jumanji: Wielka ucieczka,2027-01-02,11:45,"2D, dubbing",https://bilety.helios.pl/screen/79bdcb6b-9fa2-4821-b25e-ecd72e1385fe?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Piesiul,2027-01-02,11:45,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003013/69742
+Kalisz,Multikino (Galeria Tęcza),Kroniki lasu. Wildwood,2027-01-02,11:50,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002949/69808
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2027-01-02,12:15,"2D, napisy",https://bilety.helios.pl/screen/d1afa06a-f670-40f4-87f9-ab366912b361?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Angry Birds 3 Film,2027-01-02,12:40,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002841/69777
+Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2027-01-02,12:40,"2D, dubbing",https://bilety.helios.pl/screen/9935327d-24ba-4914-990f-dfc388e1530c?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Kroniki lasu. Wildwood,2027-01-02,12:50,"2D, dubbing",https://bilety.helios.pl/screen/7859052a-abfa-4355-b1ea-87bd7acac85e?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Angry Birds 3 Film - przedpremierowe seanse z konkursami 1-3 stycznia,2027-01-02,13:00,"2D, dubbing",https://bilety.helios.pl/screen/099394a1-e19e-44e9-8978-4c5372b95edf?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Jumanji: Wielka ucieczka,2027-01-02,13:05,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002889/69839
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2027-01-02,13:20,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/69871
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2027-01-02,13:45,"2D, dubbing",https://bilety.helios.pl/screen/38673203-1f41-491d-90d4-5856134cf645?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2027-01-02,13:50,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/69746
+Kalisz,Helios (Galeria Amber),Przez ścianę,2027-01-02,14:00,2D,https://bilety.helios.pl/screen/f85a1624-e7d2-41f5-b05b-740e8d4f6b82?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Jumanji: Wielka ucieczka,2027-01-02,14:30,"2D, napisy",https://bilety.helios.pl/screen/6b9c72f5-a582-4889-a69d-f8542248264d?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Kroniki lasu. Wildwood,2027-01-02,14:50,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002949/69807
 Kalisz,Multikino (Galeria Tęcza),Hauser symfonicznie z Royal Albert Hall,2027-01-02,15:00,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003023/67505
+Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna,2027-01-02,15:15,"2D, dubbing",https://bilety.helios.pl/screen/4c212e30-1862-4d66-9130-195c0863aa26?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2027-01-02,15:30,"2D, napisy",https://bilety.helios.pl/screen/823def7c-5c4f-4ae7-87ad-2445885043fa?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Król królów,2027-01-02,15:45,"2D, dubbing",https://bilety.helios.pl/screen/8c90fa2f-44a4-4e16-98d9-8bc13b8b8e03?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Jumanji: Wielka ucieczka,2027-01-02,15:50,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002889/69840
+Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2027-01-02,16:00,"2D, napisy",https://bilety.helios.pl/screen/54c52371-3e67-457f-b005-d8394fac06c8?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2027-01-02,16:40,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/69872
+Kalisz,Helios (Galeria Amber),Kroniki lasu. Wildwood,2027-01-02,16:40,"2D, napisy",https://bilety.helios.pl/screen/071d9238-eeee-4c9c-9f73-d0fee061bd12?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2027-01-02,17:00,"2D, dubbing",https://bilety.helios.pl/screen/c0e81316-2ace-418d-b3ee-4e54381d8883?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2027-01-02,17:05,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/69743
+Kalisz,Helios (Galeria Amber),Jumanji: Wielka ucieczka,2027-01-02,17:15,"2D, dubbing",https://bilety.helios.pl/screen/0d92806b-5adc-4464-a189-f88a718a4ca6?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Kino Centrum 3D (CKiS),Przez ścianę,2027-01-02,17:45,,https://kck.systembiletowy.pl/index.php/kup-bilet/prez-sciane-2027-01-02-17-45
+Kalisz,Multikino (Galeria Tęcza),Kroniki lasu. Wildwood,2027-01-02,17:50,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002949/69804
+Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2027-01-02,18:00,"2D, napisy",https://bilety.helios.pl/screen/9bf63631-4f41-43ca-a79b-535ea67834f5?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Werwulf,2027-01-02,18:05,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002870/69776
+Kalisz,Helios (Galeria Amber),Òpi,2027-01-02,18:15,2D,https://bilety.helios.pl/screen/3f6d976d-c4da-48eb-87a8-e509ede1362d?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Jumanji: Wielka ucieczka,2027-01-02,18:35,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002889/69837
 Kalisz,Helios (Galeria Amber),Werwulf,2027-01-02,18:45,"2D, napisy",https://bilety.helios.pl/screen/472f9d90-09c5-4959-918b-32759dc33114?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Kino Centrum 3D (CKiS),DEBIUT,2027-01-02,19:00,,https://kck.systembiletowy.pl/index.php/kup-bilet/debiut-2027-01-02-19-00
+Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2027-01-02,19:15,"2D, dubbing",https://bilety.helios.pl/screen/055f950e-edde-4cae-8faa-ccea17939d75?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Przez ścianę,2027-01-02,19:30,2D,https://bilety.helios.pl/screen/c4913801-69c0-47d9-832f-f4ead3144f7a?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2027-01-02,20:00,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/69870
+Kalisz,Kino Centrum 3D (CKiS),DEBIUT,2027-01-02,20:00,,https://kck.systembiletowy.pl/index.php/kup-bilet/debiut-2027-01-02-20-00
+Kalisz,Helios (Galeria Amber),Jumanji: Wielka ucieczka,2027-01-02,20:00,"2D, napisy",https://bilety.helios.pl/screen/319a8107-a6b7-4c36-9208-81f52c26c1de?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2027-01-02,20:15,"2D, napisy",https://bilety.helios.pl/screen/f2eae892-5a1e-409a-b8b0-92db3c041acd?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2027-01-02,20:15,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/69744
+Kalisz,Helios (Galeria Amber),Debiut,2027-01-02,20:30,"2D, napisy",https://bilety.helios.pl/screen/9a8361ab-b7c4-4fb3-b8e8-df747e9e6440?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Òpi,2027-01-02,20:50,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002950/69805
+Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2027-01-02,21:15,"2D, napisy",https://bilety.helios.pl/screen/44f0bbad-be54-40f8-95c3-8c165db3c79b?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Òpi,2027-01-02,21:30,2D,https://bilety.helios.pl/screen/d764feaa-2671-4776-a467-21f9f443d5dc?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Wanda i jej Banda,2027-01-03,09:00,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003064/69851
+Kalisz,Multikino (Galeria Tęcza),Hokus: Królestwo magii,2027-01-03,09:25,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002827/69818
+Kalisz,Multikino (Galeria Tęcza),Asteriks i Obeliks: Królestwo Nubii,2027-01-03,09:30,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002853/69759
+Kalisz,Helios (Galeria Amber),Kroniki lasu. Wildwood,2027-01-03,10:00,"2D, dubbing",https://bilety.helios.pl/screen/a4d52f34-7ebf-4f30-a4bf-8239bdfb02d6?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Ebenezer Scrooge. Opowieść wigilijna,2027-01-03,10:05,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002885/69786
+Kalisz,Helios (Galeria Amber),Król królów,2027-01-03,10:10,"2D, dubbing",https://bilety.helios.pl/screen/1c943dbf-1f70-44e4-bb03-80c523a8709e?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2027-01-03,10:20,"2D, dubbing",https://bilety.helios.pl/screen/0d4e7049-ed19-40bd-94aa-678f8dac419c?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2027-01-03,10:20,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/69880
+Kalisz,Multikino (Galeria Tęcza),Jumanji: Wielka ucieczka,2027-01-03,10:20,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002889/69850
 Kalisz,Helios (Galeria Amber),Angry Birds 3 Film - przedpremierowe seanse z konkursami 1-3 stycznia,2027-01-03,10:30,"2D, dubbing",https://bilety.helios.pl/screen/a94501de-3903-4862-9372-66c62c7e8148?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Wanda i jej Banda,2027-01-03,10:45,"2D, dubbing",https://bilety.helios.pl/screen/96104ec9-355a-4594-b829-ce13813a9763?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Òpi,2027-01-03,11:30,2D,https://bilety.helios.pl/screen/232ef64c-1b98-4a9f-ac65-94498ec882b4?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Piesiul,2027-01-03,11:40,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003013/69756
+Kalisz,Helios (Galeria Amber),Jumanji: Wielka ucieczka,2027-01-03,11:45,"2D, dubbing",https://bilety.helios.pl/screen/d9f8ae52-3390-4806-8c3f-b758267942d9?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Kroniki lasu. Wildwood,2027-01-03,11:50,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002949/69820
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2027-01-03,12:15,"2D, napisy",https://bilety.helios.pl/screen/7e850f82-7934-41c8-af1f-a97da16ab5b3?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Angry Birds 3 Film,2027-01-03,12:40,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002841/69788
+Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2027-01-03,12:45,"2D, dubbing",https://bilety.helios.pl/screen/fee4e2c7-c8f8-49fe-81fe-e02aa3f504b3?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Angry Birds 3 Film - przedpremierowe seanse z konkursami 1-3 stycznia,2027-01-03,13:00,"2D, dubbing",https://bilety.helios.pl/screen/8ee3f9f4-b5f1-4064-8d44-b497c067cc7f?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Kroniki lasu. Wildwood,2027-01-03,13:00,"2D, dubbing",https://bilety.helios.pl/screen/dcab25cb-e25e-44bf-861c-e61c750b5804?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Jumanji: Wielka ucieczka,2027-01-03,13:05,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002889/69852
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2027-01-03,13:40,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/69881
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2027-01-03,13:45,"2D, dubbing",https://bilety.helios.pl/screen/92fd7f51-2ae7-436b-818d-2c90b737ff10?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2027-01-03,13:50,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/69758
+Kalisz,Helios (Galeria Amber),Przez ścianę,2027-01-03,14:00,2D,https://bilety.helios.pl/screen/19e5d819-5a50-4a45-8430-e386d860960e?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Jumanji: Wielka ucieczka,2027-01-03,14:30,"2D, napisy",https://bilety.helios.pl/screen/42e18d7f-c5fe-4587-94f0-3f845a4d447f?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Kroniki lasu. Wildwood,2027-01-03,14:50,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002949/69819
 Kalisz,Multikino (Galeria Tęcza),Andre Rieu. Pada śnieg!,2027-01-03,15:00,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003021/67521
+Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna,2027-01-03,15:15,"2D, dubbing",https://bilety.helios.pl/screen/78190a21-e330-4cec-af56-4e3b522d360a?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2027-01-03,15:30,"2D, napisy",https://bilety.helios.pl/screen/78a2d3bd-35a2-4d1f-95cb-d8d6fbe5aaae?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Jumanji: Wielka ucieczka,2027-01-03,15:50,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002889/69853
+Kalisz,Helios (Galeria Amber),Król królów,2027-01-03,15:50,"2D, dubbing",https://bilety.helios.pl/screen/538cf730-3901-41a5-ac8a-f7d48c51eade?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2027-01-03,16:00,"2D, napisy",https://bilety.helios.pl/screen/1f2d2c40-7da2-4ba9-b852-f729a3351074?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Kroniki lasu. Wildwood,2027-01-03,16:40,"2D, napisy",https://bilety.helios.pl/screen/a00e77da-9d51-4a24-bca9-7c3f3885e9e3?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2027-01-03,17:00,"2D, dubbing",https://bilety.helios.pl/screen/0ce75dee-913b-4261-9844-88f92598d3bf?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2027-01-03,17:00,ukrainian,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002977/69883
+Kalisz,Kino Centrum 3D (CKiS),DEBIUT,2027-01-03,17:00,,https://kck.systembiletowy.pl/index.php/kup-bilet/debiut-2027-01-03-17-00
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2027-01-03,17:05,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/69757
+Kalisz,Helios (Galeria Amber),Jumanji: Wielka ucieczka,2027-01-03,17:15,"2D, dubbing",https://bilety.helios.pl/screen/067a4a42-be65-4f98-bc9f-22eed06aa1c2?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Kroniki lasu. Wildwood,2027-01-03,17:50,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002949/69821
+Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2027-01-03,18:00,"2D, napisy",https://bilety.helios.pl/screen/a823350d-c20d-47a0-a001-0eaa20bae801?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Kino Centrum 3D (CKiS),Przez ścianę,2027-01-03,18:00,,https://kck.systembiletowy.pl/index.php/kup-bilet/prez-sciane-2027-01-03-18-00
+Kalisz,Helios (Galeria Amber),Òpi,2027-01-03,18:15,2D,https://bilety.helios.pl/screen/f1b13130-52e0-4725-a614-802b659fd2be?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Òpi,2027-01-03,18:20,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002950/69787
+Kalisz,Multikino (Galeria Tęcza),Jumanji: Wielka ucieczka,2027-01-03,18:35,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002889/69849
 Kalisz,Helios (Galeria Amber),Werwulf,2027-01-03,18:45,"2D, napisy",https://bilety.helios.pl/screen/e29c046b-4520-43b5-a5de-b880283f95fb?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Kino Centrum 3D (CKiS),Przez ścianę,2027-01-03,19:00,,https://kck.systembiletowy.pl/index.php/kup-bilet/prez-sciane-2027-01-03-19-00
+Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2027-01-03,19:15,"2D, dubbing",https://bilety.helios.pl/screen/2287c80a-49a6-49c1-a449-ccdf504eb18b?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Przez ścianę,2027-01-03,19:30,2D,https://bilety.helios.pl/screen/c9bdfb0e-87a4-490a-8da8-8ad5b6178f30?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Jumanji: Wielka ucieczka,2027-01-03,20:00,"2D, napisy",https://bilety.helios.pl/screen/6eee5b1c-99db-4ef1-bbf9-5b0737ac1165?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2027-01-03,20:15,"2D, napisy",https://bilety.helios.pl/screen/20092bc5-8534-4062-8292-dbaa82070817?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2027-01-03,20:15,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/69755
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2027-01-03,20:20,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/69882
+Kalisz,Helios (Galeria Amber),Debiut,2027-01-03,20:30,"2D, napisy",https://bilety.helios.pl/screen/63c797ab-03d2-446b-9c88-f589df9731f2?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Werwulf,2027-01-03,20:45,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002870/69817
+Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2027-01-03,21:15,"2D, napisy",https://bilety.helios.pl/screen/6300f6ea-39bb-4342-879f-852297c51688?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Òpi,2027-01-03,21:30,2D,https://bilety.helios.pl/screen/c6738373-4e3f-487c-8844-c65de9101eac?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2027-01-04,09:00,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/69877
+Kalisz,Multikino (Galeria Tęcza),Wanda i jej Banda,2027-01-04,09:00,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003064/69846
+Kalisz,Multikino (Galeria Tęcza),Ebenezer Scrooge. Opowieść wigilijna,2027-01-04,09:10,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002885/69783
+Kalisz,Multikino (Galeria Tęcza),Chmurka i burza,2027-01-04,09:15,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002869/69754
+Kalisz,Multikino (Galeria Tęcza),Mysz-masz na Święta,2027-01-04,09:30,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002408/69815
+Kalisz,Multikino (Galeria Tęcza),Jumanji: Wielka ucieczka,2027-01-04,10:20,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002889/69844
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2027-01-04,10:35,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/69752
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2027-01-04,11:00,"2D, dubbing",https://bilety.helios.pl/screen/454acadc-c3f4-4282-a0e5-23292be465d3?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Król królów,2027-01-04,11:10,"2D, dubbing",https://bilety.helios.pl/screen/098acf9e-1f87-4e41-b63f-4c315cd64940?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Kroniki lasu. Wildwood,2027-01-04,11:20,"2D, dubbing",https://bilety.helios.pl/screen/38b75eea-c87d-455a-8590-70181b9834ac?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Wanda i jej Banda,2027-01-04,11:30,"2D, dubbing",https://bilety.helios.pl/screen/f29b928c-ccef-4af2-9086-1ef6420418bb?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2027-01-04,11:45,"2D, dubbing",https://bilety.helios.pl/screen/28a122bf-2ae9-495f-a819-e36d25e10479?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Asteriks i Obeliks: Królestwo Nubii,2027-01-04,11:50,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002853/69784
+Kalisz,Multikino (Galeria Tęcza),Kroniki lasu. Wildwood,2027-01-04,11:50,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002949/69812
+Kalisz,Helios (Galeria Amber),Przez ścianę,2027-01-04,12:00,2D,https://bilety.helios.pl/screen/ec3fe873-d586-4375-8ed3-ccb5909694f8?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Jumanji: Wielka ucieczka,2027-01-04,12:10,"2D, dubbing",https://bilety.helios.pl/screen/e78b5fb5-e1b6-45d7-828b-3c081805540d?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2027-01-04,12:20,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/69879
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2027-01-04,12:50,"2D, dubbing",https://bilety.helios.pl/screen/bbe6234f-a833-44f1-ac72-b97269f3ecfc?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Jumanji: Wielka ucieczka,2027-01-04,13:05,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002889/69848
+Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna,2027-01-04,13:40,"2D, dubbing",https://bilety.helios.pl/screen/09182002-1f05-450e-a4eb-c72b4ec408da?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2027-01-04,13:50,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/69753
+Kalisz,Multikino (Galeria Tęcza),Ebenezer Scrooge. Opowieść wigilijna,2027-01-04,14:00,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002885/69781
+Kalisz,Helios (Galeria Amber),Kroniki lasu. Wildwood,2027-01-04,14:10,"2D, dubbing",https://bilety.helios.pl/screen/f75798dd-df36-4add-ad57-4c9e4fb41acb?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Òpi,2027-01-04,14:20,2D,https://bilety.helios.pl/screen/286e2527-136e-4cea-aed7-2f2162e25d9e?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2027-01-04,14:40,"2D, napisy",https://bilety.helios.pl/screen/c648cfa5-eeb8-4783-bf3a-69ca1d2433bb?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Jumanji: Wielka ucieczka,2027-01-04,14:50,"2D, napisy",https://bilety.helios.pl/screen/8beedfdf-221c-403d-ab45-bbe3bbbd2570?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Kroniki lasu. Wildwood,2027-01-04,14:50,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002949/69814
+Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2027-01-04,15:00,"2D, dubbing",https://bilety.helios.pl/screen/5c5604a4-b220-4a4e-b51b-43165ee1ce06?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2027-01-04,15:40,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/69878
+Kalisz,Multikino (Galeria Tęcza),Jumanji: Wielka ucieczka,2027-01-04,15:50,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002889/69847
+Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2027-01-04,16:00,"2D, napisy",https://bilety.helios.pl/screen/845749cb-fbd4-45ff-976b-70604849c1ec?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Król królów,2027-01-04,16:20,"2D, dubbing",https://bilety.helios.pl/screen/aeacf4e6-ca80-4dce-a904-7efcfbfccdb6?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2027-01-04,16:40,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/69782
+Kalisz,Helios (Galeria Amber),Kroniki lasu. Wildwood,2027-01-04,16:40,"2D, napisy",https://bilety.helios.pl/screen/c14625ff-efb9-4acf-9a0a-860c346e658f?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Kino Centrum 3D (CKiS),Przez ścianę,2027-01-04,16:45,,https://kck.systembiletowy.pl/index.php/kup-bilet/prez-sciane-2027-01-04-16-45
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2027-01-04,17:00,"2D, dubbing",https://bilety.helios.pl/screen/37e05d77-504e-4cc4-af4a-56960ffea462?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2027-01-04,17:05,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/69751
+Kalisz,Helios (Galeria Amber),Jumanji: Wielka ucieczka,2027-01-04,17:45,"2D, dubbing",https://bilety.helios.pl/screen/142a17c2-ae9a-470a-854f-6af7f0152802?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Kroniki lasu. Wildwood,2027-01-04,17:50,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002949/69816
 Kalisz,Helios (Galeria Amber),Krótka historia o miłości - Kino Konesera,2027-01-04,18:00,"2D, napisy",https://bilety.helios.pl/screen/42b776d9-18db-4701-b819-8618fd05c503?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2027-01-04,18:15,"2D, napisy",https://bilety.helios.pl/screen/ab4bd8ab-aa86-46e3-8880-55c288e22b2c?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Jumanji: Wielka ucieczka,2027-01-04,18:35,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002889/69845
+Kalisz,Helios (Galeria Amber),Òpi,2027-01-04,18:45,2D,https://bilety.helios.pl/screen/e859c89e-db0a-410d-a06b-9e5e27f2dade?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2027-01-04,19:00,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/69876
 Kalisz,Kino Centrum 3D (CKiS),FIORD,2027-01-04,19:00,,https://kck.systembiletowy.pl/index.php/kup-bilet/fiord-2027-01-04-19-00
-Kalisz,Multikino (Galeria Tęcza),Bodyguard,2027-01-04,20:00,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003094/69085
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2027-01-04,19:15,"2D, dubbing",https://bilety.helios.pl/screen/59c2f61f-5f98-4296-bf9f-67e204ca4423?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Przez ścianę,2027-01-04,19:30,2D,https://bilety.helios.pl/screen/a90f8fe4-0bc2-416d-b410-e9f8e4b26bb0?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Bodyguard,2027-01-04,20:00,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003094/69785
+Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2027-01-04,20:00,"2D, napisy",https://bilety.helios.pl/screen/94b53bbd-328f-4f94-8460-b5519e15d471?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2027-01-04,20:15,"2D, napisy",https://bilety.helios.pl/screen/32f96f52-46cb-4c8f-b189-923b2008e38b?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2027-01-04,20:15,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/69750
+Kalisz,Helios (Galeria Amber),Jumanji: Wielka ucieczka,2027-01-04,20:30,"2D, napisy",https://bilety.helios.pl/screen/011e8c41-60fd-4608-86c2-42200b51f1b4?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Òpi,2027-01-04,20:50,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002950/69813
+Kalisz,Helios (Galeria Amber),Debiut,2027-01-04,21:00,"2D, napisy",https://bilety.helios.pl/screen/631ae1fb-e44c-49ea-ba00-c1a0159194dd?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Òpi,2027-01-04,21:30,2D,https://bilety.helios.pl/screen/19c98aaf-4000-42c0-81d9-71df7cefc0fa?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2027-01-05,09:00,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/69893
+Kalisz,Multikino (Galeria Tęcza),Wanda i jej Banda,2027-01-05,09:00,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003064/69864
+Kalisz,Multikino (Galeria Tęcza),Chmurka i burza,2027-01-05,09:15,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002869/69774
+Kalisz,Multikino (Galeria Tęcza),Hokus: Królestwo magii,2027-01-05,09:25,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002827/69835
+Kalisz,Multikino (Galeria Tęcza),Jumanji: Wielka ucieczka,2027-01-05,10:20,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002889/69868
+Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2027-01-05,10:30,"2D, dubbing",https://bilety.helios.pl/screen/1629ae6a-8486-44d1-b85f-2706976d801b?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Ebenezer Scrooge. Opowieść wigilijna,2027-01-05,10:30,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002885/69803
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2027-01-05,10:35,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/69772
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2027-01-05,11:00,"2D, dubbing",https://bilety.helios.pl/screen/635a61ae-5e69-4642-b85e-7c6ecb61ad20?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Kroniki lasu. Wildwood,2027-01-05,11:20,"2D, dubbing",https://bilety.helios.pl/screen/04112f22-a692-4f96-8f9f-5f090f2732bf?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Wanda i jej Banda,2027-01-05,11:30,"2D, dubbing",https://bilety.helios.pl/screen/0df8868e-4c7c-44b5-bdd5-faea1200ceca?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Kroniki lasu. Wildwood,2027-01-05,11:50,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002949/69832
+Kalisz,Helios (Galeria Amber),Przez ścianę,2027-01-05,12:00,2D,https://bilety.helios.pl/screen/2b6c8460-ee79-498c-a998-275b7eae7241?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Jumanji: Wielka ucieczka,2027-01-05,12:10,"2D, dubbing",https://bilety.helios.pl/screen/f3b7afbb-e964-44f1-bcef-33aed8fc0b17?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2027-01-05,12:20,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/69895
+Kalisz,Helios (Galeria Amber),Król królów,2027-01-05,12:30,"2D, dubbing",https://bilety.helios.pl/screen/fc7b7399-c626-4be8-9116-c002a5cec510?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2027-01-05,12:50,"2D, dubbing",https://bilety.helios.pl/screen/64cc07e6-b702-4472-93a8-e1cf919402c5?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Jumanji: Wielka ucieczka,2027-01-05,13:05,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002889/69865
+Kalisz,Multikino (Galeria Tęcza),Asteriks i Obeliks: Królestwo Nubii,2027-01-05,13:10,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002853/69799
+Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna,2027-01-05,13:40,"2D, dubbing",https://bilety.helios.pl/screen/1506ad39-e9a7-43dc-997a-a087a500afca?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2027-01-05,13:50,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/69771
+Kalisz,Helios (Galeria Amber),Kroniki lasu. Wildwood,2027-01-05,14:10,"2D, dubbing",https://bilety.helios.pl/screen/367830bb-97e9-4426-9265-03db7f959d9e?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Òpi,2027-01-05,14:20,2D,https://bilety.helios.pl/screen/83188fdd-6172-4ebd-97b2-495ed150a472?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2027-01-05,14:40,"2D, napisy",https://bilety.helios.pl/screen/08bbbfb8-f8dc-4ca2-9794-07d506542cb6?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Jumanji: Wielka ucieczka,2027-01-05,14:50,"2D, napisy",https://bilety.helios.pl/screen/370884cd-ad45-44d0-9f2b-719412593d6e?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Kroniki lasu. Wildwood,2027-01-05,14:50,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002949/69836
+Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2027-01-05,15:00,"2D, dubbing",https://bilety.helios.pl/screen/5f2e9906-07b1-4028-b9ae-4dc47df5b835?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Ebenezer Scrooge. Opowieść wigilijna,2027-01-05,15:20,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002885/69800
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2027-01-05,15:40,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/69894
+Kalisz,Multikino (Galeria Tęcza),Jumanji: Wielka ucieczka,2027-01-05,15:50,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002889/69866
+Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2027-01-05,16:00,"2D, napisy",https://bilety.helios.pl/screen/0af24ead-fcee-4673-8538-68ce811ea06a?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Król królów,2027-01-05,16:20,"2D, dubbing",https://bilety.helios.pl/screen/c0102ce1-e110-4b5b-bd61-bdaf2fbbbf66?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Kroniki lasu. Wildwood,2027-01-05,16:40,"2D, napisy",https://bilety.helios.pl/screen/81f74d80-15ec-4f35-82f6-0a85d8250671?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),André Rieu. Pada śnieg! w Helios na Scenie,2027-01-05,17:00,"2D, napisy",https://bilety.helios.pl/screen/9040ac22-0c06-4221-be28-eeb2760df40e?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Mali detektywi i tajemniczy prezent,2027-01-05,18:00,lektor,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003067/69431
-Kalisz,Multikino (Galeria Tęcza),Andre Rieu. Pada śnieg!,2027-01-06,15:00,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003021/67522
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2027-01-05,17:05,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/69773
+Kalisz,Helios (Galeria Amber),Jumanji: Wielka ucieczka,2027-01-05,17:45,"2D, dubbing",https://bilety.helios.pl/screen/f3115cf4-f933-4d5d-9d47-a97093932441?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Kino Centrum 3D (CKiS),Przez ścianę,2027-01-05,17:45,,https://kck.systembiletowy.pl/index.php/kup-bilet/prez-sciane-2027-01-05-17-45
+Kalisz,Multikino (Galeria Tęcza),Kroniki lasu. Wildwood,2027-01-05,17:50,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002949/69833
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2027-01-05,18:00,"2D, dubbing",https://bilety.helios.pl/screen/a4ea94a4-3cd0-4bf9-bcd8-251f75749583?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Mali detektywi i tajemniczy prezent,2027-01-05,18:00,lektor,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003067/69801
+Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2027-01-05,18:15,"2D, napisy",https://bilety.helios.pl/screen/05983696-5791-42ae-aa66-1e2a34b65c74?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Jumanji: Wielka ucieczka,2027-01-05,18:35,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002889/69867
+Kalisz,Helios (Galeria Amber),Òpi,2027-01-05,18:45,2D,https://bilety.helios.pl/screen/576b727a-0b23-40df-a06d-6eae13bdf4f8?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2027-01-05,19:00,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/69892
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2027-01-05,19:15,"2D, dubbing",https://bilety.helios.pl/screen/090a3e61-3255-4e47-b4a5-23c21a6e1e85?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Przez ścianę,2027-01-05,19:30,2D,https://bilety.helios.pl/screen/7bae11f9-8541-4313-bacf-0f56d610f3d2?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2027-01-05,20:00,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/69802
+Kalisz,Kino Centrum 3D (CKiS),DEBIUT,2027-01-05,20:00,,https://kck.systembiletowy.pl/index.php/kup-bilet/debiut-2027-01-05-20-00
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2027-01-05,20:15,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/69770
+Kalisz,Helios (Galeria Amber),Jumanji: Wielka ucieczka,2027-01-05,20:15,"2D, napisy",https://bilety.helios.pl/screen/17b0f346-72eb-4d24-9150-1ba008172c7c?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2027-01-05,20:30,"2D, napisy",https://bilety.helios.pl/screen/df13788c-ec53-4b55-a264-7bd69bd183bf?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Òpi,2027-01-05,20:50,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002950/69834
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2027-01-05,21:00,"2D, napisy",https://bilety.helios.pl/screen/9ae2d021-1937-4af5-9865-1182c6b6a99e?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Debiut,2027-01-05,21:15,"2D, napisy",https://bilety.helios.pl/screen/3f14c929-1eaa-49c2-935f-bc8104e7620b?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Òpi,2027-01-05,21:30,2D,https://bilety.helios.pl/screen/553c73dd-e92b-4ad7-82e9-ac12326e2736?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Wanda i jej Banda,2027-01-06,09:00,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003064/69861
+Kalisz,Multikino (Galeria Tęcza),Hokus: Królestwo magii,2027-01-06,09:25,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002827/69829
+Kalisz,Multikino (Galeria Tęcza),Asteriks i Obeliks: Królestwo Nubii,2027-01-06,09:35,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002853/69768
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2027-01-06,10:00,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/69890
+Kalisz,Multikino (Galeria Tęcza),Ebenezer Scrooge. Opowieść wigilijna,2027-01-06,10:00,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002885/69794
+Kalisz,Helios (Galeria Amber),Król królów,2027-01-06,10:00,"2D, dubbing",https://bilety.helios.pl/screen/75ed16e5-af4f-4963-83de-533385445132?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Kroniki lasu. Wildwood,2027-01-06,10:10,"2D, dubbing",https://bilety.helios.pl/screen/3944a7e8-4098-4620-8997-90caf7bb16c9?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Jumanji: Wielka ucieczka,2027-01-06,10:20,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002889/69862
+Kalisz,Helios (Galeria Amber),Wanda i jej Banda,2027-01-06,10:20,"2D, dubbing",https://bilety.helios.pl/screen/af8b2dde-8df3-4bc2-829b-dbfbb53331f0?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2027-01-06,10:30,"2D, dubbing",https://bilety.helios.pl/screen/dabfefde-da6d-4593-a51f-bd65b0ce259b?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2027-01-06,11:00,"2D, napisy",https://bilety.helios.pl/screen/d90dcc80-1600-4539-98b8-7280661d1daa?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Angry Birds 3 Film,2027-01-06,11:30,"2D, dubbing",https://bilety.helios.pl/screen/8bde1c4a-4fae-4ce0-a7ff-fae921819f93?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Jumanji: Wielka ucieczka,2027-01-06,11:45,"2D, dubbing",https://bilety.helios.pl/screen/926b7328-c444-4443-bfc4-a2269649dd57?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Piesiul,2027-01-06,11:45,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003013/69767
+Kalisz,Multikino (Galeria Tęcza),Kroniki lasu. Wildwood,2027-01-06,11:50,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002949/69831
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2027-01-06,12:10,"2D, napisy",https://bilety.helios.pl/screen/4de94b9c-9fd5-41a4-becf-eca7eb299e0b?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2027-01-06,12:30,"2D, dubbing",https://bilety.helios.pl/screen/ca67147e-9617-401b-b291-d58446303beb?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Angry Birds 3 Film,2027-01-06,12:40,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002841/69798
+Kalisz,Helios (Galeria Amber),Kroniki lasu. Wildwood,2027-01-06,13:00,"2D, dubbing",https://bilety.helios.pl/screen/bfae2c7a-e192-42be-8f06-8717945da068?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Jumanji: Wielka ucieczka,2027-01-06,13:05,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002889/69859
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2027-01-06,13:20,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/69888
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2027-01-06,13:40,"2D, dubbing",https://bilety.helios.pl/screen/3cea4dfe-ae51-45a0-ae94-4047f3e74152?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2027-01-06,13:50,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/69769
+Kalisz,Helios (Galeria Amber),Òpi,2027-01-06,14:00,2D,https://bilety.helios.pl/screen/4876f4fd-acaf-4b7e-a3c5-20889821436f?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Król królów,2027-01-06,14:15,"2D, dubbing",https://bilety.helios.pl/screen/ac7f8a1a-d6f9-4fda-bfbe-004b0b63729d?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Jumanji: Wielka ucieczka,2027-01-06,14:30,"2D, napisy",https://bilety.helios.pl/screen/592d55e0-c722-436a-a059-9c437877db50?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Kroniki lasu. Wildwood,2027-01-06,14:50,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002949/69827
+Kalisz,Multikino (Galeria Tęcza),Andre Rieu. Pada śnieg!,2027-01-06,15:00,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003021/69795
+Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna,2027-01-06,15:20,"2D, dubbing",https://bilety.helios.pl/screen/2ca0196b-7979-40ba-82d1-2d2747625a6d?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Przez ścianę,2027-01-06,15:45,2D,https://bilety.helios.pl/screen/be682868-db3d-419b-b8c4-20918e82857d?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Jumanji: Wielka ucieczka,2027-01-06,15:50,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002889/69860
+Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2027-01-06,16:00,"2D, napisy",https://bilety.helios.pl/screen/1837aa78-c5e5-45d7-8447-e96bd5e3fe39?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Helios (Galeria Amber),Angry Birds 3 Film,2027-01-06,16:30,"2D, dubbing",https://bilety.helios.pl/screen/7808f0c8-56dd-47ce-8244-96e18b7b295b?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2027-01-06,16:40,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/69889
+Kalisz,Helios (Galeria Amber),Kroniki lasu. Wildwood,2027-01-06,16:40,"2D, napisy",https://bilety.helios.pl/screen/80cbb690-5157-48b2-9015-3c1928920c18?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2027-01-06,17:00,"2D, dubbing",https://bilety.helios.pl/screen/767d7b66-8788-4b8e-a991-c5a38f2b7443?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2027-01-06,17:05,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/69765
+Kalisz,Helios (Galeria Amber),Jumanji: Wielka ucieczka,2027-01-06,17:15,"2D, dubbing",https://bilety.helios.pl/screen/cbc8ffda-b458-4d93-86f7-e5919c938707?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Kino Centrum 3D (CKiS),DEBIUT,2027-01-06,17:30,,https://kck.systembiletowy.pl/index.php/kup-bilet/debiut-2027-01-06-17-30
+Kalisz,Multikino (Galeria Tęcza),Kroniki lasu. Wildwood,2027-01-06,17:50,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002949/69828
+Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2027-01-06,18:00,"2D, napisy",https://bilety.helios.pl/screen/41afb8a7-71a8-4d66-af8b-3941601de713?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Òpi,2027-01-06,18:15,2D,https://bilety.helios.pl/screen/2919ca9d-9c97-47f0-9229-448786335916?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Òpi,2027-01-06,18:20,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002950/69797
+Kalisz,Multikino (Galeria Tęcza),Jumanji: Wielka ucieczka,2027-01-06,18:35,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002889/69863
 Kalisz,Helios (Galeria Amber),Werwulf,2027-01-06,18:45,"2D, napisy",https://bilety.helios.pl/screen/a4a595e0-4b30-416c-b8ae-78a3eaec6f69?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
-Kalisz,Multikino (Galeria Tęcza),Natura miłości,2027-01-07,20:00,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003015/69081
+Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2027-01-06,19:15,"2D, dubbing",https://bilety.helios.pl/screen/90b3b45c-b752-407f-85e4-9e76b7ebb801?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Kino Centrum 3D (CKiS),Przez ścianę,2027-01-06,19:30,,https://kck.systembiletowy.pl/index.php/kup-bilet/prez-sciane-2027-01-06-19-30
+Kalisz,Helios (Galeria Amber),Przez ścianę,2027-01-06,19:30,2D,https://bilety.helios.pl/screen/fdbddbe2-6208-45a6-9e43-64bd861e3b5b?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2027-01-06,20:00,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/69891
+Kalisz,Helios (Galeria Amber),Jumanji: Wielka ucieczka,2027-01-06,20:00,"2D, napisy",https://bilety.helios.pl/screen/d2d21f51-af34-495e-be35-e6e6dd93f20d?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2027-01-06,20:15,"2D, napisy",https://bilety.helios.pl/screen/3ef0bb7a-3713-459f-9c6b-7e6e338bd5c4?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2027-01-06,20:15,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/69766
+Kalisz,Helios (Galeria Amber),Debiut,2027-01-06,20:30,"2D, napisy",https://bilety.helios.pl/screen/90a262d6-18b6-4c0a-bde1-7b370dfc9f36?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Dziki dziki wschód,2027-01-06,20:40,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002988/69796
+Kalisz,Multikino (Galeria Tęcza),Werwulf,2027-01-06,20:45,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002870/69830
+Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2027-01-06,21:15,"2D, napisy",https://bilety.helios.pl/screen/a66b0284-f9e7-42d0-8914-50a0f1aaa13d?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Òpi,2027-01-06,21:30,2D,https://bilety.helios.pl/screen/ecef0872-5946-4e17-b516-701b9c95af26?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Wanda i jej Banda,2027-01-07,09:00,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003064/69854
+Kalisz,Multikino (Galeria Tęcza),Chmurka i burza,2027-01-07,09:15,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002869/69761
+Kalisz,Multikino (Galeria Tęcza),Hokus: Królestwo magii,2027-01-07,09:25,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002827/69823
+Kalisz,Multikino (Galeria Tęcza),Jumanji: Wielka ucieczka,2027-01-07,09:45,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002889/69789
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2027-01-07,10:00,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/69885
+Kalisz,Multikino (Galeria Tęcza),Ebenezer Scrooge. Opowieść wigilijna,2027-01-07,10:25,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002885/69856
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2027-01-07,10:35,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/69763
+Kalisz,Helios (Galeria Amber),Kroniki lasu. Wildwood,2027-01-07,11:00,"2D, dubbing",https://bilety.helios.pl/screen/36d29f58-0da1-4ff1-937e-46769e701810?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2027-01-07,11:10,"2D, dubbing",https://bilety.helios.pl/screen/bbf43019-c1ee-484b-a851-6a5436176e2a?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Król królów,2027-01-07,11:20,"2D, dubbing",https://bilety.helios.pl/screen/9e2adb4f-cc0d-445d-bf73-2a075b2460c8?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Wanda i jej Banda,2027-01-07,11:30,"2D, dubbing",https://bilety.helios.pl/screen/556892bb-b898-4b7c-a889-15a790a68065?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2027-01-07,11:40,"2D, dubbing",https://bilety.helios.pl/screen/c7232130-d401-4fa3-9532-33003ca8a39b?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Kroniki lasu. Wildwood,2027-01-07,11:50,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002949/69826
+Kalisz,Helios (Galeria Amber),Przez ścianę,2027-01-07,11:50,2D,https://bilety.helios.pl/screen/aac7d3e4-29a7-4ddb-97b4-124e477776fe?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Jumanji: Wielka ucieczka,2027-01-07,12:00,"2D, dubbing",https://bilety.helios.pl/screen/d4b16ac6-9ef0-43d3-85e6-2b17650736c6?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Asteriks i Obeliks: Królestwo Nubii,2027-01-07,12:30,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002853/69792
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2027-01-07,12:50,"2D, dubbing",https://bilety.helios.pl/screen/fd43bec6-25e8-45e0-a592-02078d3bf393?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Jumanji: Wielka ucieczka,2027-01-07,13:05,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002889/69857
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2027-01-07,13:20,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/69884
+Kalisz,Helios (Galeria Amber),Ebenezer Scrooge. Opowieść wigilijna,2027-01-07,13:40,"2D, dubbing",https://bilety.helios.pl/screen/030097e7-96c8-4b78-be67-78c2cc0f880d?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2027-01-07,13:50,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/69762
+Kalisz,Helios (Galeria Amber),Kroniki lasu. Wildwood,2027-01-07,14:00,"2D, dubbing",https://bilety.helios.pl/screen/9fcd2ce9-8be4-4719-9166-c3d709dc22cd?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Òpi,2027-01-07,14:20,2D,https://bilety.helios.pl/screen/de3c41cb-9940-44c1-ab35-1e01c6ca3324?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2027-01-07,14:40,"2D, napisy",https://bilety.helios.pl/screen/818d8b55-152f-4748-891a-3b6f49e36328?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Ebenezer Scrooge. Opowieść wigilijna,2027-01-07,14:45,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002885/69793
+Kalisz,Helios (Galeria Amber),Jumanji: Wielka ucieczka,2027-01-07,14:50,"2D, napisy",https://bilety.helios.pl/screen/e4de96e5-61a9-49d6-9685-6cfc4a54526a?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Kroniki lasu. Wildwood,2027-01-07,14:50,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002949/69822
+Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2027-01-07,15:00,"2D, dubbing",https://bilety.helios.pl/screen/14925e20-457d-4d6a-901f-e93be6b4ae25?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Jumanji: Wielka ucieczka,2027-01-07,15:50,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002889/69858
+Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2027-01-07,16:00,"2D, napisy",https://bilety.helios.pl/screen/c69ad64f-638a-4d8f-9199-8869ec40f0a1?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Król królów,2027-01-07,16:20,"2D, dubbing",https://bilety.helios.pl/screen/bcfaab9a-ee4a-4dfe-b63b-daf077365b19?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2027-01-07,16:40,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/69886
+Kalisz,Helios (Galeria Amber),Kroniki lasu. Wildwood,2027-01-07,16:40,"2D, napisy",https://bilety.helios.pl/screen/e8028b32-6aff-4284-96f8-ef835b90809b?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2027-01-07,17:00,"2D, dubbing",https://bilety.helios.pl/screen/68f2fcff-374c-42a7-a791-240b0bce2070?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Kino Centrum 3D (CKiS),Przez ścianę,2027-01-07,17:00,,https://kck.systembiletowy.pl/index.php/kup-bilet/prez-sciane-2027-01-07-17-00
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2027-01-07,17:05,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/69764
+Kalisz,Multikino (Galeria Tęcza),Dziki dziki wschód,2027-01-07,17:25,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002988/69791
+Kalisz,Helios (Galeria Amber),Jumanji: Wielka ucieczka,2027-01-07,17:45,"2D, dubbing",https://bilety.helios.pl/screen/2afe0800-39b8-45bc-9de2-ad79dc8b565e?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Kroniki lasu. Wildwood,2027-01-07,17:50,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002949/69824
+Kalisz,Kino Centrum 3D (CKiS),Przez ścianę,2027-01-07,18:00,,https://kck.systembiletowy.pl/index.php/kup-bilet/prez-sciane-2027-01-07-18-00
+Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2027-01-07,18:15,"2D, napisy",https://bilety.helios.pl/screen/4033d40c-f8d7-4627-87eb-30d58e1e4977?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Jumanji: Wielka ucieczka,2027-01-07,18:35,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002889/69855
+Kalisz,Helios (Galeria Amber),Òpi,2027-01-07,18:45,2D,https://bilety.helios.pl/screen/d00eb688-ed17-410c-a3d4-aaff106f67e4?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2027-01-07,19:15,"2D, dubbing",https://bilety.helios.pl/screen/43b53e99-81ed-47e8-9a21-b57ed6f0ecf4?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Kino Centrum 3D (CKiS),DEBIUT,2027-01-07,19:15,,https://kck.systembiletowy.pl/index.php/kup-bilet/debiut-2027-01-07-19-15
+Kalisz,Helios (Galeria Amber),Przez ścianę,2027-01-07,19:30,2D,https://bilety.helios.pl/screen/0560a47a-7e70-4dda-aed9-2f66f551d89b?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Avengers: Doomsday,2027-01-07,20:00,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002550/69887
+Kalisz,Multikino (Galeria Tęcza),Natura miłości,2027-01-07,20:00,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003015/69790
+Kalisz,Helios (Galeria Amber),Avengers: Doomsday,2027-01-07,20:15,"2D, napisy",https://bilety.helios.pl/screen/25f8d4eb-cae8-479d-a662-5059c22fcfad?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Diuna: Część Trzecia,2027-01-07,20:15,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002571/69760
+Kalisz,Helios (Galeria Amber),Jumanji: Wielka ucieczka,2027-01-07,20:30,"2D, napisy",https://bilety.helios.pl/screen/76f16e28-58f3-42d6-b13e-f842ecc58bd9?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Diuna: Część trzecia,2027-01-07,20:45,"2D, napisy",https://bilety.helios.pl/screen/a7d9fc0c-b31f-4ee9-bb01-e259b8baae5b?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Òpi,2027-01-07,20:50,,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002950/69825
+Kalisz,Helios (Galeria Amber),Debiut,2027-01-07,21:00,"2D, napisy",https://bilety.helios.pl/screen/381f2d85-208f-44d2-a06c-f4fa826e3f5e?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Helios (Galeria Amber),Òpi,2027-01-07,21:30,2D,https://bilety.helios.pl/screen/2571b2da-a148-49ab-a08d-a98e69cca6ec?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Multikino (Galeria Tęcza),Angry Birds 3 Film,2027-01-08,10:45,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002841/69227
 Kalisz,Helios (Galeria Amber),Angry Birds 3 Film,2027-01-08,11:00,"2D, dubbing",https://bilety.helios.pl/screen/3d62b667-8472-4ea5-b7e9-c7c15ba6dc7d?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Multikino (Galeria Tęcza),Angry Birds 3 Film,2027-01-08,13:10,dubbing,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002841/69228
@@ -222,13 +524,8 @@ Kalisz,Multikino (Galeria Tęcza),Leonardo. Dzieła wszystkie,2027-01-11,18:00,n
 Kalisz,Helios (Galeria Amber),Przemytnicy - Kino Konesera,2027-01-11,18:00,"2D, napisy",https://bilety.helios.pl/screen/6515cf18-faff-4631-8f8f-50ccc191802b?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
 Kalisz,Kino Centrum 3D (CKiS),DALEKO OD BRZEGU,2027-01-11,19:00,,https://kck.systembiletowy.pl/index.php/kup-bilet/daleko-od-brzegu-2027-01-11-19-00
 Kalisz,Multikino (Galeria Tęcza),Manhunter,2027-01-11,20:00,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00003095/69234
-Sieradz,Kino Teatr SCK,Film: Pikkuli i świąteczny renifer,2026-12-29,15:15,"2D, dubbing",https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18824&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-29
-Sieradz,Kino Teatr SCK,FILM: DIUNA: CZĘŚĆ TRZECIA (DUBBING PL 2D),2026-12-29,17:15,dubbing,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18825&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-29
-Sieradz,Kino Teatr SCK,Film: Avengers: Doomsday (Napisy 2D),2026-12-29,17:30,"2D, napisy",https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18828&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-29
-Sieradz,Kino Teatr SCK,FILM: WITAJCIE W LAPONII,2026-12-29,20:30,napisy,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18843&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-29
-Sieradz,Kino Teatr SCK,FILM: DIUNA: CZĘŚĆ TRZECIA (NAPISY PL),2026-12-29,20:45,napisy,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18829&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-29
-Sieradz,Kino Teatr SCK,Film: Pikkuli i świąteczny renifer,2026-12-30,12:15,"2D, dubbing",https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18830&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-30
-Sieradz,Kino Teatr SCK,FILM: WITAJCIE W LAPONII,2026-12-30,14:00,napisy,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18844&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-30
+Kalisz,Helios (Galeria Amber),André Rieu. Pada śnieg! w Helios na Scenie,2027-01-12,17:00,"2D, napisy",https://bilety.helios.pl/screen/84b2367b-ec83-47d6-8199-ee12fa44486a?cinemaId=99d1a365-3dad-4c9b-a9e9-6e6177630708
+Kalisz,Multikino (Galeria Tęcza),Najlepsza owsianka na świecie,2027-01-12,18:00,napisy,https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0042/HO00002968/69432
 Sieradz,Kino Teatr SCK,Film: Avengers: Doomsday (Napisy 2D),2026-12-30,14:15,"2D, napisy",https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18833&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-30
 Sieradz,Kino Teatr SCK,FILM: DIUNA: CZĘŚĆ TRZECIA (DUBBING PL 2D),2026-12-30,17:15,dubbing,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18831&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-30
 Sieradz,Kino Teatr SCK,Film: Avengers: Doomsday (Dubbing 2D),2026-12-30,17:30,"2D, dubbing",https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18834&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-30
@@ -269,37 +566,36 @@ Sieradz,Kino Teatr SCK,Film: Avengers: Doomsday (Napisy 2D),2027-01-07,17:15,"2D
 Sieradz,Kino Teatr SCK,FILM: OPI,2027-01-07,19:00,,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18847&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-07
 Sieradz,Kino Teatr SCK,FILM: DIUNA: CZĘŚĆ TRZECIA (NAPISY PL),2027-01-07,20:30,napisy,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18886&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-07
 Sieradz,Kino Teatr SCK,FILM: KRÓL KRÓLÓW,2027-01-08,13:15,dubbing,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18894&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-08
-Sieradz,Kino Teatr SCK,FILM: ANGRY BIRDS 3,2027-01-08,13:45,dubbing,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18898&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-08
+Sieradz,Kino Teatr SCK,Film: Angry Birds 3 Film,2027-01-08,13:45,dubbing,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18898&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-08
 Sieradz,Kino Teatr SCK,FILM: KRÓL KRÓLÓW,2027-01-08,15:30,dubbing,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18895&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-08
 Sieradz,Kino Teatr SCK,FILM: PRZEZ ŚCIANĘ,2027-01-08,16:00,oryg,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18899&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-08
-Sieradz,Kino Teatr SCK,FILM: ANGRY BIRDS 3,2027-01-08,18:00,dubbing,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18896&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-08
+Sieradz,Kino Teatr SCK,Film: Angry Birds 3 Film,2027-01-08,18:00,dubbing,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18896&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-08
 Sieradz,Kino Teatr SCK,FILM: DZIKI DZIKI WSCHÓD,2027-01-08,18:30,oryg,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18889&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-08
 Sieradz,Kino Teatr SCK,FILM: WERWULF,2027-01-08,20:30,napisy,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18897&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-08
 Sieradz,Kino Teatr SCK,FILM: OPI,2027-01-08,21:00,,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18900&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-08
 Sieradz,Kino Teatr SCK,FILM: KRÓL KRÓLÓW,2027-01-09,12:45,dubbing,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18904&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-09
-Sieradz,Kino Teatr SCK,FILM: ANGRY BIRDS 3,2027-01-09,14:00,dubbing,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18901&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-09
-Sieradz,Kino Teatr SCK,FILM: ANGRY BIRDS 3,2027-01-09,15:00,dubbing,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18905&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-09
+Sieradz,Kino Teatr SCK,Film: Angry Birds 3 Film,2027-01-09,14:00,dubbing,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18901&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-09
+Sieradz,Kino Teatr SCK,Film: Angry Birds 3 Film,2027-01-09,15:00,dubbing,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18905&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-09
 Sieradz,Kino Teatr SCK,FILM: PRZEZ ŚCIANĘ,2027-01-09,16:15,oryg,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18902&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-09
 Sieradz,Kino Teatr SCK,André Rieu. Pada śnieg!,2027-01-09,17:00,"2D, napisy",https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18558&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-09
 Sieradz,Kino Teatr SCK,FILM: DZIKI DZIKI WSCHÓD,2027-01-09,18:45,oryg,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18890&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-09
 Sieradz,Kino Teatr SCK,FILM: WERWULF,2027-01-09,20:30,napisy,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18906&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-09
 Sieradz,Kino Teatr SCK,FILM: OPI,2027-01-09,21:00,,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18903&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-09
-Sieradz,Kino Teatr SCK,FILM: ANGRY BIRDS 3,2027-01-10,12:00,dubbing,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18907&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-10
-Sieradz,Kino Teatr SCK,FILM: ANGRY BIRDS 3,2027-01-10,14:00,dubbing,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18908&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-10
+Sieradz,Kino Teatr SCK,Film: Angry Birds 3 Film,2027-01-10,12:00,dubbing,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18907&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-10
+Sieradz,Kino Teatr SCK,Film: Angry Birds 3 Film,2027-01-10,14:00,dubbing,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18908&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-10
 Sieradz,Kino Teatr SCK,FILM: DZIKI DZIKI WSCHÓD,2027-01-10,16:15,oryg,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18891&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-10
 Sieradz,Kino Teatr SCK,FILM: WERWULF,2027-01-10,18:30,napisy,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18909&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-10
 Sieradz,Kino Teatr SCK,FILM: OPI,2027-01-10,21:00,,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18910&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-10
-Sieradz,Kino Teatr SCK,FILM: ANGRY BIRDS 3,2027-01-11,14:00,dubbing,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18911&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-11
-Sieradz,Kino Teatr SCK,FILM: ANGRY BIRDS 3,2027-01-11,16:15,dubbing,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18912&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-11
+Sieradz,Kino Teatr SCK,Film: Angry Birds 3 Film,2027-01-11,14:00,dubbing,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18911&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-11
+Sieradz,Kino Teatr SCK,Film: Angry Birds 3 Film,2027-01-11,16:15,dubbing,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18912&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-11
 Sieradz,Kino Teatr SCK,FILM: DZIKI DZIKI WSCHÓD,2027-01-11,18:30,oryg,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18913&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-11
 Sieradz,Kino Teatr SCK,FILM: WERWULF,2027-01-11,20:15,napisy,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18915&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-11
 Sieradz,Kino Teatr SCK,FILM: PRZEZ ŚCIANĘ,2027-01-11,20:45,oryg,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18914&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-11
-Wieluń,Kino-Teatr Syrena (WDK),Avengers: Doomsday (3D Dubbing),2026-12-29,16:45,,https://bilety.wdkwielun.pl/index.php/kup-bilet/avengers-doomsday-3d-dubbing-2026-12-29-16-45
-Wieluń,Kino-Teatr Syrena (WDK),Jumanji: Wielka ucieczka,2026-12-29,17:40,dubbing,https://bilety.wdkwielun.pl/index.php/kup-bilet/jumanji-wielka-ucieczka-dubbing-2026-12-29-17-40
-Wieluń,Kino-Teatr Syrena (WDK),Avengers: Doomsday (3D Napisy),2026-12-29,19:45,,https://bilety.wdkwielun.pl/index.php/kup-bilet/avengers-doomsday-3d-napisy-2026-12-29-19-45
-Wieluń,Kino-Teatr Syrena (WDK),Diuna: Część trzecia,2026-12-29,20:15,napisy,https://bilety.wdkwielun.pl/index.php/kup-bilet/diuna-czesc-trzecia-napisy-2026-12-29-20-15
-Wieluń,Kino-Teatr Syrena (WDK),Wanda i jej banda,2026-12-30,13:20,,https://bilety.wdkwielun.pl/index.php/kup-bilet/wanda-i-jej-banda-2026-12-30-13-20
-Wieluń,Kino-Teatr Syrena (WDK),Avengers: Doomsday (3D Dubbing),2026-12-30,13:45,,https://bilety.wdkwielun.pl/index.php/kup-bilet/avengers-doomsday-3d-dubbing-2026-12-30-13-45
+Sieradz,Kino Teatr SCK,FILM: DZIKI DZIKI WSCHÓD,2027-01-12,13:30,oryg,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18916&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-12
+Sieradz,Kino Teatr SCK,Film: Angry Birds 3 Film,2027-01-12,15:45,dubbing,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18917&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-12
+Sieradz,Kino Teatr SCK,FILM: PRZEZ ŚCIANĘ,2027-01-12,18:00,oryg,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18918&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-12
+Sieradz,Kino Teatr SCK,FILM: OPI,2027-01-12,20:30,,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18919&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-12
+Sieradz,Kino Teatr SCK,FILM: WERWULF,2027-01-12,20:45,napisy,https://bilety.scksieradz.pl/MSI/Default.aspx?event_id=18920&typetran=1&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-12
 Wieluń,Kino-Teatr Syrena (WDK),Diuna: Część trzecia,2026-12-30,14:35,dubbing,https://bilety.wdkwielun.pl/index.php/kup-bilet/diuna-czesc-trzecia-dubbing-2026-12-30-14-35
 Wieluń,Kino-Teatr Syrena (WDK),Avengers: Doomsday (3D Dubbing),2026-12-30,16:45,,https://bilety.wdkwielun.pl/index.php/kup-bilet/avengers-doomsday-3d-dubbing-2026-12-30-16-45
 Wieluń,Kino-Teatr Syrena (WDK),Jumanji: Wielka ucieczka,2026-12-30,17:40,napisy,https://bilety.wdkwielun.pl/index.php/kup-bilet/jumanji-wielka-ucieczka-napisy-2026-12-30-17-40
@@ -314,13 +610,6 @@ Wieluń,Kino-Teatr Syrena (WDK),Adam,2026-12-31,19:15,,https://bilety.wdkwielun.
 Wieluń,Kino-Teatr Syrena (WDK),Przez ścianę,2026-12-31,21:20,,https://bilety.wdkwielun.pl/index.php/kup-bilet/przez-sciane-2026-12-31-21-20
 Wieluń,Kino-Teatr Syrena (WDK),Poznaj swojego teścia,2026-12-31,21:40,,https://bilety.wdkwielun.pl/index.php/kup-bilet/poznaj-swojego-tescia-2026-12-31-21-40
 Wieluń,Kino-Teatr Syrena (WDK),Skrzypek na dachu,2027-01-02,15:00,,https://bilety.wdkwielun.pl/index.php/kup-bilet/skrzypek-na-dachu-2027-01-02-15-00
-Zduńska Wola,Kino Ratusz (MDK),Asteriks i Obeliks: Królestwo Nubii,2026-12-29,16:00,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34633&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-29
-Zduńska Wola,Kino Ratusz (MDK),Diuna:Część trzecia.,2026-12-29,16:00,dubbing,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34629&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-29
-Zduńska Wola,Kino Ratusz (MDK),Jumanji: Wielka ucieczka.,2026-12-29,17:45,napisy,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34632&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-29
-Zduńska Wola,Kino Ratusz (MDK),Diuna:Część trzecia.,2026-12-29,19:45,napisy,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34630&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-29
-Zduńska Wola,Kino Ratusz (MDK),2D napisy Avengers: Doomsday,2026-12-29,20:00,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34634&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-29
-Zduńska Wola,Kino Ratusz (MDK),3D dubbing Avengers: Doomsday,2026-12-30,11:00,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34635&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-30
-Zduńska Wola,Kino Ratusz (MDK),Asteriks i Obeliks: Królestwo Nubii,2026-12-30,12:30,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34639&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-30
 Zduńska Wola,Kino Ratusz (MDK),Jumanji: Wielka ucieczka.,2026-12-30,13:45,dubbing,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34636&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-30
 Zduńska Wola,Kino Ratusz (MDK),2D dubbing Avengers: Doomsday,2026-12-30,14:45,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34640&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-30
 Zduńska Wola,Kino Ratusz (MDK),Diuna:Część trzecia.,2026-12-30,16:15,napisy,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34637&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2026-12-30
@@ -389,4 +678,45 @@ Zduńska Wola,Kino Ratusz (MDK),Jumanji: Wielka ucieczka.,2027-01-07,17:30,napis
 Zduńska Wola,Kino Ratusz (MDK),Przez ścianę,2027-01-07,18:15,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34706&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-07
 Zduńska Wola,Kino Ratusz (MDK),Diuna:Część trzecia.,2027-01-07,20:00,napisy,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34703&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-07
 Zduńska Wola,Kino Ratusz (MDK),Natura miłości,2027-01-07,20:30,napisy,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34707&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-07
+Zduńska Wola,Kino Ratusz (MDK),Angry Birds 3 Film,2027-01-08,13:00,dubbing,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34708&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-08
+Zduńska Wola,Kino Ratusz (MDK),Przez ścianę,2027-01-08,13:30,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34711&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-08
+Zduńska Wola,Kino Ratusz (MDK),Angry Birds 3 Film,2027-01-08,15:00,dubbing,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34709&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-08
+Zduńska Wola,Kino Ratusz (MDK),Kroniki lasu. Wildwood,2027-01-08,16:00,dubbing,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34712&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-08
+Zduńska Wola,Kino Ratusz (MDK),Angry Birds 3 Film,2027-01-08,16:45,dubbing,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34710&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-08
+Zduńska Wola,Kino Ratusz (MDK),Przez ścianę,2027-01-08,18:30,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34713&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-08
 Zduńska Wola,Kino Ratusz (MDK),"Kino Kobiet- Klaps! ""Krótka historia o miłości""",2027-01-08,18:45,napisy,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34595&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-08
+Zduńska Wola,Kino Ratusz (MDK),Dziki dziki wschód,2027-01-08,20:45,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34714&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-08
+Zduńska Wola,Kino Ratusz (MDK),Angry Birds 3 Film,2027-01-09,13:00,dubbing,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34715&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-09
+Zduńska Wola,Kino Ratusz (MDK),Pucio i zima / Pokaz Przedpremierowy/,2027-01-09,13:15,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34720&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-09
+Zduńska Wola,Kino Ratusz (MDK),Przez ścianę,2027-01-09,14:45,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34721&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-09
+Zduńska Wola,Kino Ratusz (MDK),Angry Birds 3 Film,2027-01-09,15:00,dubbing,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34716&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-09
+Zduńska Wola,Kino Ratusz (MDK),Angry Birds 3 Film,2027-01-09,17:00,dubbing,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34717&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-09
+Zduńska Wola,Kino Ratusz (MDK),Przez ścianę,2027-01-09,17:15,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34722&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-09
+Zduńska Wola,Kino Ratusz (MDK),Dziki dziki wschód,2027-01-09,19:00,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34718&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-09
+Zduńska Wola,Kino Ratusz (MDK),Kroniki lasu. Wildwood,2027-01-09,19:30,dubbing,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34723&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-09
+Zduńska Wola,Kino Ratusz (MDK),Przez ścianę,2027-01-10,11:00,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34724&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-10
+Zduńska Wola,Kino Ratusz (MDK),Pucio i zima / Pokaz Przedpremierowy/,2027-01-10,11:30,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34729&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-10
+Zduńska Wola,Kino Ratusz (MDK),Pucio i zima / Pokaz Przedpremierowy/,2027-01-10,12:45,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34730&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-10
+Zduńska Wola,Kino Ratusz (MDK),Angry Birds 3 Film,2027-01-10,13:15,dubbing,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34725&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-10
+Zduńska Wola,Kino Ratusz (MDK),Pucio i zima / Pokaz Przedpremierowy/,2027-01-10,14:00,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34731&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-10
+Zduńska Wola,Kino Ratusz (MDK),Angry Birds 3 Film,2027-01-10,15:15,dubbing,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34726&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-10
+Zduńska Wola,Kino Ratusz (MDK),Dziki dziki wschód,2027-01-10,15:15,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34732&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-10
+Zduńska Wola,Kino Ratusz (MDK),Angry Birds 3 Film,2027-01-10,17:15,dubbing,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34727&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-10
+Zduńska Wola,Kino Ratusz (MDK),Przez ścianę,2027-01-10,17:30,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34733&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-10
+Zduńska Wola,Kino Ratusz (MDK),Dziki dziki wschód,2027-01-10,19:15,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34728&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-10
+Zduńska Wola,Kino Ratusz (MDK),Kroniki lasu. Wildwood,2027-01-10,19:45,dubbing,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34734&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-10
+Zduńska Wola,Kino Ratusz (MDK),Przez ścianę,2027-01-11,12:45,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34738&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-11
+Zduńska Wola,Kino Ratusz (MDK),Angry Birds 3 Film,2027-01-11,13:00,dubbing,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34735&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-11
+Zduńska Wola,Kino Ratusz (MDK),Angry Birds 3 Film,2027-01-11,15:00,dubbing,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34739&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-11
+Zduńska Wola,Kino Ratusz (MDK),Angry Birds 3 Film,2027-01-11,17:00,dubbing,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34740&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-11
+Zduńska Wola,Kino Ratusz (MDK),Dziki dziki wschód,2027-01-11,18:00,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34736&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-11
+Zduńska Wola,Kino Ratusz (MDK),Kroniki lasu. Wildwood,2027-01-11,19:00,dubbing,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34741&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-11
+Zduńska Wola,Kino Ratusz (MDK),Przez ścianę,2027-01-11,20:15,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34737&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-11
+Zduńska Wola,Kino Ratusz (MDK),Angry Birds 3 Film,2027-01-12,13:00,dubbing,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34746&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-12
+Zduńska Wola,Kino Ratusz (MDK),Dziki dziki wschód,2027-01-12,14:45,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34747&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-12
+Zduńska Wola,Kino Ratusz (MDK),Angry Birds 3 Film,2027-01-12,15:00,dubbing,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34742&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-12
+Zduńska Wola,Kino Ratusz (MDK),Angry Birds 3 Film,2027-01-12,17:00,dubbing,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34743&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-12
+Zduńska Wola,Kino Ratusz (MDK),Kroniki lasu. Wildwood,2027-01-12,17:00,dubbing,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34748&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-12
+Zduńska Wola,Kino Ratusz (MDK),Dziki dziki wschód,2027-01-12,19:00,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34744&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-12
+Zduńska Wola,Kino Ratusz (MDK),Przez ścianę,2027-01-12,19:45,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34749&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-12
+Zduńska Wola,Kino Ratusz (MDK),Przez ścianę,2027-01-12,21:15,,https://bilety.mdk-zdunskawola.pl/MSI/Default.aspx?event_id=34745&typetran=0&returnlink=%7e%2fmvc%2fpl%3fsort%3dName%26date%3d2027-01-12
